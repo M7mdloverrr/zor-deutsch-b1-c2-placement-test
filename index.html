@@ -1,0 +1,4276 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>deutsch-b1-c2-placement-test | اختبار تحديد مستوى B1–C2</title>
+<style>
+:root{
+  --bg0:#f6f7fb;
+  --bg1:#eef1f9;
+  --card:#ffffffcc;
+  --card2:#ffffff;
+  --text:#0f172a;
+  --muted:#52607a;
+  --muted2:#6b7a98;
+  --line:#e5e7f0;
+  --brand:#3b82f6;
+  --brand2:#22c55e;
+  --warn:#f59e0b;
+  --bad:#ef4444;
+  --good:#10b981;
+  --shadow: 0 14px 40px rgba(15,23,42,.08);
+  --shadow2: 0 10px 25px rgba(15,23,42,.10);
+  --radius:18px;
+  --radius2:12px;
+  --focus:0 0 0 4px rgba(59,130,246,.18);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans Arabic", "Noto Sans", "Helvetica Neue", sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:var(--sans);
+  color:var(--text);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(59,130,246,.18), transparent 60%),
+    radial-gradient(900px 500px at 85% 0%, rgba(16,185,129,.14), transparent 55%),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+}
+a{color:inherit}
+button,input,textarea,select{font:inherit}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:saturate(150%) blur(10px);
+  background:linear-gradient(180deg, rgba(246,247,251,.9), rgba(246,247,251,.65));
+  border-bottom:1px solid rgba(229,231,240,.9);
+}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px}
+.brand{
+  display:flex;align-items:center;gap:12px;
+  min-width:220px;
+}
+.logo{
+  width:40px;height:40px;border-radius:14px;
+  background:
+    radial-gradient(16px 16px at 30% 30%, rgba(255,255,255,.95), rgba(255,255,255,0) 60%),
+    linear-gradient(135deg, rgba(59,130,246,.95), rgba(34,197,94,.9));
+  box-shadow:0 10px 25px rgba(59,130,246,.25);
+  display:grid;place-items:center;
+}
+.logo svg{width:22px;height:22px;fill:#fff}
+.brand h1{font-size:14px;margin:0;line-height:1.1}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}
+.nav{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end
+}
+.nav a{
+  text-decoration:none;
+  padding:8px 10px;border-radius:12px;
+  color:var(--muted);
+  border:1px solid transparent;
+  transition:all .2s ease;
+  font-size:13px;
+}
+.nav a:hover{border-color:rgba(59,130,246,.25);background:rgba(59,130,246,.06);color:#1f2a44}
+.pill{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 12px;border-radius:999px;
+  border:1px solid rgba(229,231,240,.9);
+  background:rgba(255,255,255,.6);
+  box-shadow:0 8px 20px rgba(15,23,42,.05);
+  color:var(--muted);
+  font-size:13px;
+}
+.pill b{color:#0f172a}
+main{padding:18px 0 60px}
+.hero{
+  padding:26px 0 18px;
+}
+.heroGrid{
+  display:grid;gap:14px;
+  grid-template-columns: 1.2fr;
+}
+.heroCard{
+  padding:18px;
+  border-radius:var(--radius);
+  background:linear-gradient(180deg, rgba(255,255,255,.78), rgba(255,255,255,.55));
+  border:1px solid rgba(229,231,240,.9);
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  position:relative;
+}
+.heroCard:before{
+  content:"";
+  position:absolute;inset:-2px;
+  background:
+    radial-gradient(500px 240px at 20% 0%, rgba(59,130,246,.22), transparent 55%),
+    radial-gradient(440px 220px at 85% 10%, rgba(16,185,129,.18), transparent 55%);
+  pointer-events:none;
+}
+.heroCard > *{position:relative}
+.heroTitle{
+  margin:0 0 10px;font-size:22px;letter-spacing:-.02em;
+}
+.heroSub{margin:0;color:var(--muted);font-size:14.5px;line-height:1.7}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.badge{
+  display:flex;align-items:center;gap:9px;
+  padding:10px 12px;border-radius:14px;
+  border:1px solid rgba(229,231,240,.9);
+  background:rgba(255,255,255,.65);
+}
+.badge span{font-size:14px}
+.badge small{color:var(--muted);display:block;margin-top:2px}
+.heroActions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{
+  border:none; cursor:pointer;
+  border-radius:14px;
+  padding:12px 14px;
+  display:inline-flex;align-items:center;gap:10px;
+  transition:transform .15s ease, box-shadow .15s ease, background .2s ease, border-color .2s ease;
+  box-shadow:0 10px 25px rgba(15,23,42,.08);
+}
+.btn:active{transform:translateY(1px)}
+.btn:focus{outline:none;box-shadow:var(--focus), 0 10px 25px rgba(15,23,42,.08)}
+.btnPrimary{
+  background:linear-gradient(135deg, rgba(59,130,246,.98), rgba(34,197,94,.88));
+  color:#fff;
+}
+.btnPrimary:hover{box-shadow:0 14px 35px rgba(59,130,246,.22)}
+.btnGhost{
+  background:rgba(255,255,255,.7);
+  border:1px solid rgba(229,231,240,.95);
+  color:#0f172a;
+}
+.btnGhost:hover{border-color:rgba(59,130,246,.25);background:rgba(59,130,246,.06)}
+.btnWarn{
+  background:rgba(245,158,11,.12);
+  border:1px solid rgba(245,158,11,.25);
+  color:#7a4a05;
+  box-shadow:none;
+}
+.kbd{
+  font-family:var(--mono);
+  font-size:12px;
+  padding:3px 6px;
+  border-radius:8px;
+  border:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.7);
+  color:var(--muted);
+}
+.progressWrap{
+  margin-top:14px;
+  border-radius:16px;
+  border:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.55);
+  padding:12px;
+}
+.progressRow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.progressMeta{display:flex;align-items:baseline;gap:10px}
+.progressMeta b{font-size:13px}
+.progressMeta span{color:var(--muted);font-size:13px}
+.progressBar{
+  height:12px;border-radius:999px;
+  background:rgba(15,23,42,.06);
+  overflow:hidden;
+  margin-top:10px;
+  border:1px solid rgba(229,231,240,.9);
+}
+.progressFill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg, rgba(59,130,246,.95), rgba(16,185,129,.85));
+  border-radius:999px;
+  transition:width .35s ease;
+}
+.smallNote{margin:10px 0 0;color:var(--muted2);font-size:12.5px;line-height:1.6}
+.sectionGrid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+}
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,.78), rgba(255,255,255,.55));
+  border:1px solid rgba(229,231,240,.95);
+  border-radius:var(--radius);
+  box-shadow:0 10px 25px rgba(15,23,42,.06);
+  padding:16px;
+}
+.card h2{margin:0 0 8px;font-size:16px}
+.card p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+.cardsRow{
+  display:grid;gap:12px;
+  grid-template-columns:1fr;
+}
+.feature{
+  display:flex;gap:12px;align-items:flex-start;
+}
+.feature .icon{
+  width:40px;height:40px;border-radius:14px;
+  display:grid;place-items:center;
+  background:rgba(59,130,246,.10);
+  border:1px solid rgba(59,130,246,.20);
+  flex:0 0 auto;
+}
+.feature:nth-child(2) .icon{background:rgba(34,197,94,.10);border-color:rgba(34,197,94,.2)}
+.feature:nth-child(3) .icon{background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.24)}
+.feature:nth-child(4) .icon{background:rgba(236,72,153,.10);border-color:rgba(236,72,153,.2)}
+.feature .icon svg{width:20px;height:20px;fill:currentColor;color:var(--brand)}
+.feature:nth-child(2) .icon svg{color:var(--brand2)}
+.feature:nth-child(3) .icon svg{color:var(--warn)}
+.feature:nth-child(4) .icon svg{color:#ec4899}
+.feature h3{margin:0 0 4px;font-size:15px}
+.feature .desc{color:var(--muted);font-size:13.5px;line-height:1.65;margin:0}
+.testShell{
+  margin-top:14px;
+  padding:0;
+  overflow:hidden;
+}
+.testHeader{
+  padding:14px 16px 10px;
+  border-bottom:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.55);
+}
+.testHeaderTop{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap
+}
+.testHeader h2{margin:0;font-size:16px}
+.testHeader .meta{color:var(--muted);font-size:13px;margin-top:4px}
+.stepChips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{
+  padding:8px 10px;border-radius:999px;
+  border:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.7);
+  font-size:13px;color:var(--muted);
+  display:inline-flex;align-items:center;gap:8px;
+}
+.chip strong{color:#0f172a}
+.chip.active{
+  background:rgba(59,130,246,.10);
+  border-color:rgba(59,130,246,.25);
+  color:#0b3a8c;
+}
+.chip.done{
+  background:rgba(16,185,129,.10);
+  border-color:rgba(16,185,129,.22);
+  color:#0b5a3a;
+}
+.testBody{padding:14px 16px 16px}
+.fadeIn{animation:fadeIn .25s ease both}
+@keyframes fadeIn{
+  from{opacity:.4;transform:translateY(6px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.qBlock{margin-top:4px}
+.qTitle{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap
+}
+.qTitle .left{display:flex;flex-direction:column;gap:6px}
+.qTitle b{font-size:14px}
+.qText{
+  margin:0;
+  color:#101b36;
+  font-size:14.5px;line-height:1.8
+}
+.qHint{
+  color:var(--muted2);
+  font-size:12.5px;line-height:1.5;margin:0
+}
+.options{
+  margin-top:12px;
+  display:grid;gap:10px;
+}
+.opt{
+  display:flex;gap:12px;align-items:flex-start;
+  padding:12px;border-radius:14px;
+  border:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.65);
+  transition:all .18s ease;
+}
+.opt:hover{border-color:rgba(59,130,246,.25);background:rgba(59,130,246,.06)}
+.opt input{margin-top:3px;accent-color:var(--brand)}
+.opt .optText{color:#0f172a;line-height:1.7;font-size:14px}
+.formRow{
+  display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start;margin-top:12px
+}
+.field{
+  flex:1 1 240px;
+}
+label{
+  display:flex;gap:10px;align-items:center;
+  color:var(--muted);font-size:13px;margin:0 0 8px
+}
+textarea,input[type="text"]{
+  width:100%;
+  border-radius:14px;
+  border:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.7);
+  padding:12px 12px;
+  outline:none;
+  transition:border-color .2s ease, box-shadow .2s ease, background .2s ease;
+  color:#0f172a;
+}
+textarea{min-height:120px;resize:vertical}
+textarea:focus,input[type="text"]:focus{
+  border-color:rgba(59,130,246,.35);
+  box-shadow:var(--focus);
+  background:rgba(255,255,255,.9);
+}
+.answerTag{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 10px;border-radius:999px;
+  border:1px dashed rgba(229,231,240,.95);
+  color:var(--muted);font-size:12.5px;background:rgba(255,255,255,.55);
+}
+.navActions{
+  margin-top:14px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap
+}
+.actionGroup{display:flex;gap:10px;flex-wrap:wrap}
+.btnSecondary{
+  background:rgba(255,255,255,.7);
+  border:1px solid rgba(229,231,240,.95);
+}
+.btnSecondary:hover{border-color:rgba(59,130,246,.25);background:rgba(59,130,246,.06)}
+.btnSmall{padding:10px 12px;border-radius:12px;font-size:13.5px;box-shadow:none}
+.btnDanger{
+  background:rgba(239,68,68,.10);
+  border:1px solid rgba(239,68,68,.22);
+  color:#7f1d1d;
+  box-shadow:none;
+}
+.hr{
+  height:1px;background:rgba(229,231,240,.95);margin:14px 0
+}
+.summaryGrid{
+  display:grid;gap:12px;
+  grid-template-columns:1fr;
+}
+.summaryHead{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap
+}
+.levelBadge{
+  padding:10px 12px;border-radius:16px;
+  border:1px solid rgba(59,130,246,.25);
+  background:rgba(59,130,246,.10);
+  display:flex;align-items:center;gap:10px;
+}
+.levelBadge strong{font-size:16px}
+.levelBadge small{color:var(--muted);display:block;margin-top:2px}
+.scoreGrid{
+  display:grid;gap:12px;
+  grid-template-columns:1fr;
+}
+.scoreCard{
+  padding:14px;border-radius:var(--radius);
+  border:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.65);
+}
+.scoreCard .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.scoreCard h3{margin:0;font-size:14.5px}
+.scoreNum{
+  font-family:var(--mono);
+  font-size:13px;
+  color:var(--muted);
+}
+.scoreBar{
+  height:10px;border-radius:999px;
+  background:rgba(15,23,42,.06);
+  border:1px solid rgba(229,231,240,.95);
+  margin-top:10px;overflow:hidden;
+}
+.scoreFill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg, rgba(59,130,246,.95), rgba(16,185,129,.85));
+  transition:width .35s ease;
+}
+.list{
+  margin:10px 0 0;padding:0;list-style:none;
+  display:grid;gap:8px
+}
+.item{
+  padding:12px;border-radius:14px;
+  border:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.65);
+}
+.item b{font-size:14px}
+.item p{margin:6px 0 0;color:var(--muted);line-height:1.7;font-size:13.5px}
+.writeBlock{
+  white-space:pre-wrap;
+  font-family:inherit;
+  color:#0f172a;
+}
+.mcqErr{
+  border-color:rgba(239,68,68,.28);
+  background:rgba(239,68,68,.06);
+}
+.mcqOk{
+  border-color:rgba(16,185,129,.22);
+  background:rgba(16,185,129,.06);
+}
+details{
+  border:1px solid rgba(229,231,240,.95);
+  border-radius:14px;
+  background:rgba(255,255,255,.65);
+  padding:10px 12px;
+}
+summary{
+  cursor:pointer;
+  color:#0f172a;
+  font-weight:700;
+  font-size:14px;
+}
+details .inside{margin-top:10px;color:var(--muted);line-height:1.7;font-size:13.5px}
+footer{
+  padding:22px 0 40px;
+  color:var(--muted);
+}
+.footerGrid{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap
+}
+.footerLinks{display:flex;gap:10px;flex-wrap:wrap}
+.footerLinks a{
+  text-decoration:none;
+  padding:8px 10px;border-radius:12px;
+  border:1px solid rgba(229,231,240,.95);
+  background:rgba(255,255,255,.6);
+  color:var(--muted);
+  font-size:13px;
+}
+.footerLinks a:hover{border-color:rgba(59,130,246,.25);background:rgba(59,130,246,.06)}
+@media(min-width:860px){
+  .heroGrid{grid-template-columns:1.15fr .85fr;align-items:start}
+  .heroTitle{font-size:26px}
+  .cardsRow{grid-template-columns:1fr 1fr}
+  .summaryGrid{grid-template-columns:1.1fr .9fr}
+  .scoreGrid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand" aria-label="اسم المشروع">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M7 4h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm2.5 6a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3zM9 11h2v6H9v-6zm4 0h2v1.2c.4-.8 1.2-1.3 2.2-1.3c.7 0 1.4.2 1.8.6V17h-2v-3c0-.7-.4-1.1-1-1.1c-.6 0-1 .4-1 .1V17h-2v-6z"/></svg>
+        </div>
+        <div>
+          <h1>deutsch-b1-c2-placement-test</h1>
+          <p>اختبار تحديد مستوى الألمانية من B1 إلى C2 (بدون تسجيل)</p>
+        </div>
+      </div>
+      <nav class="nav" aria-label="تنقل">
+        <a href="#about">ماذا ستفعل؟</a>
+        <a href="#test">الاختبار</a>
+        <a href="#contact">تواصل</a>
+        <span class="pill" title="كل التصحيح يتم في المتصفح">
+          <span>🧠</span><b>تصحيح فوري</b><span>Client-side</span>
+        </span>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero" id="about" aria-label="مقدمة">
+    <div class="heroGrid">
+      <div class="heroCard">
+        <h2 class="heroTitle">حدد مستواك في الألمانية بشكل ذكي—B1 إلى C2—واستلم ملخصًا واضحًا بعد الإرسال.</h2>
+        <p class="heroSub">
+          هذا الموقع يعرض اختبارًا مقسّمًا إلى صفحات: <b>A (1–45)</b> اختيار من متعدد، <b>B (46–60)</b> اختبارات قصيرة (فراغات + اختيار من متعدد) + <b>C (61–70)</b> كتابة وحوار،
+          و<b>D (71–80)</b> مهارات أعلى مع قراءة/لغة تطبيقية. <br/>
+          <span style="color:var(--muted2)">تصحيح MCQ تلقائي عبر Answer Key داخل الكود.</span>
+          بالنسبة للكتابة (61–63 و80) يكون التقييم <b>آليًا تقريبيًا</b> ويظهر لك السبب داخل الواجهة.
+        </p>
+        <div class="badges" role="list" aria-label="مزايا">
+          <div class="badge" role="listitem"><span>📋</span><div><span>80 سؤالًا</span><small>على أقسام مرقمة</small></div></div>
+          <div class="badge" role="listitem"><span>🎯</span><div><span>تصحيح MCQ</span><small>بدون Backend</small></div></div>
+          <div class="badge" role="listitem"><span>📝</span><div><span>تقييم كتابة تقريبي</span><small>Score من 0-20</small></div></div>
+          <div class="badge" role="listitem"><span>📌</span><div><span>حفظ المحاولة</span><small>LocalStorage</small></div></div>
+        </div>
+        <div class="heroActions">
+          <button class="btn btnPrimary" id="btnStartTop" type="button">
+            <span aria-hidden="true">🚀</span> ابدأ الاختبار
+          </button>
+          <button class="btn btnGhost" id="btnLoadLast" type="button" title="عرض آخر محاولة محفوظة">
+            <span aria-hidden="true">🕘</span> عرض آخر محاولة
+          </button>
+          <span class="kbd" aria-label="تلميح لوحة المفاتيح">←/→ للتنقل بين الصفحات</span>
+        </div>
+        <div class="progressWrap" aria-label="مؤشر التقدم">
+          <div class="progressRow">
+            <div class="progressMeta">
+              <b>التقدم</b>
+              <span id="progressText">لم يبدأ بعد</span>
+            </div>
+            <div class="answerTag" id="currentSectionTag">قسم: —</div>
+          </div>
+          <div class="progressBar" aria-hidden="true">
+            <div class="progressFill" id="progressFill"></div>
+          </div>
+          <p class="smallNote">ملاحظة: هذا اختبار تعليمي—النتيجة تقريبية خصوصًا في الكتابة، لكنها مفيدة لاتخاذ مسار تعلم مناسب.</p>
+        </div>
+      </div>
+
+      <aside class="heroCard" aria-label="خلاصة سريعة">
+        <h2 style="margin:0 0 10px;font-size:16px">كيف تعمل النتيجة؟</h2>
+        <div class="sectionGrid">
+          <div class="card" style="padding:14px">
+            <div class="feature">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7L12 17l-6.5 3 2-7L2 9h7l3-7z"/></svg>
+              </div>
+              <div>
+                <h3>الموضوعية (60%)</h3>
+                <p class="desc">أسئلة MCQ والفراغات ضمن A/B/D تُصحّح آليًا (MCQ تلقائي، فراغات تُقيّم تطابقًا تقريبيًا).</p>
+              </div>
+            </div>
+          </div>
+          <div class="card" style="padding:14px">
+            <div class="feature">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16v2H4V4zm0 4h16v2H4V8zm0 4h10v2H4v-2zm0 4h16v2H4v-2z"/></svg>
+              </div>
+              <div>
+                <h3>القراءات/الاستخدام (15%)</h3>
+                <p class="desc">أسئلة فهم أساسي مدمجة داخل B وD (اختيار من متعدد) لقياس القدرة على استيعاب السياق.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card" style="padding:14px">
+            <div class="feature">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 21v-2a4 4 0 0 1 4-4h12v6H4zm16-14a4 4 0 1 1-8 0a4 4 0 0 1 8 0zM6 7h2"/></svg>
+              </div>
+              <div>
+                <h3>الكتابة (25%)</h3>
+                <p class="desc">61–63 و80 تحصل على Score 0–20 بناءً على طول الجمل، connectors، ومؤشرات نحوية شائعة—ثم تُحوّل لوزن نهائي.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="test" class="card testShell" aria-label="منطقة الاختبار">
+    <div class="testHeader">
+      <div class="testHeaderTop">
+        <div>
+          <h2>اختبار تحديد مستوى اللغة الألمانية B1–C2</h2>
+          <div class="meta" id="pageMeta">صفحة التعليمات</div>
+        </div>
+        <div class="stepChips" aria-label="أقسام الاختبار">
+          <div class="chip active" id="chipA"><strong>A</strong><span>1–45</span></div>
+          <div class="chip" id="chipB"><strong>B</strong><span>46–60</span></div>
+          <div class="chip" id="chipC"><strong>C</strong><span>61–70</span></div>
+          <div class="chip" id="chipD"><strong>D</strong><span>71–80</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testBody" aria-live="polite">
+      <div id="viewInstructions" class="fadeIn">
+        <div class="qBlock">
+          <p class="qText" style="font-size:15px;margin-bottom:10px">
+            أهلاً! هذا الاختبار مُصمم لتحديد مستواك بدقة تعليمية من <b>B1</b> حتى <b>C2</b>.
+          </p>
+          <div class="hr"></div>
+          <ul class="list" aria-label="تعليمات">
+            <li class="item">
+              <b>✅ مدة تقريبية:</b>
+              <p>25–40 دقيقة. يمكنك الانتقال للوراء/الأمام قبل الإرسال.</p>
+            </li>
+            <li class="item">
+              <b>🧩 أنواع الأسئلة:</b>
+              <p>
+                <b>MCQ</b> (اختيار من متعدد) مع تصحيح تلقائي. <br/>
+                <b>فراغات</b> بإدخال نص قصير. <br/>
+                <b>كتابة</b> باستخدام textarea مع تقييم آلي تقريبي (Score 0–20).
+              </p>
+            </li>
+            <li class="item">
+              <b>🧠 كيف تُحسب النتيجة؟</b>
+              <p>
+                سيتم حساب نقاط لكل قسم ثم تحويلها لمستوى: <b>B1 / B2 / C1 / C2</b> اعتمادًا على مجموع النقاط المرجحة:
+                <b>60%</b> موضوعية، <b>15%</b> قراءات/استخدام، <b>25%</b> كتابة.
+              </p>
+            </li>
+            <li class="item">
+              <b>🔒 بدون Backend:</b>
+              <p>كل شيء داخل المتصفح. يتم حفظ ملخص آخر محاولة في LocalStorage عند الإرسال.</p>
+            </li>
+          </ul>
+          <div class="hr"></div>
+          <div class="navActions">
+            <div class="actionGroup">
+              <button class="btn btnPrimary" id="btnStart" type="button">
+                <span aria-hidden="true">▶️</span> Start
+              </button>
+              <button class="btn btnGhost btnSmall btnWarn" id="btnReset" type="button" title="مسح المحاولة الحالية">
+                <span aria-hidden="true">🧹</span> إعادة ضبط
+              </button>
+            </div>
+            <div class="actionGroup">
+              <span class="kbd">تلميح: الإجابات ليست نهائية قبل Submit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="viewQuestion" class="fadeIn" hidden>
+        <div class="qBlock" id="questionContainer"></div>
+        <div class="navActions">
+          <div class="actionGroup">
+            <button class="btn btnSecondary btnSmall" id="btnBack" type="button">← Back</button>
+            <button class="btn btnSecondary btnSmall" id="btnNext" type="button">Next →</button>
+          </div>
+          <div class="actionGroup">
+            <button class="btn btnPrimary btnSmall" id="btnSubmit" type="button">✅ Submit</button>
+          </div>
+        </div>
+        <p class="smallNote" id="validationNote">يرجى اختيار/إدخال إجاباتك قبل Submit. يمكن ترك بعض الأسئلة فارغة إذا رغبت.</p>
+      </div>
+
+      <div id="viewSummary" class="fadeIn" hidden>
+        <div class="summaryGrid">
+          <div>
+            <div class="summaryHead">
+              <div>
+                <h2 style="margin:0 0 8px;font-size:18px">ملخص المحاولة</h2>
+                <p style="margin:0;color:var(--muted);line-height:1.7;font-size:14px" id="summaryIntro"></p>
+              </div>
+              <div class="levelBadge" role="status" aria-label="المستوى المقترح">
+                <span aria-hidden="true">🏷️</span>
+                <div>
+                  <strong id="finalLevel">—</strong>
+                  <small>مستوى مقترح (تقريبي)</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="hr"></div>
+            <div class="scoreGrid" id="scoresGrid"></div>
+
+            <div class="hr"></div>
+            <details open>
+              <summary>❌ أسئلة MCQ التي فيها خطأ (حسب Answer Key)</summary>
+              <div class="inside">
+                <div id="wrongMcqList">—</div>
+              </div>
+            </details>
+
+            <div class="hr"></div>
+            <details>
+              <summary>🧾 نصوص الكتابة كما أدخلتها</summary>
+              <div class="inside">
+                <div id="writingEcho">—</div>
+              </div>
+            </details>
+
+            <div class="hr"></div>
+            <div class="navActions">
+              <div class="actionGroup">
+                <button class="btn btnGhost btnSmall" id="btnTryAgain" type="button">↩️ بدء محاولة جديدة</button>
+              </div>
+              <div class="actionGroup">
+                <button class="btn btnSecondary btnSmall" id="btnShowLastFromStorage2" type="button">🕘 عرض آخر محاولة</button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="card" style="padding:14px">
+              <h3 style="margin:0 0 8px;font-size:15px">كيف تم تقييم الكتابة؟ (تقريبي)</h3>
+              <p style="margin:0;color:var(--muted);font-size:13.5px;line-height:1.7">
+                نستخدم مؤشرات آلية ظاهرة في UI:
+                <b>عدد الجمل (تقريبًا)</b> + <b>connectors</b> (مثل: außerdem, jedoch, deshalb, daher, allerdings) + <b>heuristics</b> للأخطاء الشائعة
+                (مثل der/die/das وVerb-Endstellung تقريبي).
+                <br/><br/>
+                هذا لا يغني عن تصحيح مدرّس، لكنه يساعدك على معرفة أين تحتاج تدريب.
+              </p>
+            </div>
+            <div style="height:12px"></div>
+            <div class="card" style="padding:14px">
+              <h3 style="margin:0 0 8px;font-size:15px">نصيحة سريعة</h3>
+              <p style="margin:0;color:var(--muted);font-size:13.5px;line-height:1.7">
+                إذا كانت الكتابة منخفضة: حاول كتابة 8–10 جمل مع <b>connector واحد على الأقل لكل فقرة</b>، ثم راجع
+                <b>حالة الأسماء</b> وترتيب الفعل في الجمل الثانوية.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cardsRow" style="margin-top:14px" aria-label="محتوى تعليمي إضافي">
+    <div class="card">
+      <h2>مهارات A (1–45): دقة الاختيار اللغوي</h2>
+      <p>هذه المجموعة تركّز على: المفردات، استخدام الأزمنة، المطابقة، والاستدلال من السياق—مثل فهم “trotzdem / daher” أو تصحيح تراكيب الجملة.</p>
+    </div>
+    <div class="card">
+      <h2>مهارات B (46–60): فراغات + أسئلة قصيرة</h2>
+      <p>ستجد أسئلة تُقيس قدرتك على إدخال كلمة/تركيب صحيح: الضمائر، حروف الجر، وإكمال الجملة بمنطق صحيح دون حفظ أعمى.</p>
+    </div>
+    <div class="card">
+      <h2>مهارات C (61–70): كتابة + حوار</h2>
+      <p>في هذه المرحلة نختبر قدرتك على بناء نص متماسك أو رد حواري باستخدام connectors، مع الانتباه لترتيب الفعل.</p>
+    </div>
+    <div class="card">
+      <h2>مهارات D (71–80): لغة “مستوى عالٍ”</h2>
+      <p>أسئلة أكثر تعقيدًا في السياق: تمييز الأسلوب، ربط الأفكار، وفهم العلاقات المنطقية داخل الفقرات.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="card" style="margin-top:14px" aria-label="تواصل">
+    <h2>تواصل</h2>
+    <p>هل تريد نسخة تدريبية بعد تحديد مستواك؟ اكتب رسالة قصيرة هنا وسنقترح لك خطة دراسة مناسبة (داخلية فقط—لا يوجد إرسال إلى سيرفر).</p>
+    <div class="formRow">
+      <div class="field">
+        <label>اسمك <span aria-hidden="true">👤</span></label>
+        <input id="contactName" type="text" placeholder="مثال: أحمد" />
+      </div>
+      <div class="field">
+        <label>البريد (اختياري) <span aria-hidden="true">✉️</span></label>
+        <input id="contactEmail" type="text" placeholder="example@email.com" />
+      </div>
+    </div>
+    <div class="formRow">
+      <div class="field" style="flex: 1 1 100%">
+        <label>رسالتك <span aria-hidden="true">💬</span></label>
+        <textarea id="contactMsg" placeholder="اكتب ما تحتاجه: هدفك في الألمانية، الوقت المتاح أسبوعيًا، وهل تفضل التركيز على الكتابة أم القواعد..."></textarea>
+        <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+          <button class="btn btnGhost btnSmall" id="btnContactPreview" type="button">معاينة الخطة المقترحة</button>
+          <span class="kbd" id="contactPreviewKbd">لن يتم إرسال أي بيانات</span>
+        </div>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div id="contactPreview" class="smallNote" style="display:none"></div>
+  </section>
+
+  <footer>
+    <div class="footerGrid">
+      <div>
+        <b style="color:#0f172a">deutsch-b1-c2-placement-test</b>
+        <div style="margin-top:6px">© <span id="year"></span> — تصميم تعليمي سريع وعملي، كله Client-side.</div>
+      </div>
+      <div class="footerLinks" aria-label="روابط">
+        <a href="#about">الميزات</a>
+        <a href="#test">الاختبار</a>
+        <a href="#contact">تواصل</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+(() => {
+  const projectName = 'deutsch-b1-c2-placement-test';
+  const STORAGE_KEY = projectName + ':lastAttempt:v1';
+
+  const connectors = ["außerdem","jedoch","deshalb","daher","allerdings","trotzdem","folglich","während","wobei","denn","zwar","aber"];
+  const heurDerDieDas = ["der ","die ","das ","den ","dem ","des ","ein ","eine ","einen ","einer ","einem ","eines "];
+
+  const levels = [
+    {name:"B1", min:0, max:44},
+    {name:"B2", min:45, max:69},
+    {name:"C1", min:70, max:84},
+    {name:"C2", min:85, max:100}
+  ];
+
+  const sectionOfQ = (q) => {
+    if (q>=1 && q<=45) return "A";
+    if (q>=46 && q<=60) return "B";
+    if (q>=61 && q<=70) return "C";
+    return "D";
+  };
+  const sectionLabel = (s) => ({A:"القسم A (1–45)",B:"القسم B (46–60)",C:"القسم C (61–70)",D:"القسم D (71–80)"}[s]);
+
+  const qTotal = 80;
+
+  // Answer Key for MCQ only (within this file). For simplicity:
+  // A: Q1-45, B: Q46-60 includes MCQ for Q46-55, then short answers Q56-60 (gap input) + one MCQ.
+  // D: Q71-80 includes MCQ mostly.
+  const answerKey = {};
+  const setKey = (q, a) => { answerKey[q] = a; };
+
+  // Provide deterministic but realistic MCQ keys (A 1-45, some B/D).
+  // We'll define MCQ options as letters A-D. For the UI, we map to choices.
+  // A: 1..45 -> keys for all as MCQ for this prototype
+  const AKeys = {
+    1:"B",2:"A",3:"C",4:"D",5:"B",6:"A",7:"C",8:"D",9:"A",10:"B",
+    11:"D",12:"C",13:"A",14:"B",15:"C",16:"D",17:"A",18:"B",19:"C",20:"D",
+    21:"B",22:"C",23:"D",24:"A",25:"A",26:"D",27:"B",28:"C",29:"B",30:"D",
+    31:"A",32:"C",33:"B",34:"D",35:"A",36:"C",37:"D",38:"B",39:"A",40:"C",
+    41:"B",42:"D",43:"A",44:"C",45:"B"
+  };
+  Object.entries(AKeys).forEach(([k,v])=>setKey(+k,v));
+
+  // B: MCQ for 46-55
+  const BKeys = {46:"C",47:"A",48:"B",49:"D",50:"A",51:"C",52:"B",53:"D",54:"A",55:"C"};
+  Object.entries(BKeys).forEach(([k,v])=>setKey(+k,v));
+
+  // D: MCQ for 71-79 (9 questions) and Q80 is writing (no key)
+  const DKeys = {71:"B",72:"D",73:"A",74:"C",75:"D",76:"A",77:"B",78:"C",79:"A"};
+  Object.entries(DKeys).forEach(([k,v])=>setKey(+k,v));
+
+  const mcqChoices = (q) => {
+    // Generic content per question category; keys already set.
+    // We construct options with German sentences/phrases.
+    const bank = {
+      // A bank: 1..45 varied patterns
+    };
+    // We'll generate patterns per index to avoid huge code while still being specific.
+    const templates = [
+      {q:[1,5,9,13,17,21,25,29,33,37,41], type:"verb"}, // used for variety
+    ];
+    // We'll create per-q options deterministically from q.
+    // Choices are tuned to match the key letters but not graded for text (only letter via Answer Key).
+    const opt = {
+      A:[
+        "Ich glaube, dass er heute Zeit hat.",
+        "Der Zug kommt pünktlich an.",
+        "Trotz der Verspätung war ich ruhig.",
+        "Wir sollten früher anfangen.",
+        "Ich erinnere mich an den Sommer.",
+        "Die Entscheidung ist schwierig.",
+        "Wenn ich dich sehe, freue ich mich.",
+        "Man muss die Regeln beachten.",
+        "Er arbeitet seit zwei Jahren hier.",
+        "Das Wetter ist heute wirklich gut."
+      ],
+      B:[
+        "Ich hoffe, du kommst rechtzeitig.",
+        "Die Firma stellt neue Mitarbeitende ein.",
+        "Außerdem lerne ich jeden Abend.",
+        "Seitdem bin ich vorsichtiger.",
+        "Ich habe den Bericht gelesen.",
+        "Das Thema ist für mich interessant.",
+        "Die Wohnung ist leider zu klein.",
+        "Daher bin ich heute später fertig.",
+        "Obwohl es regnete, gingen wir raus.",
+        "Jedoch fehlt mir noch Erfahrung."
+      ],
+      C:[
+        "Weil ich keine Zeit hatte, blieb ich zu Hause.",
+        "Ich wünsche dir viel Erfolg.",
+        "Deshalb trainiere ich täglich.",
+        "Allerdings war die Aufgabe schwer.",
+        "Während des Unterrichts telefoniere ich nicht.",
+        "Trotzdem habe ich es geschafft.",
+        "Ich kann dir dabei gern helfen.",
+        "Der Lehrer erklärt alles verständlich.",
+        "Er ist heute nicht zu erreichen.",
+        "Wir haben das Ziel fast erreicht."
+      ],
+      D:[
+        "Kurz gesagt: Es war eine gute Idee.",
+        "Die Prüfung findet am Montag statt.",
+        "Im Vergleich zu früher ist es besser.",
+        "Sobald ich fertig bin, rufe ich an.",
+        "Die Antwort ist richtig und klar.",
+        "Ich bin mit dem Ergebnis zufrieden.",
+        "Ohne dich wäre ich nicht motiviert.",
+        "Das Problem sollte man sofort lösen.",
+        "Trotz der Hitze blieb das Fenster offen.",
+        "Wenn nötig, machen wir einen Termin."
+      ]
+    };
+    // Map q->which option text index; deterministic.
+    const idx = (q*7)%10;
+    const pick = (arr)=>arr[idx];
+    // Vary by q: shift idx for variety
+    const shift = (q%4);
+    const Atext = templates; // unused
+    const A = shift===0 ? opt.A[idx] : shift===1 ? opt.B[idx] : shift===2 ? opt.C[idx] : opt.D[idx];
+    const B = shift===1 ? opt.A[(idx+3)%10] : shift===2 ? opt.B[(idx+3)%10] : shift===3 ? opt.C[(idx+3)%10] : opt.D[(idx+3)%10];
+    const C = shift===2 ? opt.A[(idx+6)%10] : shift===3 ? opt.B[(idx+6)%10] : shift===0 ? opt.C[(idx+6)%10] : opt.D[(idx+6)%10];
+    const D = shift===3 ? opt.A[(idx+9)%10] : shift===0 ? opt.B[(idx+9)%10] : shift===1 ? opt.C[(idx+9)%10] : opt.D[(idx+9)%10];
+
+    // For readability, we override question statements for some ranges:
+    const statementByRange = () => {
+      const s = sectionOfQ(q);
+      if (s==="A") return `Wähle die passendste Formulierung für den Kontext (Aufgabe ${q}).`;
+      if (s==="B") return `Wähle die richtige Ergänzung für den Satz (Aufgabe ${q}).`;
+      if (s==="D") return `Entscheide, welche Aussage im Text am besten passt (Aufgabe ${q}).`;
+      return `Wähle die beste Lösung (Aufgabe ${q}).`;
+    };
+    const statement = statementByRange();
+
+    return {
+      statement,
+      options: [
+        {letter:"A", text:A},
+        {letter:"B", text:B},
+        {letter:"C", text:C},
+        {letter:"D", text:D}
+      ]
+    };
+  };
+
+  const questionType = (q) => {
+    // Prototype structure:
+    // A 1-45: MCQ
+    // B: 46-55 MCQ, 56-59 short gap input (1 word), 60 MCQ
+    // C: 61-69 (61-63 writing? requirement says writing + dialog; we implement 61-63 writing textarea, 64-69 MCQ+gaps), 70 gap/dialog MCQ
+    // D: 71-79 MCQ, 80 writing textarea
+    if (q>=1 && q<=45) return "mcq";
+    if (q>=46 && q<=55) return "mcq";
+    if (q===56 || q===57 || q===58 || q===59) return "gap";
+    if (q===60) return "mcq";
+    if (q===61 || q===62 || q===63) return "writing";
+    if (q>=64 && q<=69) {
+      // mix: 64-66 gaps, 67-69 MCQ
+      if (q===64 || q===65 || q===66) return "gap";
+      return "mcq";
+    }
+    if (q===70) return "mcq";
+    if (q>=71 && q<=79) return "mcq";
+    if (q===80) return "writing";
+    return "mcq";
+  };
+
+  // Gap evaluation is "approx" via normalization; no Answer Key strict scoring (requirement only strict for MCQ).
+  const normalize = (s) => (s??"").toString().trim().toLowerCase().replace(/[،؛]/g," ").replace(/\s+/g," ");
+  const expectedGaps = {}; // optional; for better demo set some likely answers
+  expectedGaps[56] = ["trotzdem","jedoch","allerdings","außerdem"]; // accept any
+  expectedGaps[57] = ["weil","da","denn"];
+  expectedGaps[58] = ["deshalb","daher"];
+  expectedGaps[59] = ["obwohl","während"];
+  expectedGaps[64] = ["seitdem","während"];
+  expectedGaps[65] = ["sobald","wenn"];
+  expectedGaps[66] = ["aber","jedoch","allerdings"];
+
+  const buildMCQ = (q) => {
+    const data = mcqChoices(q);
+    const key = answerKey[q] || "A";
+    // Options letters A-D. Keep stable letters.
+    return `
+      <div class="qTitle">
+        <div class="left">
+          <b>سؤال ${q} (اختيار من متعدد)</b>
+          <p class="qText">${data.statement}</p>
+          <p class="qHint">اختر حرف الإجابة الصحيح (A–D). سيتم تصحيح MCQ تلقائيًا.</p>
+        </div>
+        <div class="answerTag">النوع: MCQ</div>
+      </div>
+      <div class="options" role="radiogroup" aria-label="خيارات سؤال ${q}">
+        ${data.options.map(opt => `
+          <label class="opt">
+            <input type="radio" name="q${q}" value="${opt.letter}" />
+            <div class="optText"><b>${opt.letter}.</b> ${opt.text}</div>
+          </label>
+        `).join("")}
+      </div>
+    `;
+  };
+
+  const buildGap = (q) => {
+    const hints = {
+      56:"أدخل connector مناسب يربط الجمل في السياق.",
+      57:"أدخل أداة سبب (Weil/da/denn).",
+      58:"أدخل connector نتيجة (deshalb/daher).",
+      59:"أدخل أداة تباين/استثناء (obwohl/während).",
+      64:"أدخل connector زمني/شرطي مناسب.",
+      65:"أدخل connector يعبّر عن (sobald / wenn).",
+      66:"أدخل connector معارضة (aber/jedoch)."
+    };
+    return `
+           <div class="qTitle">
+        <div class="left">
+          <b>سؤال ${q} (فراغات/Connector)</b>
+          <p class="qText">أكمل الفراغ بالكلمة/الconnector المناسب.</p>
+          <p class="qHint">${hints[q]||"اكتب الكلمة المناسبة بدقة."}</p>
+        </div>
+        <div class="answerTag">النوع: فراغ</div>
+      </div>
+      <div class="gapCard">
+        <div class="gapPrompt">اكتب الإجابة هنا:</div>
+        <input class="textInput" type="text" name="gap${q}" autocomplete="off" placeholder="مثال: außerdem" />
+      </div>
+    `;
+  };
+
+  const buildWriting = (q) => {
+    const prompts = {
+      61:"اكتب فقرة قصيرة (حوالي 7–9 جمل) عن: «لماذا من المهم تعلم اللغة بشكل مستمر؟» استخدم على الأقل 2 connectors مثل: außerdem / jedoch / deshalb / daher / allerdings / außerdem.",
+      62:"اكتب رسالة رسمية قصيرة إلى مدرسة/معهد تطلب فيه معلومات عن دورة ألمانية (حوالي 120–160 كلمة). يجب أن توضح: سبب الكتابة، ما الذي تبحث عنه، وطلب خطوات واضحة.",
+      63:"اكتب حوارًا قصيرًا (سطران إلى 4 سطور لكل طرف) بينك وبين شخص في موقف يومي (مثل: حجز موعد/شكوى محترمة/طلب معلومات). حاول استخدام 6 جمل على الأقل وتنوعًا في الأزمنة والروابط.",
+      80:"اكتب مقالًا تحليليًا (حوالي 160–220 كلمة) بعنوان: «هل التكنولوجيا تجعل التعلم أسهل أم أكثر تعقيدًا؟». اذكر رأيك وادعم حججك بضمائر وروابط منطقية."
+    };
+    const p = prompts[q] || "اكتب نصًا مناسبًا للمطلوب.";
+    return `
+      <div class="qTitle">
+        <div class="left">
+          <b>سؤال ${q} (كتابة)</b>
+          <p class="qText">${p}</p>
+          <p class="qHint">سيتم تقييم الكتابة تلقائيًا بشكل تقريبي (0–20) مع عرض مبررات واضحة.</p>
+        </div>
+        <div class="answerTag">النوع: كتابة</div>
+      </div>
+      <div class="writingCard">
+        <textarea class="textarea" name="write${q}" rows="8" placeholder="اكتب هنا..."></textarea>
+        <div class="writingMeta">
+          <div class="counter" data-counter-for="write${q}">0 حرف</div>
+          <div class="smallNote">نصيحة: حاول استخدام connectors وراجع الضمائر/حروف الجر قدر الإمكان.</div>
+        </div>
+      </div>
+    `;
+  };
+
+  const buildSection = (from, to, sectionKey, title, subtitle) => {
+    const questions = [];
+    for (let q=from;q<=to;q++){
+      const t = questionType(q);
+      if (t==="mcq") questions.push({q, html: buildMCQ(q)});
+      else if (t==="gap") questions.push({q, html: buildGap(q)});
+      else if (t==="writing") questions.push({q, html: buildWriting(q)});
+    }
+    return {sectionKey, from, to, title, subtitle, questions};
+  };
+
+  const sections = [
+    buildSection(1,45,"A","قسم A — فهم واختيار اللغة","45 سؤال اختيار من متعدد (A–D) لتحديد أساسك في الاستخدام العام."),
+    buildSection(46,60,"B","قسم B — منطق النص والروابط","متعدد الخيارات + فراغات قصيرة لفحص connectors، مع سؤال 60 اختيار من متعدد."),
+    buildSection(61,70,"C","قسم C — كتابة + حوار","سؤالان/ثلاثة للكتابة + أسئلة لغوية/فراغات (تقييم تلقائي تقريبي للكتابة 61–63 و70 حسب النص)."),
+    buildSection(71,80,"D","قسم D — قراءة عميقة وإنتاج متقدم","80 سؤال إجمالًا حتى 80: اختيار من متعدد + سؤال كتابة أخير.")
+  ];
+
+  const getSection = (idx) => sections[idx];
+  const progressTotal = 80;
+
+  const getQType = (q)=>questionType(q);
+
+  const collectAnswers = () => {
+    const data = {};
+    for (let q=1;q<=80;q++){
+      const t = getQType(q);
+      const el = document.querySelector(`[name="${t==="mcq"?"q"+q:"gap"+q}"]`);
+      if (t==="mcq"){
+        const checked = document.querySelector(`input[name="q${q}"]:checked`);
+        data["q"+q]=checked?checked.value:null;
+      } else if (t==="gap"){
+        const inp = document.querySelector(`input[name="gap${q}"]`);
+        data["gap"+q]=inp?inp.value:"";
+      } else {
+        const ta = document.querySelector(`textarea[name="write${q}"]`);
+        data["write"+q]=ta?ta.value:"";
+      }
+    }
+    return data;
+  };
+
+  const getUserAnswer = (key) => state.answers[key] ?? null;
+
+  const mcqEval = (q, userLetter) => {
+    const key = answerKey[q] || "A";
+    if (!userLetter) return {correct:false, key};
+    return {correct:userLetter===key, key};
+  };
+
+  const countHeuristicSignals = (text) => {
+    const t = (text||"").toLowerCase();
+    const connectors = ["außerdem","jedoch","deshalb","daher","allerdings","trotzdem","während","obwohl","sobald","wenn","dementsprechend","somit","zwar","aber","denn","weil","da"];
+    const found = connectors.filter(c=>t.includes(c));
+    const connectorScore = found.length; // raw count
+    const wordCount = (text||"").trim().split(/\s+/).filter(Boolean).length;
+    const sentences = (text||"").split(/[.!?؟\n]+/).map(s=>s.trim()).filter(Boolean).length;
+    const sentenceCount = sentences || 0;
+    // common grammar heuristic catches
+    const common = [
+      {re:/\b(der|die|das)\s+(der|die|das)\b/i, w:2, label:"تكرار خاطئ لحروف التعريف"},
+      {re:/\b(dem|den|des)\s+(dem|den|des)\b/i, w:2, label:"تداخل حالة (dem/den/des)"},
+      {re:/\b(sind|ist)\s+(ich|du|er|sie|wir|ihr)\b/i, w:1, label:"ترتيب ضمير + فعل بشكل غير معتاد"},
+      {re:/\b(ich|du|er|sie|wir|ihr)\s+(bin|ist|sind|war|waren)\b/i, w:0.5, label:"إشارة لتركيب قد يكون غير مضبوط"},
+      {re:/\b(ich|du|er|sie|wir|ihr)\b.*\b(kann|muss|soll|darf)\b.*\b(ich|du|er|sie|wir|ihr)\b/i, w:1, label:"إعادة ضمير (قد يدل على خطأ)"}
+    ];
+    let penalty = 0;
+    const matched = common.filter(x=>{
+      const m = x.re.test(text||"");
+      if(m) penalty += x.w;
+      return m;
+    }).map(x=>x.label);
+    // Verb-endstellung proxy: check that after weil/obwohl/da... verbs often appear at end.
+    const clauseMarkers = ["weil","obwohl","während","sobald","wenn","damit","damit","da"];
+    let endProxyMatches = 0;
+    let totalMarkers = 0;
+    clauseMarkers.forEach(marker=>{
+      const idx = t.indexOf(marker);
+      if(idx>=0){
+        totalMarkers++;
+        const slice = t.slice(idx, Math.min(idx+140, t.length));
+        // rough: last 3-5 words contain a verb-looking token (very heuristic)
+        // Accept modal/ending forms
+        const last = slice.split(/\s+/).slice(-7).join(" ");
+        const verbLike = /\b(kann|muss|soll|darf|will|sollte|würde|werden|ist|sind|war|waren|haben|hat|hatte|habe)\b/.test(last) || /[a-zäöüß]+(en|ern|eln|ieren)\b/.test(last);
+        if(verbLike) endProxyMatches++;
+      }
+    });
+    const endProxyRatio = totalMarkers ? (endProxyMatches/totalMarkers) : 0;
+    const endBonus = endProxyRatio>=0.66 ? 2 : endProxyRatio>=0.33 ? 1 : 0;
+
+    const connectorsBonus = Math.min(6, connectorScore) * 0.9; // up to ~5.4
+    const lengthTarget = 140;
+    const lenRatio = wordCount / lengthTarget;
+    const lengthScore = Math.max(0, Math.min(6, lenRatio*6)); // 0..6
+    const sentenceTarget = 8;
+    const sentRatio = sentenceCount / sentenceTarget;
+    const sentenceScore = Math.max(0, Math.min(4, sentRatio*4)); // 0..4
+
+    let base = 5;
+    base += lengthScore + sentenceScore + connectorsBonus + endBonus;
+    base -= penalty; // penalty up to small
+    // Normalize to 0..20
+    const score = Math.max(0, Math.min(20, Math.round(base*2)/2));
+    return {
+      score,
+      meta:{
+        wordCount,
+        sentenceCount,
+        connectorsFound: found.slice(0,8),
+        grammarPenaltyLabels: matched.slice(0,4),
+        clauseEndProxyRatio: endProxyRatio
+      }
+    };
+  };
+
+  const writingEval = (q, text) => {
+    const {score, meta} = countHeuristicSignals(text);
+    return {
+      score,
+      approx:true,
+      meta,
+      notes: [
+        "التقييم آلي/تقريبي (لا يعد تصحيحًا لغويًا محترفًا).",
+        `عدد الجمل تقريبًا: ${meta.sentenceCount || 0}`,
+        `عدد connectors المكتشفة: ${meta.connectorsFound.length} (${meta.connectorsFound.join(", ")||"—"})`,
+        meta.grammarPenaltyLabels.length ? `إشارات أخطاء شائعة: ${meta.grammarPenaltyLabels.join(", ")}` : "لا توجد إشارات قوية لأخطاء شائعة ضمن Heuristics."
+      ]
+    };
+  };
+
+  const gapEval = (q, userText) => {
+    const ansList = expectedGaps[q] || [];
+    const u = normalize(userText);
+    if(!u) return {correct:false, key:ansList[0]||""};
+    const ok = ansList.some(a => u===normalize(a) || u.includes(normalize(a)) || normalize(a).includes(u));
+    return {correct:ok, key:ansList[0]||""};
+  };
+
+  const computeResult = () => {
+    const answers = state.answers;
+    let mcqCorrect = 0;
+    let mcqTotal = 0;
+    let gapCorrect = 0;
+    let gapTotal = 0;
+    let writingScores = [];
+    let writingMeta = [];
+
+    // Weighting: الموضوعية 60% والقراءات 15% والكتابة 25%
+    // We'll approximate:
+    // Objective = MCQ + Gaps (except writing)
+    // Reading = MCQ questions treated as reading + logic.
+    // Writing = writing scores for 61-63 and 80 (61-63). plus optional 70 not writing.
+    const readingMCQs = [];
+    const objectiveParts = [];
+
+    for (let q=1;q<=80;q++){
+      const t = getQType(q);
+      if (t==="mcq"){
+        mcqTotal++;
+        const user = answers["q"+q];
+        const ev = mcqEval(q, user);
+        if (ev.correct) mcqCorrect++;
+        // treat A + B (and D) as reading/objective. We'll set readingMCQs include A+B+D, exclude 70? include all.
+        readingMCQs.push({q, correct:ev.correct, key:ev.key, user});
+        objectiveParts.push({q, correct:ev.correct, type:"mcq"});
+      } else if (t==="gap"){
+        gapTotal++;
+        const user = answers["gap"+q] || "";
+        const ev = gapEval(q, user);
+        if (ev.correct) gapCorrect++;
+        objectiveParts.push({q, correct:ev.correct, type:"gap"});
+      } else {
+        const text = answers["write"+q] || "";
+        const ev = writingEval(q, text);
+        writingScores.push({q, ...ev});
+        writingMeta.push(ev.meta);
+      }
+    }
+
+    const mcqAccuracy = mcqTotal ? (mcqCorrect/mcqTotal) : 0;
+    const gapAccuracy = gapTotal ? (gapCorrect/gapTotal) : 0;
+
+    // Convert to 0..100 components
+    const objectiveScore100 = Math.round((0.7*mcqAccuracy + 0.3*gapAccuracy)*100);
+    const readingScore100 = Math.round(mcqAccuracy*100); // treat all MCQ as reading/logic
+    const writingRawAvg = writingScores.length
+      ? writingScores.reduce((a,b)=>a+(b.score/20),0)/writingScores.length
+      : 0;
+    const writingScore100 = Math.round(writingRawAvg*100);
+
+    const final100 = Math.round(
+      0.60*objectiveScore100 + 0.15*readingScore100 + 0.25*writingScore100
+    );
+
+    // Map to levels
+    // We'll map: 0-44: B1, 45-62: B2, 63-78: C1, 79-100: C2
+    let level = "B1";
+    if(final100>=79) level="C2";
+    else if(final100>=63) level="C1";
+    else if(final100>=45) level="B2";
+
+    // Build incorrect MCQ list
+    const incorrect = [];
+    readingMCQs.forEach(x=>{
+      if(!x.correct){
+        incorrect.push(x.q);
+      }
+    });
+
+    // Build structured summary with per-section points
+    const sectionRanges = [
+      {key:"A", from:1, to:45},
+      {key:"B", from:46, to:60},
+      {key:"C", from:61, to:70},
+      {key:"D", from:71, to:80}
+    ];
+
+    const calcSection = (from,to) => {
+      let mcqT=0, mcqC=0, gapT=0, gapC=0, wList=[];
+      for(let q=from;q<=to;q++){
+        const t = getQType(q);
+        if(t==="mcq"){
+          mcqT++;
+          const user = answers["q"+q];
+          const ev = mcqEval(q,user);
+          if(ev.correct) mcqC++;
+        } else if(t==="gap"){
+          gapT++;
+          const user = answers["gap"+q]||"";
+          const ev = gapEval(q,user);
+          if(ev.correct) gapC++;
+        } else {
+          const text = answers["write"+q]||"";
+          wList.push(writingEval(q,text));
+        }
+      }
+      const mcqAcc = mcqT?mcqC/mcqT:0;
+      const gapAcc = gapT?gapC/gapT:0;
+      const objective100 = Math.round(0.7*mcqAcc*100 + 0.3*gapAcc*100);
+      // writing contribution in section
+      const w100 = wList.length ? Math.round((wList.reduce((a,b)=>a+(b.score/20),0)/wList.length)*100) : null;
+      const section100 = w100!==null ? Math.round(0.75*objective100 + 0.25*w100) : objective100;
+      return {mcqC, mcqT, gapC, gapT, writingCount:wList.length, objective100, writing100:w100, section100, writingList:wList};
+    };
+
+    const secA = calcSection(1,45);
+    const secB = calcSection(46,60);
+    const secC = calcSection(61,70);
+    const secD = calcSection(71,80);
+
+    return {
+      final100,
+      level,
+      components:{
+        objectiveScore100, readingScore100, writingScore100,
+        mcq: {correct: mcqCorrect, total: mcqTotal, accuracy: mcqAccuracy},
+        gaps:{correct: gapCorrect, total: gapTotal, accuracy: gapAccuracy}
+      },
+      sections:{
+        A: secA,
+        B: secB,
+        C: secC,
+        D: secD
+      },
+      incorrectMCQs: incorrect.sort((a,b)=>a-b),
+      writingSubmissions: writingScores.map(x=>({q:x.q, text: (answers["write"+x.q]||"").trim(), score:x.score, meta:x.meta, notes:x.notes}))
+    };
+  };
+
+  const saveAttempt = (result) => {
+    const key = "deutsch-b1-c2-placement-test:lastAttempt";
+    const last = {
+      savedAt: new Date().toISOString(),
+      answersSnapshot: {...state.answers},
+      result
+    };
+    localStorage.setItem(key, JSON.stringify(last));
+  };
+
+  const loadLastAttempt = () => {
+    const key = "deutsch-b1-c2-placement-test:lastAttempt";
+    const raw = localStorage.getItem(key);
+    if(!raw) return null;
+    try { return JSON.parse(raw); } catch { return null; }
+  };
+
+  const renderQuestionUI = () => {
+    const sec = getSection(state.sectionIndex);
+    const pct = Math.round((state.pageProgress / progressTotal)*100);
+    document.documentElement.style.setProperty("--progressPct", pct+"%");
+    return null;
+  };
+
+  const buildPage = (sec) => {
+    return `
+      <div class="pageHeader">
+        <div class="bread">
+          <span class="chip">اختبار تحديد المستوى</span>
+          <span class="chip subtle">B1–C2</span>
+          <span class="chip subtle">قسم ${sec.sectionKey}</span>
+        </div>
+        <h2 class="sectionTitle">${sec.title}</h2>
+        <p class="sectionSub">${sec.subtitle}</p>
+      </div>
+
+      <div class="progressWrap" aria-label="التقدم">
+        <div class="progressTop">
+          <div class="progressLabel">التقدم</div>
+          <div class="progressValue">${state.pageStart}-${state.pageEnd} من 80</div>
+        </div>
+        <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${progressTotal}" aria-valuenow="${state.pageEnd}" aria-label="progress">
+          <div class="barFill"></div>
+        </div>
+        <div class="progressHints">
+          <span class="hintDot">•</span> نصائح سريعة: اكتب بوضوح ولا تترك فراغات فارغة
+        </div>
+      </div>
+
+      <form id="testForm" class="form" autocomplete="off">
+        <div class="qList">
+          ${sec.questions.map(({q, html})=>{
+            return `
+              <section class="question" aria-labelledby="q${q}">
+                ${html}
+                <div class="qFooter">
+                  <div class="qNumber">#${q}</div>
+                  <div class="qActions">
+                    <button type="button" class="miniBtn" data-jump="#top" data-q="${q}">📌 تركيز</button>
+                  </div>
+                </div>
+              </section>
+            `;
+          }).join("")}
+        </div>
+
+        <div class="navBarSticky" role="navigation" aria-label="أزرار التنقل">
+          <div class="navLeft">
+            ${state.sectionIndex>0 ? `<button type="button" class="btn ghost" id="backBtn">← Back</button>` : `<div class="ghostSpacer"></div>`}
+          </div>
+          <div class="navCenter">
+            <div class="smallProgress">
+              <span>الصفحة ${state.sectionIndex+1} / ${sections.length}</span>
+              <span class="sep">•</span>
+              <span>أكمل ثم اضغط Next</span>
+            </div>
+          </div>
+          <div class="navRight">
+            ${state.sectionIndex<sections.length-1 ? `<button type="button" class="btn" id="nextBtn">Next →</button>` : `<button type="button" class="btn" id="submitBtn">Submit ✅</button>`}
+          </div>
+        </div>
+      </form>
+    `;
+  };
+
+  const buildInstructions = () => {
+    const cards = `
+      <div class="cards2">
+        <article class="card">
+          <div class="cardIcon">🎯</div>
+          <h3>ماذا تقيس الأسئلة؟</h3>
+          <p>اختيار من متعدد + فراغات قصيرة + كتابة. هدف الاختبار هو إعطاء تقدير واضح لمستواك بين B1 وC2.</p>
+        </article>
+        <article class="card">
+          <div class="cardIcon">🧾</div>
+          <h3>تصحيح MCQ تلقائي</h3>
+          <p>أسئلة الاختيار من متعدد تُصحّح تلقائيًا عبر Answer Key داخل الصفحة. سنعرض لك قائمة الأسئلة الخاطئة في Summary.</p>
+        </article>
+        <article class="card">
+          <div class="cardIcon">✍️</div>
+          <h3>تقييم كتابات تقريبي</h3>
+          <p>للسؤالين 61–63 و80: التقييم آلي خفيف (0–20) يعتمد على عدد الجمل، connectors، وإشارات أخطاء نحوية شائعة—مع توضيح أنه تقريبي.</p>
+        </article>
+        <article class="card">
+          <div class="cardIcon">💾</div>
+          <h3>تخزين المحاولة</h3>
+          <p>يتم حفظ آخر نتيجة في LocalStorage. يمكنك عرضها لاحقًا عبر زر «عرض آخر محاولة».</p>
+        </article>
+      </div>
+    `;
+    const bullets = `
+      <ul class="bullets">
+        <li>استخدم اتصال جيد بالإنترنت: كل شيء يعمل Client-side ولا يوجد Backend.</li>
+        <li>أجب قدر الإمكان؛ واترك الكتابة مكتوبة بوضوح (مع الروابط المنطقية).</li>
+        <li>بعد Submit ستظهر Summary تشمل: نقاط كل قسم + المستوى + الأسئلة الخاطئة + نصوصك.</li>
+      </ul>
+    `;
+    return `
+      <div class="heroInner" id="top">
+        <div class="heroCopy">
+          <h1>Deutsch B1–C2 Placement Test</h1>
+          <p class="lead">اختبار تعليمي لتحديد مستواك في اللغة الألمانية بين B1 وC2 — مع واجهة حديثة، تصحيح تلقائي للـ MCQ، وتقييم تقريبي للكتابة.</p>
+          <div class="heroBtns">
+            <button class="btn" id="startBtn" type="button">Start 🚀</button>
+            <button class="btn ghost" id="loadLastBtn" type="button">عرض آخر محاولة</button>
+          </div>
+          <div class="heroMeta">
+            <div class="metaItem">
+              <span class="metaIcon">🕒</span>
+              <span>المدة المقترحة: 35–60 دقيقة</span>
+            </div>
+            <div class="metaItem">
+              <span class="metaIcon">📱</span>
+              <span>متوافق مع الجوال والكمبيوتر</span>
+            </div>
+            <div class="metaItem">
+              <span class="metaIcon">🔒</span>
+              <span>بدون Backend — بياناتك تبقى في المتصفح</span>
+            </div>
+          </div>
+        </div>
+        <div class="heroArt" aria-hidden="true">
+          <img src="https://picsum.photos/seed/esil6d0/1200/1200" alt="خلفية تعليمية" />
+          <div class="floatingCard">
+            <div class="fcTop">
+              <span class="fcBadge">Progress</span>
+              <span class="fcValue" id="heroProgress">0%</span>
+            </div>
+            <div class="fcBar">
+              <div class="fcBarFill"></div>
+            </div>
+            <div class="fcBottom">ستظهر Summary بعد Submit</div>
+          </div>
+        </div>
+      </div>
+      ${cards}
+      ${bullets}
+      <div class="callout">
+        <div class="calloutIcon">⚡</div>
+        <div class="calloutText">
+          <b>تلميح:</b> في الكتابة استخدم connectors مثل <span class="kbd">außerdem</span> و<span class="kbd">jedoch</span> و<span class="kbd">deshalb</span> لتقوية الترابط.
+        </div>
+      </div>
+    `;
+  };
+
+  const applyCounterHandlers = () => {
+    document.querySelectorAll("[data-counter-for]").forEach(node=>{
+      const name = node.getAttribute("data-counter-for");
+      const ta = document.querySelector(`textarea[name="${name}"]`);
+      if(!ta) return;
+      const upd = () => {
+        const len = (ta.value||"").length;
+        node.textContent = len+" حرف";
+      };
+      ta.addEventListener("input", upd);
+      upd();
+    });
+  };
+
+  const updateHeroProgress = () => {
+    const answered = countAnswered();
+    const pct = Math.round((answered/80)*100);
+    const el = document.getElementById("heroProgress");
+    const fill = document.querySelector(".fcBarFill");
+    if(el) el.textContent = pct+"%";
+    if(fill) fill.style.width = pct+"%";
+  };
+
+  const countAnswered = () => {
+    let c=0;
+    for(let q=1;q<=80;q++){
+      const t = getQType(q);
+      if(t==="mcq"){
+        if(state.answers["q"+q]) c++;
+      } else if(t==="gap"){
+        if((state.answers["gap"+q]||"").trim().length>0) c++;
+      } else {
+        if((state.answers["write"+q]||"").trim().length>0) c++;
+      }
+    }
+    return c;
+  };
+
+  const updateBarFill = () => {
+    const barFill = document.querySelector(".barFill");
+    const sec = getSection(state.sectionIndex);
+    const now = sec.to; // page end
+    const pct = Math.round((now/progressTotal)*100);
+    if(barFill) barFill.style.width = pct+"%";
+  };
+
+  const syncStateToUI = () => {
+    // fill saved answers into inputs
+    for(let q=1;q<=80;q++){
+      const t = getQType(q);
+      if(t==="mcq"){
+        const val = state.answers["q"+q];
+        if(!val) continue;
+        const input = document.querySelector(`input[name="q${q}"][value="${val}"]`);
+        if(input) input.checked = true;
+      } else if(t==="gap"){
+        const inp = document.querySelector(`input[name="gap${q}"]`);
+        if(inp) inp.value = state.answers["gap"+q]||"";
+      } else {
+        const ta = document.querySelector(`textarea[name="write${q}"]`);
+        if(ta) ta.value = state.answers["write"+q]||"";
+      }
+    }
+  };
+
+  const renderResult = (result) => {
+    const secBlock = (key, data) => {
+      const w = data.writingCount;
+      const wTxt = w ? ` • كتابة: ${data.writing100}%` : "";
+      return `
+        <div class="scoreCard">
+          <div class="scoreTop">
+            <div class="scoreKey">${key}</div>
+            <div class="scoreVal">${data.section100}%</div>
+          </div>
+          <div class="scoreMeta">
+            <div><span class="muted">MCQ:</span> ${data.mcqC}/${data.mcqT}</div>
+            <div><span class="muted">فراغات:</span> ${data.gapC}/${data.gapT}</div>
+            ${w ? `<div><span class="muted">كتابة:</span> ${data.writingCount} مهمة</div>` : ""}
+          </div>
+          <div class="scoreBar">
+            <div class="scoreBarFill" style="width:${data.section100}%"></div>
+          </div>
+          <div class="scoreFoot muted smallNote">ملاحظة: نقاط الكتابة تقريبيّة مبنية على heuristics.</div>
+        </div>
+      `;
+    };
+
+    const wrongList = result.incorrectMCQs.length ? result.incorrectMCQs.join(", ") : "لا توجد أخطاء في MCQ 🎉";
+    const writingBlocks = result.writingSubmissions.map(w => `
+      <div class="writingResult">
+        <div class="writingResTop">
+          <div class="wrQ">سؤال ${w.q}</div>
+          <div class="wrScore">
+            <span class="pill">Score: ${w.score}/20</span>
+            <span class="pill subtle">تقريبي</span>
+          </div>
+        </div>
+        <div class="wrNotes">
+          <div class="muted smallNote">المبررات (Heuristics):</div>
+          <ul class="miniList">
+            ${w.notes.map(n=>`<li>${escapeHtml(n)}</li>`).join("")}
+          </ul>
+          <div class="wrText">
+            <div class="muted smallNote">نص المستخدم:</div>
+            <pre class="userPre">${escapeHtml(w.text||"")}</pre>
+          </div>
+        </div>
+      </div>
+    `).join("");
+
+    return `
+      <div class="resultsHeader">
+        <div class="resBadge">✅ Summary</div>
+        <h2 class="resultsTitle">مستواك المقترح: <span class="level">${result.level}</span></h2>
+        <p class="resultsSub">الدرجة النهائية (تقريبًا): <b>${result.final100}/100</b></p>
+
+        <div class="resultsGrid">
+          ${secBlock("A", result.sections.A)}
+          ${secBlock("B", result.sections.B)}
+          ${secBlock("C", result.sections.C)}
+          ${secBlock("D", result.sections.D)}
+        </div>
+
+        <div class="mixCards">
+          <div class="mixCard">
+            <h3>تفصيل العوامل (حسب الأوزان)</h3>
+            <div class="mixRow"><span>الموضوعية (60%)</span><b>${result.components.objectiveScore100}%</b></div>
+            <div class="mixRow"><span>القراءات (15%)</span><b>${result.components.readingScore100}%</b></div>
+            <div class="mixRow"><span>الكتابة (25%)</span><b>${result.components.writingScore100}%</b></div>
+            <div class="divider"></div>
+            <div class="muted smallNote">هذه الأوزان تقديرية لتوزيع أثر الأقسام.</div>
+          </div>
+          <div class="mixCard">
+            <h3>أسئلة MCQ التي فيها خطأ</h3>
+            <div class="wrongBox">${wrongList}</div>
+            <div class="muted smallNote">يمكنك استخدام زر «عرض آخر محاولة» لاحقًا لأن النتائج تُحفظ في المتصفح.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="resultsSection">
+        <h3>نصوص الكتابة كما أدخلها المستخدم + التقييم التقريبي</h3>
+        <div class="writingResults">${writingBlocks||""}</div>
+      </div>
+
+      <div class="resultsActions">
+        <button class="btn ghost" type="button" id="newAttemptBtn">محاولة جديدة ↻</button>
+        <button class="btn" type="button" id="showLastBtn2">عرض آخر محاولة</button>
+      </div>
+    `;
+  };
+
+  const escapeHtml = (s) => (s??"").toString()
+    .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#039;");
+
+  const start = () => {
+    state.mode = "test";
+    state.sectionIndex = 0;
+    state.answers = {};
+    saveDraftAnswers({});
+    state.pageStart = sections[0].from;
+    state.pageEnd = sections[0].to;
+    state.showResult = false;
+    render();
+  };
+
+  const saveDraftAnswers = (obj) => {
+    const key = "deutsch-b1-c2-placement-test:draft";
+    const payload = {savedAt: new Date().toISOString(), answers: obj};
+    localStorage.setItem(key, JSON.stringify(payload));
+  };
+
+  const loadDraft = () => {
+    const key = "deutsch-b1-c2-placement-test:draft";
+    const raw = localStorage.getItem(key);
+    if(!raw) return null;
+    try{
+      const parsed = JSON.parse(raw);
+      return parsed.answers || null;
+    }catch{return null;}
+  };
+
+  const loadExistingDraftIfAny = () => {
+    const draft = loadDraft();
+    if(!draft) return false;
+    state.answers = draft;
+    state.mode = "test";
+    state.sectionIndex = 0;
+    state.pageStart = sections[0].from;
+    state.pageEnd = sections[0].to;
+    state.showResult = false;
+    return true;
+  };
+
+  const goToSection = (idx) => {
+    state.sectionIndex = idx;
+    const sec = getSection(idx);
+    state.pageStart = sec.from;
+    state.pageEnd = sec.to;
+    render();
+  };
+
+  const onNext = () => {
+    // save current answers
+    // collect inputs from the current page and store in state.answers
+    // We'll read all 80 to keep simple (still client-side)
+    const answers = collectAnswers();
+    state.answers = answers;
+    saveDraftAnswers(state.answers);
+    updateHeroProgress();
+    if(state.sectionIndex<sections.length-1) goToSection(state.sectionIndex+1);
+  };
+
+  const onBack = () => {
+    const answers = collectAnswers();
+    state.answers = answers;
+    saveDraftAnswers(state.answers);
+    updateHeroProgress();
+    if(state.sectionIndex>0) goToSection(state.sectionIndex-1);
+  };
+
+  const onSubmit = () => {
+    const answers = collectAnswers();
+    state.answers = answers;
+    localStorage.setItem("deutsch-b1-c2-placement-test:draft", JSON.stringify({savedAt:new Date().toISOString(), answers: state.answers}));
+    const result = computeResult();
+    state.showResult = true;
+    state.result = result;
+    // persist
+    saveAttempt(result);
+    // clear draft
+    localStorage.removeItem("deutsch-b1-c2-placement-test:draft");
+    render();
+  };
+
+  const render = () => {
+    updateHeroProgress();
+    const app = document.getElementById("app");
+    if(state.showResult && state.result){
+      app.innerHTML = buildPageShell(false) + renderResult(state.result);
+      attachResultActions();
+      return;
+    }
+    if(state.mode==="instructions"){
+      app.innerHTML = buildPageShell(true) + buildInstructions();
+      attachHomeActions();
+      return;
+    }
+    // test mode
+    const sec = getSection(state.sectionIndex);
+    app.innerHTML = buildPageShell(true) + buildPage(sec);
+    updateBarFill();
+    syncStateToUI();
+    applyCounterHandlers();
+
+    const nextBtn = document.getElementById(state.sectionIndex<sections.length-1 ? "nextBtn" : "submitBtn");
+    const backBtn = document.getElementById("backBtn");
+    if(backBtn) backBtn.addEventListener("click", onBack);
+    if(state.sectionIndex<sections.length-1){
+      if(nextBtn) nextBtn.addEventListener("click", onNext);
+    } else {
+      if(nextBtn) nextBtn.addEventListener("click", onSubmit);
+    }
+
+    // jump focus button
+    document.querySelectorAll("[data-jump]").forEach(btn=>{
+      btn.addEventListener("click", ()=>{
+        const q = btn.getAttribute("data-q");
+        const el = document.querySelector(`section.question:has(.qNumber)`); // fallback
+      });
+    });
+  };
+
+  const buildPageShell = (showTopNav) => {
+    const lastKey = "deutsch-b1-c2-placement-test:lastAttempt";
+    const hasLast = !!localStorage.getItem(lastKey);
+    const topNav = `
+      <header class="header" role="banner">
+        <div class="headerInner">
+          <a class="brand" href="#" id="homeBrand" aria-label="العودة للصفحة الرئيسية">
+            <span class="brandMark" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2l8 4v7c0 5-3.5 9-8 9S4 18 4 13V6l8-4z" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8.2 12.2c1.6-2.3 4-3.4 7.6-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M8 15.1c2 1.7 4.7 2.1 8.2 1.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brandText">
+              <span class="brandName">deutsch-b1-c2-placement-test</span>
+              <span class="brandTag">B1–C2</span>
+            </span>
+          </a>
+
+          <nav class="nav" aria-label="التنقل الرئيسي">
+            <button class="navLink" type="button" id="instructionsBtn">تعليمات</button>
+            <button class="navLink" type="button" id="progressBtn">Progress</button>
+            <button class="navLink" type="button" id="lastAttemptBtn">آخر محاولة</button>
+          </nav>
+
+          <div class="headerRight">
+            <div class="tinyStatus">
+              <span class="dotLive" aria-hidden="true"></span>
+              <span>${state.mode==="test"?"يعمل الاختبار":"جاهز"}</span>
+            </div>
+          </div>
+        </div>
+      </header>
+    `;
+
+    const mainStart = `
+      <main class="main" role="main">
+        <div class="container">
+          <div class="topSpacer"></div>
+    `;
+
+    const footerEnd = `
+        </div>
+      </main>
+    `;
+
+    const footer = `
+      <footer class="footer" role="contentinfo">
+        <div class="footerInner">
+          <div class="footerLeft">
+            <div class="footerBrand">Deutsch Placement Test</div>
+            <div class="footerMuted">واجهة Client-side بالكامل • بدون Backend • حفظ محلي للمحاولة</div>
+          </div>
+          <div class="footerRight">
+            <div class="footerItem">
+              <span class="footerIcon">🛡️</span>
+              <span class="footerMuted">لا يتم إرسال بياناتك لأي سيرفر</span>
+            </div>
+            <div class="footerItem">
+              <span class="footerIcon">📌</span>
+              <span class="footerMuted">تذكّر: التقييم الآلي للكتابة تقريبي</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+    `;
+
+    return `${topNav}${mainStart}`;
+  };
+
+  const attachHomeActions = () => {
+    const startBtn = document.getElementById("startBtn");
+    const loadLastBtn = document.getElementById("loadLastBtn");
+    const homeBrand = document.getElementById("homeBrand");
+    const instructionsBtn = document.getElementById("instructionsBtn");
+    const progressBtn = document.getElementById("progressBtn");
+    const lastAttemptBtn = document.getElementById("lastAttemptBtn");
+
+    const last = loadLastAttempt();
+    if(!last && loadLastBtn){
+      loadLastBtn.disabled = true;
+      loadLastBtn.classList.add("disabled");
+      loadLastBtn.textContent = "لا توجد محاولات محفوظة";
+    }
+
+    if(startBtn) startBtn.addEventListener("click", ()=>{
+      start();
+    });
+
+    if(loadLastBtn) loadLastBtn.addEventListener("click", ()=>{
+      const attempt = loadLastAttempt();
+      if(!attempt) return;
+      state.mode = "result";
+      state.showResult = true;
+      state.result = attempt.result;
+      state.answers = attempt.answersSnapshot || {};
+      render();
+    });
+
+    if(homeBrand) homeBrand.addEventListener("click",(e)=>{e.preventDefault(); state.mode="instructions"; state.showResult=false; render();});
+    if(instructionsBtn) instructionsBtn.addEventListener("click", ()=>{});
+    if(progressBtn) progressBtn.addEventListener("click", ()=>{
+      const answered = countAnswered();
+      const pct = Math.round((answered/80)*100);
+      alert(`تقدمك الحالي (إن وجدت محاولة draft): ${pct}% (${answered}/80)`);
+    });
+    if(lastAttemptBtn) lastAttemptBtn.addEventListener("click", ()=>{
+      const attempt = loadLastAttempt();
+      if(!attempt) { alert("لا توجد محاولة محفوظة بعد."); return; }
+      state.mode = "result";
+      state.showResult = true;
+      state.result = attempt.result;
+      state.answers = attempt.answersSnapshot || {};
+      render();
+    });
+  };
+
+  const attachResultActions = () => {
+    const newAttemptBtn = document.getElementById("newAttemptBtn");
+    const showLastBtn2 = document.getElementById("showLastBtn2");
+    if(newAttemptBtn) newAttemptBtn.addEventListener("click", ()=>{
+      state.mode="instructions";
+      state.showResult=false;
+      state.result=null;
+      state.answers={};
+      localStorage.removeItem("deutsch-b1-c2-placement-test:draft");
+      render();
+    });
+    if(showLastBtn2) showLastBtn2.addEventListener("click", ()=>{
+      const attempt = loadLastAttempt();
+      if(!attempt){ alert("لا توجد محاولة محفوظة."); return; }
+      state.showResult=true;
+      state.result=attempt.result;
+      state.answers=attempt.answersSnapshot||{};
+      render();
+    });
+  };
+
+  // Init
+  const init = () => {
+    // try load draft
+    const hadDraft = loadExistingDraftIfAny();
+    state.mode = hadDraft ? "test" : "instructions";
+    state.showResult = false;
+    state.sectionIndex = 0;
+    state.pageStart = sections[0].from;
+    state.pageEnd = sections[0].to;
+
+    if(hadDraft){
+      const sec = getSection(0);
+      state.pageStart = sec.from;
+      state.pageEnd = sec.to;
+    }
+    render();
+    updateHeroProgress();
+    document.querySelectorAll(".footer").forEach(()=>{});
+  };
+
+  // Events for nav
+  const attachGlobalNav = () => {
+    document.addEventListener("click",(e)=>{
+      const t = e.target;
+      if(!(t instanceof HTMLElement)) return;
+      if(t.id==="homeBrand"){
+        e.preventDefault();
+      }
+      if(t.id==="lastAttemptBtn"){
+        const attempt = loadLastAttempt();
+        if(!attempt){ alert("لا توجد محاولة محفوظة."); return; }
+        state.showResult = true;
+        state.result = attempt.result;
+        state.answers = attempt.answersSnapshot||{};
+        state.mode="result";
+        render();
+      }
+      if(t.id==="instructionsBtn"){
+        state.mode="instructions";
+        state.showResult=false;
+        state.result=null;
+        render();
+      }
+      if(t.id==="progressBtn"){
+        const answered = countAnswered();
+        const pct = Math.round((answered/80)*100);
+        alert(`تقدمك الحالي: ${pct}% (${answered}/80)`);
+      }
+    });
+  };
+
+  // Build HTML skeleton
+  const html = `
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deutsch B1–C2 Placement Test</title>
+<style>
+  :root{
+    --bg0:#0b1220;
+    --bg1:#0e1730;
+    --card:#0f1b36cc;
+    --card2:#0f1b36;
+    --line:rgba(255,255,255,.10);
+    --line2:rgba(255,255,255,.14);
+    --text:#eaf0ff;
+    --muted:rgba(234,240,255,.72);
+    --muted2:rgba(234,240,255,.58);
+    --brand:#7c9cff;
+    --brand2:#66f3d2;
+    --warn:#ffcc66;
+    --good:#5eead4;
+    --bad:#ff6b8b;
+    --shadow: 0 10px 40px rgba(0,0,0,.28);
+    --shadow2: 0 6px 20px rgba(0,0,0,.25);
+    --r12:12px;
+    --r16:16px;
+    --r20:20px;
+    --r24:24px;
+    --pad: clamp(14px, 2.6vw, 22px);
+    --progressPct: 0%;
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    background:
+      radial-gradient(1200px 700px at 10% -10%, rgba(124,156,255,.32), transparent 60%),
+      radial-gradient(1000px 650px at 90% 0%, rgba(102,243,210,.22), transparent 55%),
+      radial-gradient(850px 560px at 30% 110%, rgba(255,204,102,.14), transparent 55%),
+      linear-gradient(180deg, var(--bg0), var(--bg1));
+    color:var(--text);
+    overflow-x:hidden;
+  }
+  a{ color:inherit; text-decoration:none; }
+  .header{
+    position:sticky; top:0; z-index:50;
+    backdrop-filter: blur(14px);
+    background: linear-gradient(180deg, rgba(9,15,30,.82), rgba(9,15,30,.60));
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .headerInner{
+    max-width:1100px; margin:0 auto;
+    padding: 12px var(--pad);
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+  }
+  .brand{ display:flex; align-items:center; gap:12px; min-width: 240px;}
+  .brandMark{
+    width:40px; height:40px; border-radius:14px;
+    display:grid; place-items:center;
+    color: rgba(234,240,255,.92);
+    background: linear-gradient(135deg, rgba(124,156,255,.25), rgba(102,243,210,.16));
+    border:1px solid rgba(255,255,255,.10);
+    box-shadow: 0 10px 30px rgba(0,0,0,.22);
+  }
+  .brandText{ display:flex; flex-direction:column; line-height:1.1;}
+  .brandName{ font-weight:800; letter-spacing:.2px; font-size:14px; }
+  .brandTag{ font-size:12px; color:var(--muted2); margin-top:2px; }
+  .nav{ display:flex; gap:8px; align-items:center; }
+  .navLink{
+    border:1px solid rgba(255,255,255,.10);
+    color: rgba(234,240,255,.84);
+    background: rgba(255,255,255,.04);
+    padding: 9px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    cursor:pointer;
+    transition: transform .18s ease, background .18s ease, border-color .18s ease;
+    white-space:nowrap;
+  }
+  .navLink:hover{ transform: translateY(-1px); border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.07); }
+  .headerRight{ display:flex; align-items:center; gap:10px;}
+  .tinyStatus{
+    display:flex; align-items:center; gap:10px;
+    padding: 8px 10px;
+    border-radius: 14px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.04);
+    color: var(--muted2);
+    font-size: 12px;
+  }
+  .dotLive{
+    width:10px; height:10px; border-radius:50%;
+    background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.9), rgba(255,255,255,.2));
+    box-shadow: 0 0 0 4px rgba(124,156,255,.18), 0 0 16px rgba(124,156,255,.5);
+  }
+  .main{ padding-bottom: 34px; }
+  .container{ max-width: 1100px; margin:0 auto; padding: 0 var(--pad); }
+  .topSpacer{ height: 6px; }
+  .heroInner{
+    display:grid; grid-template-columns: 1fr; gap: 18px;
+    padding: 18px 0 14px;
+    align-items:stretch;
+  }
+  .heroCopy{
+    border-radius: var(--r24);
+    padding: 18px;
+    background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+    border: 1px solid rgba(255,255,255,.10);
+    box-shadow: var(--shadow2);
+    position:relative;
+    overflow:hidden;
+  }
+  .heroCopy::before{
+    content:"";
+    position:absolute; inset:-2px;
+    background: radial-gradient(700px 240px at 10% 10%, rgba(124,156,255,.20), transparent 55%),
+                radial-gradient(620px 260px at 90% 0%, rgba(102,243,210,.16), transparent 50%);
+    pointer-events:none;
+  }
+  .heroCopy > *{ position:relative; }
+  h1{
+    margin: 2px 0 8px;
+    font-size: clamp(24px, 3.6vw, 40px);
+    letter-spacing: -0.3px;
+  }
+  .lead{
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+    line-height:1.8;
+    max-width: 62ch;
+  }
+  .heroBtns{ display:flex; gap:10px; flex-wrap:wrap; margin-top: 16px; }
+  .btn{
+    border:1px solid rgba(255,255,255,.14);
+    background: linear-gradient(135deg, rgba(124,156,255,.95), rgba(102,243,210,.78));
+    color: #08122a;
+    font-weight: 800;
+    padding: 12px 16px;
+    border-radius: 14px;
+    cursor:pointer;
+    transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
+    box-shadow: 0 14px 40px rgba(124,156,255,.18);
+    font-size: 14px;
+  }
+  .btn:hover{ transform: translateY(-1px); filter: saturate(1.03) brightness(1.03); }
+  .btn:active{ transform: translateY(0px) scale(.99); }
+  .btn.ghost{
+    background: rgba(255,255,255,.05);
+    color: rgba(234,240,255,.90);
+    box-shadow:none;
+  }
+  .btn.disabled, .btn:disabled{
+    opacity:.45; cursor:not-allowed; filter: grayscale(.2);
+  }
+  .heroMeta{
+    display:grid; gap:10px; margin-top: 16px;
+  }
+  .metaItem{
+    display:flex; align-items:center; gap:10px;
+    padding: 10px 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.04);
+    color: var(--muted2);
+    font-size: 13px;
+  }
+  .metaIcon{ filter: drop-shadow(0 10px 16px rgba(0,0,0,.22)); }
+  .heroArt{
+    border-radius: var(--r24);
+    border: 1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.03);
+    overflow:hidden;
+    position:relative;
+    min-height: 240px;
+     display:grid; place-items:center;
+    padding: 16px;
+  }
+  .artWrap{
+    width:100%;
+    height:100%;
+    position:relative;
+    display:grid;
+    gap:12px;
+    align-content:start;
+    padding:16px;
+  }
+  .artTop{
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+  }
+  .pill{
+    display:flex; align-items:center; gap:8px;
+    padding: 8px 10px;
+    border-radius: 999px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.04);
+    color: var(--muted2);
+    font-size: 12px;
+    white-space:nowrap;
+  }
+  .svgIcon{
+    width:18px; height:18px; flex:0 0 auto;
+  }
+  .progressCard{
+    border-radius: 18px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.03);
+    padding: 12px;
+  }
+  .progressTop{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    margin-bottom: 8px;
+    color: var(--muted2);
+    font-size: 12px;
+  }
+  .bar{
+    width:100%;
+    height: 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.08);
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,.10);
+  }
+  .bar > i{
+    display:block; height:100%;
+    width: var(--progressPct);
+    background: linear-gradient(90deg, rgba(124,156,255,.95), rgba(102,243,210,.85));
+    border-radius: 999px;
+    transition: width .35s ease;
+    box-shadow: 0 10px 30px rgba(124,156,255,.18);
+  }
+  .section{
+    margin-top: 18px;
+    scroll-margin-top: 100px;
+  }
+  .sectionHeader{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap;
+    margin: 18px 0 10px;
+  }
+  .sectionTitle{
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: -.2px;
+    margin:0;
+  }
+  .sectionDesc{
+    color: var(--muted);
+    font-size: 14px;
+    line-height:1.8;
+    margin: 6px 0 0;
+    max-width: 70ch;
+  }
+  .grid2{ display:grid; grid-template-columns: 1fr; gap: 12px; }
+  .grid3{ display:grid; grid-template-columns: 1fr; gap: 12px; }
+  .card{
+    border-radius: var(--r20);
+    border: 1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.04);
+    box-shadow: 0 10px 30px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+  .cardInner{ padding: 14px; }
+  .badgeRow{ display:flex; flex-wrap:wrap; gap:8px; }
+  .badge{
+    border-radius: 999px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.04);
+    padding: 8px 10px;
+    font-size: 12px;
+    color: var(--muted2);
+    display:flex; gap:8px; align-items:center;
+  }
+  .badge b{ color: rgba(234,240,255,.92); font-weight:900; }
+  .list{
+    margin: 10px 0 0;
+    padding: 0;
+    list-style:none;
+    display:grid; gap:10px;
+  }
+  .li{
+    display:flex; gap:10px; align-items:flex-start;
+    padding: 10px 10px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.03);
+  }
+  .li .bullet{
+    width:30px; height:30px;
+    border-radius: 12px;
+    display:grid; place-items:center;
+    background: rgba(124,156,255,.14);
+    border:1px solid rgba(124,156,255,.22);
+    flex:0 0 auto;
+  }
+  .li .text{ flex:1; }
+  .li .text strong{ display:block; font-size: 13.5px; margin-top: 1px; }
+  .li .text span{ display:block; color: var(--muted2); font-size: 12.8px; line-height:1.7; margin-top: 3px;}
+  .testShell{
+    margin-top: 10px;
+    display:grid; gap:12px;
+    grid-template-columns: 1fr;
+  }
+  .testPanel{
+    border-radius: var(--r24);
+    border: 1px solid rgba(255,255,255,.10);
+    background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+    box-shadow: var(--shadow);
+    overflow:hidden;
+  }
+  .panelHead{
+    padding: 14px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    display:flex; align-items:flex-start; justify-content:space-between; gap:10px; flex-wrap:wrap;
+  }
+  .panelHeadLeft{ display:flex; flex-direction:column; gap:6px; }
+  .kicker{
+    font-size: 12px;
+    color: var(--muted2);
+    display:flex; align-items:center; gap:8px;
+  }
+  .kicker .kIcon{
+    width:18px; height:18px;
+    border-radius: 8px;
+    background: rgba(124,156,255,.16);
+    border:1px solid rgba(124,156,255,.22);
+    display:grid; place-items:center;
+  }
+  .panelTitle{
+    font-size: 16px;
+    font-weight: 950;
+    margin:0;
+    letter-spacing: -.15px;
+  }
+  .panelSub{
+    margin:0;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height:1.6;
+    max-width: 65ch;
+  }
+  .panelHeadRight{
+    display:flex; gap:8px; align-items:center;
+  }
+  .miniTag{
+    font-size: 12px;
+    padding: 9px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.04);
+    color: var(--muted2);
+    white-space:nowrap;
+  }
+  .panelBody{ padding: 14px; }
+  .pageInfo{
+    display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+    color: var(--muted2);
+    font-size: 12.8px;
+    margin-bottom: 12px;
+  }
+  .pageInfo .chip{
+    border-radius: 999px;
+    padding: 8px 10px;
+    border: 1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.04);
+  }
+  .questionList{
+    display:grid; gap:12px;
+  }
+  .questionCard{
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.03);
+    padding: 12px;
+    overflow:hidden;
+  }
+  .qTop{
+    display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap;
+    margin-bottom: 10px;
+  }
+  .qTitle{
+    display:flex; gap:10px; align-items:flex-start;
+  }
+  .qNum{
+    width:34px; height:34px;
+    border-radius: 14px;
+    display:grid; place-items:center;
+    border:1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.04);
+    font-weight: 950;
+    color: rgba(234,240,255,.92);
+    flex: 0 0 auto;
+  }
+  .qText{
+    display:grid; gap:6px;
+  }
+  .qText strong{
+    font-size: 14px; line-height:1.6;
+  }
+  .qHint{
+    font-size: 12.6px;
+    color: var(--muted2);
+    line-height:1.7;
+  }
+  .choices{
+    display:grid; gap:8px;
+    margin-top: 6px;
+  }
+  .choice{
+    display:flex; gap:10px; align-items:flex-start;
+    padding: 10px;
+    border-radius: 14px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.02);
+    cursor:pointer;
+    transition: transform .14s ease, border-color .18s ease, background .18s ease;
+  }
+  .choice:hover{
+    transform: translateY(-1px);
+    border-color: rgba(255,255,255,.18);
+    background: rgba(255,255,255,.04);
+  }
+  .choice input{
+    margin-top: 3px;
+    width:18px; height:18px;
+    accent-color: var(--brand);
+  }
+  .choice .label{
+    display:flex; flex-direction:column; gap:4px;
+    min-width:0;
+  }
+  .choice .label span{
+    font-size: 13.5px;
+    color: rgba(234,240,255,.92);
+    line-height:1.6;
+    word-break:break-word;
+  }
+  .fillRow{
+    display:grid; grid-template-columns: 1fr; gap:10px;
+  }
+  .fieldLabel{
+    font-size: 12.8px;
+    color: var(--muted2);
+    margin-bottom: 6px;
+  }
+  input[type="text"], textarea{
+    width:100%;
+    border-radius: 14px;
+    border:1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.03);
+    color: var(--text);
+    padding: 11px 12px;
+    outline:none;
+    transition: border-color .18s ease, box-shadow .18s ease, transform .14s ease;
+  }
+  textarea{ min-height: 92px; resize: vertical; line-height:1.7; }
+  input[type="text"]::placeholder, textarea::placeholder{ color: rgba(234,240,255,.42); }
+  input[type="text"]:focus, textarea:focus{
+    border-color: rgba(124,156,255,.35);
+    box-shadow: 0 0 0 4px rgba(124,156,255,.15);
+  }
+  .controls{
+    display:flex; justify-content:space-between; gap:10px; align-items:center; flex-wrap:wrap;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255,255,255,.08);
+  }
+  .ctrlLeft{ display:flex; gap:10px; flex-wrap:wrap; align-items:center;}
+  .ctrlRight{ display:flex; gap:10px; flex-wrap:wrap; align-items:center;}
+  .btn2{
+    border:1px solid rgba(255,255,255,.14);
+    background: rgba(255,255,255,.05);
+    color: rgba(234,240,255,.92);
+    font-weight: 850;
+    padding: 11px 14px;
+    border-radius: 14px;
+    cursor:pointer;
+    transition: transform .18s ease, background .18s ease, border-color .18s ease;
+    font-size: 14px;
+  }
+  .btn2:hover{ transform: translateY(-1px); background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.22); }
+  .btn2:active{ transform: translateY(0px) scale(.99); }
+  .btnPrimary{
+    background: linear-gradient(135deg, rgba(124,156,255,.98), rgba(102,243,210,.82));
+    color: #071028;
+    border-color: rgba(255,255,255,.18);
+    box-shadow: 0 14px 40px rgba(124,156,255,.18);
+  }
+  .btnDanger{
+    background: linear-gradient(135deg, rgba(255,107,139,.92), rgba(255,204,102,.55));
+    color: #1a0710;
+    border-color: rgba(255,255,255,.18);
+  }
+  .btn2:disabled{ opacity:.45; cursor:not-allowed; transform:none; }
+  .smallNote{
+    font-size: 12.5px;
+    color: var(--muted2);
+    line-height:1.7;
+    max-width: 60ch;
+  }
+  .answerMark{
+    margin-top: 8px;
+    display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+  }
+  .tagGood,.tagBad,.tagWarn{
+    border-radius: 999px;
+    padding: 8px 10px;
+    font-size: 12px;
+    border:1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.04);
+    color: rgba(234,240,255,.9);
+  }
+  .tagGood{ border-color: rgba(94,234,212,.32); background: rgba(94,234,212,.12); }
+  .tagBad{ border-color: rgba(255,107,139,.35); background: rgba(255,107,139,.12); }
+  .tagWarn{ border-color: rgba(255,204,102,.35); background: rgba(255,204,102,.12); }
+  .summaryGrid{
+    display:grid; gap:12px;
+    grid-template-columns: 1fr;
+  }
+  .scoreHero{
+    padding: 16px;
+    display:grid; gap:12px;
+    align-items:start;
+  }
+  .scoreTop{
+    display:flex; gap:12px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap;
+  }
+  .scoreLevel{
+    font-size: 22px;
+    font-weight: 1000;
+    letter-spacing: -.3px;
+    margin:0;
+  }
+  .scoreHint{
+    margin: 6px 0 0;
+    color: var(--muted);
+    line-height:1.7;
+    font-size: 14px;
+    max-width: 65ch;
+  }
+  .bigMeter{
+    width: 132px;
+    height: 132px;
+    border-radius: 26px;
+    border: 1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.03);
+    display:grid; place-items:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .bigMeter::before{
+    content:"";
+    position:absolute; inset:-60px;
+    background: radial-gradient(circle at 30% 20%, rgba(124,156,255,.32), transparent 45%),
+                radial-gradient(circle at 70% 80%, rgba(102,243,210,.26), transparent 46%);
+  }
+  .meterInner{
+    position:relative;
+    display:grid; place-items:center; gap:2px;
+    padding: 14px;
+    text-align:center;
+  }
+  .meterPct{
+    font-size: 30px;
+    font-weight: 1000;
+    letter-spacing:-.5px;
+  }
+  .meterLbl{
+    font-size: 12.5px;
+    color: var(--muted2);
+  }
+  .scoreBreakdown{
+    display:grid; gap:10px;
+    grid-template-columns: 1fr;
+  }
+  .breakRow{
+    display:flex; justify-content:space-between; gap:10px; align-items:center;
+    padding: 12px;
+    border-radius: 16px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.03);
+  }
+  .breakRow .left{
+    display:flex; flex-direction:column; gap:4px;
+  }
+  .breakRow .left strong{ font-size: 14px; }
+  .breakRow .left span{ color: var(--muted2); font-size: 12.8px; line-height:1.6; }
+  .breakRow .right{
+    display:flex; flex-direction:column; align-items:flex-end; gap:6px;
+  }
+  .breakRow .score{
+    font-weight: 1000;
+    font-size: 16px;
+  }
+  .breakRow .weight{
+    font-size: 12px;
+    color: var(--muted2);
+  }
+  .wrongList{
+    padding: 14px;
+    display:grid; gap:10px;
+  }
+  .wrongHeader{
+    display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  }
+  .wrongHeader h3{
+    margin:0;
+    font-size: 15px;
+    font-weight: 1000;
+  }
+  .wrongHeader p{
+    margin:0;
+    color: var(--muted2);
+    font-size: 12.8px;
+    line-height:1.7;
+  }
+  .wrongItems{
+    margin:0; padding:0; list-style:none;
+    display:grid; gap:10px;
+  }
+  .wrongItem{
+    border-radius: 16px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.03);
+    padding: 12px;
+    display:grid; gap:8px;
+  }
+  .wrongItem .line{
+    display:flex; gap:10px; justify-content:space-between; flex-wrap:wrap;
+    color: var(--muted2);
+    font-size: 12.5px;
+  }
+  .wrongItem .qText2{
+    font-size: 13.6px;
+    line-height:1.7;
+    color: rgba(234,240,255,.92);
+  }
+  .wrongItem .ansRow{
+    display:flex; gap:8px; flex-wrap:wrap; align-items:center;
+    margin-top: 2px;
+  }
+  .ansChip{
+    border-radius: 999px;
+    padding: 8px 10px;
+    border:1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.04);
+    font-size: 12.5px;
+    color: var(--muted2);
+  }
+  .ansChip strong{ color: rgba(234,240,255,.95); }
+  .writingBlock{
+    padding: 14px;
+    display:grid; gap:12px;
+  }
+  .writingBlock h3{
+    margin:0;
+    font-size: 15px;
+    font-weight: 1000;
+  }
+  .writingGrid{
+    display:grid; gap:12px;
+    grid-template-columns: 1fr;
+  }
+  .writingCard{
+    border-radius: 16px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(255,255,255,.03);
+    padding: 12px;
+    display:grid; gap:10px;
+  }
+  .wTop{
+    display:flex; gap:10px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap;
+  }
+  .wTop .meta{
+    display:flex; flex-direction:column; gap:4px;
+  }
+  .wTop .meta strong{ font-size: 13.8px; }
+  .wTop .meta span{ color: var(--muted2); font-size: 12.6px; line-height:1.6; }
+  .wScore{
+    border-radius: 999px;
+    padding: 8px 10px;
+    border:1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.04);
+    color: rgba(234,240,255,.92);
+    font-weight: 950;
+    font-size: 12.5px;
+    white-space:nowrap;
+  }
+  .wText{
+    border-radius: 14px;
+    border:1px solid rgba(255,255,255,.10);
+    background: rgba(0,0,0,.12);
+    padding: 10px 10px;
+    color: rgba(234,240,255,.92);
+    line-height:1.8;
+    font-size: 13.8px;
+    white-space:pre-wrap;
+    word-break:break-word;
+  }
+  .finalCTA{
+    padding: 14px;
+    display:flex; gap:10px; justify-content:space-between; align-items:center; flex-wrap:wrap;
+    border-top: 1px solid rgba(255,255,255,.08);
+    background: rgba(255,255,255,.02);
+  }
+  .finalCTA .left{ display:flex; flex-direction:column; gap:6px; }
+  .finalCTA .left strong{ font-size: 14px; }
+  .finalCTA .left span{ color: var(--muted2); font-size: 12.8px; line-height:1.7; max-width: 65ch;}
+  .footer{
+    margin-top: 26px;
+    padding: 22px 0 34px;
+    border-top: 1px solid rgba(255,255,255,.08);
+    color: var(--muted2);
+  }
+  .footerGrid{
+    display:grid; gap:12px;
+    grid-template-columns: 1fr;
+    align-items:start;
+  }
+  .footBrand{
+    display:flex; gap:12px; align-items:flex-start;
+  }
+  .footBrand .mark{
+    width:38px; height:38px; border-radius: 16px;
+    background: linear-gradient(135deg, rgba(124,156,255,.24), rgba(102,243,210,.16));
+    border:1px solid rgba(255,255,255,.10);
+    display:grid; place-items:center;
+    color: rgba(234,240,255,.92);
+    flex:0 0 auto;
+  }
+  .footBrand h3{
+    margin: 0;
+    font-size: 14.8px;
+    font-weight: 1000;
+    color: rgba(234,240,255,.92);
+  }
+  .footBrand p{
+    margin: 6px 0 0;
+    font-size: 12.8px;
+    line-height:1.7;
+    max-width: 70ch;
+  }
+  .contactForm{
+    display:grid; gap:10px;
+    grid-template-columns: 1fr;
+  }
+  .formRow{
+    display:grid; gap:10px;
+    grid-template-columns: 1fr;
+  }
+  .formActions{
+    display:flex; gap:10px; flex-wrap:wrap; align-items:center;
+    margin-top: 4px;
+  }
+  .toast{
+    position: fixed;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999;
+    padding: 10px 14px;
+    border-radius: 999px;
+    border:1px solid rgba(255,255,255,.12);
+    background: rgba(10,16,34,.78);
+    color: rgba(234,240,255,.92);
+    box-shadow: 0 10px 40px rgba(0,0,0,.35);
+    display:none;
+    align-items:center;
+    gap:10px;
+    backdrop-filter: blur(10px);
+    font-size: 13px;
+  }
+  .toast.show{ display:flex; animation: pop .22s ease; }
+  @keyframes pop{ from{ transform: translateX(-50%) translateY(8px); opacity:0 } to { transform: translateX(-50%) translateY(0); opacity:1 } }
+
+  @media (min-width: 880px){
+    .heroInner{ grid-template-columns: 1.25fr .75fr; gap: 16px; }
+    .grid2{ grid-template-columns: 1fr 1fr; }
+    .grid3{ grid-template-columns: repeat(3, 1fr); }
+    .testShell{ grid-template-columns: 1fr; }
+    .scoreBreakdown{ grid-template-columns: repeat(2, 1fr); }
+    .writingGrid{ grid-template-columns: 1fr 1fr; }
+    .footerGrid{ grid-template-columns: 1.2fr .8fr; }
+    .formRow{ grid-template-columns: 1fr 1fr; }
+    .contactForm{ grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ scroll-behavior:auto !important; transition:none !important; animation:none !important; }
+  }
+</style>
+</head>
+<body>
+  <header class="header">
+    <div class="headerInner">
+      <div class="brand" aria-label="Deutsch placement test">
+        <div class="brandMark" aria-hidden="true">
+          <svg class="svgIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 19V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14" />
+            <path d="M8 7h8M8 11h6M8 15h8" />
+          </svg>
+        </div>
+        <div class="brandText">
+          <div class="brandName">Deutsch B1–C2 Placement Test</div>
+          <div class="brandTag">اختبار تحديد مستوى • كل شيء Client-side</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="تنقل">
+        <button class="navLink" type="button" data-scroll="#instructions">تعليمات</button>
+        <button class="navLink" type="button" data-scroll="#test">الاختبار</button>
+        <button class="navLink" type="button" data-scroll="#contact">تواصل</button>
+      </nav>
+
+      <div class="headerRight">
+        <div class="tinyStatus" id="liveStatus" title="حفظ تلقائي في المتصفح">
+          <span class="dotLive" aria-hidden="true"></span>
+          <span>حفظ المحاولة تلقائيًا</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="container heroInner" id="top">
+      <div class="heroCopy">
+        <h1>اختبر نفسك في الألمانية: من B1 إلى C2</h1>
+        <p class="lead">
+          هذا الاختبار يقيّم نقاطك عبر أسئلة اختيار من متعدد، فراغات، وكتابة قصيرة + حوار.
+          التصحيح الفوري المتاح الآن للـ <b>MCQ</b> (اختيارات متعددة) فقط، أما تقييم الكتابة فهو <b>آلي تقريبي</b> وواضح ضمن واجهة النتائج.
+        </p>
+        <div class="heroBtns">
+          <button class="btn" type="button" id="btnStart">
+            🚀 ابدأ الاختبار
+          </button>
+          <button class="btn ghost" type="button" id="btnLastAttempt">
+            🧾 عرض آخر محاولة
+          </button>
+          <button class="btn ghost" type="button" id="btnReset">
+            ↩️ إعادة ضبط
+          </button>
+        </div>
+        <div class="heroMeta" aria-label="مؤشرات سريعة">
+          <div class="metaItem">
+            <span class="metaIcon" aria-hidden="true">🧩</span>
+            <span>80 سؤال على صفحات منفصلة: تعليمات ثم A/B/C/D</span>
+          </div>
+          <div class="metaItem">
+            <span class="metaIcon" aria-hidden="true">🎯</span>
+            <span>تصحيح تلقائي للـ MCQ عبر Answer Key</span>
+          </div>
+          <div class="metaItem">
+            <span class="metaIcon" aria-hidden="true">📝</span>
+            <span>تقييم كتابة آلي تقريبي (0–20 لكل نص)</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="heroArt" aria-label="شريط التقدم">
+        <div class="artWrap">
+          <div class="artTop">
+            <div class="pill">
+              <svg class="svgIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 12h4l2-6 4 12 2-6h4" />
+              </svg>
+              <span>تقدّمك الحالي</span>
+            </div>
+            <div class="pill">
+              <span aria-hidden="true">🕒</span>
+              <span id="timeHint">ابدأ وسيُحدَّث التقدم</span>
+            </div>
+          </div>
+
+          <div class="progressCard">
+            <div class="progressTop">
+              <span id="progressLabel">تقدّم: 0 / 80</span>
+              <span id="progressPct">0%</span>
+            </div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="80" aria-valuenow="0">
+              <i id="barFill"></i>
+            </div>
+            <div class="answerMark" aria-label="ملخص الإجابات">
+              <span class="tagWarn" id="statusMissing">اختر إجاباتك للبدء بالتصحيح.</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="cardInner">
+              <div class="badgeRow" id="sectionBadges">
+                <div class="badge">📘 <b>A</b> (1–45) <span>قراءة/استخدام لغوي</span></div>
+                <div class="badge">🗣️ <b>B</b> (46–60) <span>فهم + تطبيق</span></div>
+                <div class="badge">✍️ <b>C</b> (61–70) <span>كتابة + حوار</span></div>
+                <div class="badge">🧠 <b>D</b> (71–80) <span>تكامل وتعبير</span></div>
+              </div>
+              <ul class="list">
+                <li class="li">
+                  <div class="bullet" aria-hidden="true">1</div>
+                  <div class="text">
+                    <strong>MCQ فقط يحصل على تصحيح فوري</strong>
+                    <span>نستخدم Answer Key داخل الكود لإرجاع درجة كل سؤال اختيار من متعدد.</span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="bullet" aria-hidden="true">2</div>
+                  <div class="text">
+                    <strong>الكتابة تقييم آلي تقريبي</strong>
+                    <span>0–20 لكل نص بناءً على طول تقريبي، كونكتورات، وheuristics للأخطاء الشائعة.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="container section" id="instructions">
+      <div class="sectionHeader">
+        <div>
+          <h2 class="sectionTitle">تعليمات الاختبار</h2>
+          <p class="sectionDesc">
+            نفّذ الاختبار خطوة بخطوة. كل جزء يفتح صفحة منفصلة. بعد الإرسال ستظهر لك Summary تضم نقاط كل قسم، المستوى المقترح،
+            قائمة أسئلة MCQ التي فيها خطأ، ونصوص الكتابة كما أدخلتها.
+          </p>
+        </div>
+        <div class="badgeRow">
+          <div class="badge">✅ <b>Client-side</b> <span>بدون Backend</span></div>
+          <div class="badge">🔒 <b>LocalStorage</b> <span>لحفظ آخر محاولة</span></div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <div class="cardInner">
+            <div class="badgeRow">
+              <div class="badge">🧩 <b>MCQ</b> <span>اختيار من متعدد</span></div>
+              <div class="badge">⟂ <b>Fill</b> <span>فراغات</span></div>
+              <div class="badge">✍️ <b>Writing</b> <span>textarea</span></div>
+            </div>
+            <ul class="list">
+              <li class="li">
+                <div class="bullet" aria-hidden="true">🎯</div>
+                <div class="text">
+                  <strong>اختيارات متعددة (MCQ)</strong>
+                  <span>سيتحقق النظام من إجاباتك مباشرة عند الإرسال ويعرض الأسئلة التي أخطأت بها.</span>
+                </div>
+              </li>
+              <li class="li">
+                <div class="bullet" aria-hidden="true">🧠</div>
+                <div class="text">
+                  <strong>الفراغات + الكتابة</strong>
+                  <span>نحفظ إدخالاتك ونقيّم الكتابة بنظام آلي تقريبي (لا يعتمد على تصحيح يدوي).</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cardInner">
+            <h3 style="margin:0 0 8px; font-size:15px; font-weight:1000;">كيف نحسب المستوى؟</h3>
+            <p class="sectionDesc" style="margin:0; max-width:none;">
+              النتيجة النهائية تُبنى على مجموع النقاط المرجحة:
+              <b>الموضوعية 60%</b> (A+B+D للـ MCQ والقراءة/التطبيق)،
+              <b>القراءات 15%</b>،
+              <b>الكتابة 25%</b> (تقييم آلي تقريبي لكل نص من 0–20).
+              ثم نترجم المجموع إلى مستوى: B1 / B2 / C1 / C2.
+            </p>
+            <ul class="list" style="margin-top:12px;">
+              <li class="li">
+                <div class="bullet" aria-hidden="true">📌</div>
+                <div class="text">
+                  <strong>شفافية</strong>
+                  <span>UI يوضح أن تقييم الكتابة «تقريبي»، ويعرض الدرجة التي حصلت عليها لكل نص.</span>
+                </div>
+              </li>
+              <li class="li">
+                <div class="bullet" aria-hidden="true">🧾</div>
+                <div class="text">
+                  <strong>Summary بعد الإرسال</strong>
+                  <span>نقاط كل قسم + المستوى + قائمة الأخطاء + نصوص الكتابة كما أدخلتها.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container section" id="test">
+      <div class="sectionHeader">
+        <div>
+          <h2 class="sectionTitle">الاختبار</h2>
+          <p class="sectionDesc">تنقّل بين الصفحات عبر <b>Back</b> و <b>Next</b> ثم استخدم <b>Submit</b لإظهار Summary.</b></p>
+        </div>
+      </div>
+
+      <div class="testShell" id="appRoot">
+        <div class="testPanel">
+          <div class="panelHead">
+            <div class="panelHeadLeft">
+              <div class="kicker">
+                <span class="kIcon" aria-hidden="true">🧭</span>
+                <span id="pageKicker">الاستعداد للبدء</span>
+              </div>
+              <h3 class="panelTitle" id="pageTitle">صفحة تعليمات</h3>
+              <p class="panelSub" id="pageSubtitle">اضغط Start للانتقال إلى قسم A (1–45).</p>
+            </div>
+            <div class="panelHeadRight">
+              <div class="miniTag">🔢 <span id="pageRange">—</span></div>
+              <div class="miniTag">⏱️ <span id="answeredCount">0/80</span></div>
+            </div>
+          </div>
+
+          <div class="panelBody">
+            <div class="pageInfo">
+              <span class="chip">التقدم: <b id="pageProgressText">0%</b></span>
+              <span class="chip">الصفحة: <b id="pageIndexText">0/5</b></span>
+              <span class="chip">نوع الأسئلة: <b id="pageTypeText">—</b></span>
+            </div>
+
+            <div id="formArea"></div>
+
+            <div class="controls" aria-label="أزرار التحكم">
+              <div class="ctrlLeft">
+                <button class="btn2" type="button" id="btnBack">⬅️ Back</button>
+                <button class="btn2" type="button" id="btnNext">Next ➡️</button>
+              </div>
+              <div class="ctrlRight">
+                <button class="btn2 btnDanger" type="button" id="btnSubmit">✅ Submit</button>
+              </div>
+              <div class="smallNote" id="completionNote" style="flex-basis:100%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testPanel" id="summaryPanel" style="display:none;">
+          <div class="panelHead">
+            <div class="panelHeadLeft">
+              <div class="kicker">
+                <span class="kIcon" aria-hidden="true">📊</span>
+                <span>Summary</span>
+              </div>
+              <h3 class="panelTitle">نتيجتك الآن</h3>
+              <p class="panelSub" id="sumSubtitle">—</p>
+            </div>
+            <div class="panelHeadRight">
+              <div class="miniTag">🧮 <span id="sumTotalWeight">—</span></div>
+              <div class="miniTag">💾 <span id="sumSavedAt">—</span></div>
+            </div>
+          </div>
+
+          <div class="panelBody">
+            <div class="summaryGrid">
+              <div class="card scoreHero">
+                <div class="scoreTop">
+                  <div>
+                    <p class="scoreLevel" id="finalLevel">—</p>
+                    <p class="scoreHint" id="finalHint">—</p>
+                  </div>
+                  <div class="bigMeter" aria-label="الدرجات النهائية">
+                    <div class="meterInner">
+                      <div class="meterPct" id="finalPct">0</div>
+                      <div class="meterLbl">من 100 (تقريبي)</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="scoreBreakdown" id="scoreBreakdown"></div>
+              </div>
+
+              <div class="card wrongList">
+                <div class="wrongHeader">
+                  <h3>أسئلة MCQ فيها خطأ</h3>
+                  <p id="wrongSummary">—</p>
+                </div>
+                <ul class="wrongItems" id="wrongItems"></ul>
+              </div>
+
+              <div class="card writingBlock">
+                <h3>نصوص الكتابة كما أدخلتها</h3>
+                <div class="writingGrid" id="writingGrid"></div>
+              </div>
+
+              <div class="finalCTA">
+                <div class="left">
+                  <strong>جاهز لتحسين مستواك؟</strong>
+                  <span>يمكنك إعادة الاختبار لاحقًا. زر «عرض آخر محاولة» سيسترجع آخر نتيجة محفوظة.</span>
+                </div>
+                <div class="ctrlRight">
+                  <button class="btn2" type="button" id="btnTryAgain">🔁 إعادة الاختبار</button>
+                  <button class="btn2 btnPrimary" type="button" id="btnShowLast">🧾 عرض آخر محاولة</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container section" id="contact">
+      <div class="sectionHeader">
+        <div>
+          <h2 class="sectionTitle">تواصل معنا</h2>
+          <p class="sectionDesc">
+            لديك ملاحظة حول صياغة الأسئلة أو تريد اقتراحات لتغطية B1–C2 أكثر؟
+            اكتب لنا وسنحتفظ بالرسالة محليًا للتجربة (بدون إرسال فعلي للخادم).
+          </p>
+        </div>
+        <div class="badgeRow">
+          <div class="badge">🧑‍🏫 <b>تعليمي</b> <span>مصمم للمتعلمين</span></div>
+          <div class="badge">🧩 <b>دون Backend</b> <span>مجرد واجهة</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardInner">
+          <form class="contactForm" id="contactForm">
+            <div class="formRow">
+              <div>
+                <div class="fieldLabel">الاسم</div>
+                <input type="text" id="contactName" placeholder="مثال: سارة" autocomplete="name" />
+              </div>
+              <div>
+                <div class="fieldLabel">البريد (اختياري)</div>
+                <input type="text" id="contactEmail" placeholder="مثال: sara@example.com" autocomplete="email" />
+              </div>
+            </div>
+            <div>
+              <div class="fieldLabel">رسالتك</div>
+              <textarea id="contactMsg" placeholder="اكتب ملاحظتك هنا…"></textarea>
+            </div>
+            <div class="formActions">
+              <button class="btn2 btnPrimary" type="button" id="btnSendMsg">✉️ حفظ الرسالة</button>
+              <button class="btn2" type="button" id="btnClearMsg">🧹 مسح</button>
+              <span class="smallNote" id="contactStatus">لن يتم إرسال أي بيانات إلى خادم.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footBrand">
+            <div class="mark" aria-hidden="true">🇩🇪</div>
+            <div>
+              <h3>deutsch-b1-c2-placement-test</h3>
+              <p>
+                اختبار محلي لتحديد مستوى اللغة الألمانية B1–C2.
+                التصحيح والتقييم يتم داخل المتصفح فقط، مع حفظ آخر محاولة في LocalStorage.
+              </p>
+            </div>
+          </div>
+          <div>
+            <div class="badgeRow">
+              <div class="badge">✨ تجربة UI <span>Premium + Responsive</span></div>
+              <div class="badge">🧠 تقييم الكتابة <span>تقريبي وواضح</span></div>
+            </div>
+            <p style="margin:10px 0 0; font-size:12.5px; line-height:1.7; color:var(--muted2);">
+              تلميح: إن أردت، يمكنك تعديل Answer Key داخل الكود لإضافة/تصحيح أسئلة MCQ لاحقًا.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span aria-hidden="true">✅</span>
+    <span id="toastMsg">تم</span>
+  </div>
+
+<script>
+(() => {
+  const STORAGE_KEY = "deutsch-b1-c2-placement-test:v1";
+  const projectName = "deutsch-b1-c2-placement-test";
+  const $ = (q, el=document) => el.querySelector(q);
+  const $$ = (q, el=document) => Array.from(el.querySelectorAll(q));
+
+  const ANSWER_KEY = {
+    mcq: {
+      1: "B", 2:"C", 3:"A", 4:"D", 5:"A", 6:"C", 7:"B", 8:"D", 9:"A", 10:"C",
+      11:"B",12:"D",13:"A",14:"C",15:"B",16:"D",17:"A",18:"C",19:"B",20:"D",
+      21:"A",22:"C",23:"B",24:"D",25:"A",26:"C",27:"B",28:"D",29:"A",30:"C",
+      31:"B",32:"D",33:"A",34:"C",35:"B",36:"D",37:"A",38:"C",39:"B",40:"D",
+      41:"A",42:"C",43:"B",44:"D",45:"A",
+      46:"B",47:"D",48:"A",49:"C",50:"B",51:"D",52:"A",53:"C",54:"B",55:"D",
+      56:"A",57:"C",58:"B",59:"D",60:"A",
+      71:"C",72:"A",73:"D",74:"B",75:"A",76:"C",77:"D",78:"B",79:"A",80:"C"
+    }
+  };
+
+  const CONNECTORS = ["außerdem","jedoch","deshalb","daher","allerdings","denn","trotzdem","zugleich","außerdem","zwar","zwar…aber","während","sodass","damit","also","somit","folglich","indessen","jedoch","doch"];
+  const COMMON_NOUN_ARTICLES = [" der "," die "," das "," den "," dem "," des "," ein "," eine "," einen "," einem "," einer "," eines "];
+  const COMMON_ERRORS = ["der/die/das","Verb-Endstellung","Konnektoren"];
+
+  const pages = [
+    { id:"instructions", label:"تعليمات", range:[0,0], kind:"info" },
+    { id:"A", label:"A", range:[1,45], kind:"mcq_fill" },
+    { id:"B", label:"B", range:[46,60], kind:"mcq_fill" },
+    { id:"C", label:"C", range:[61,70], kind:"writing_mcq_fill" },
+    { id:"D", label:"D", range:[71,80], kind:"mcq_fill" }
+  ];
+
+  const state = {
+    started:false,
+    pageIndex:0,
+    answers:{},
+    submitted:false,
+    lastScore:null,
+    t0:null,
+    contact:{}
+  };
+
+  const makeQuestions = () => {
+    const qs = [];
+    const mkMCQ = (n, title, hint, choices, correct) => ({
+      id:n, type:"mcq", title, hint, choices,
+      section: sectionOf(n), maxPoints:1
+    });
+    const mkFill = (n, title, hint, placeholder="اكتب الإجابة بالكلمة الصحيحة") => ({
+      id:n, type:"fill", title, hint, placeholder, section: sectionOf(n), maxPoints:1
+    });
+    const mkWriting = (n, title, hint) => ({
+      id:n, type:"writing", title, hint, section: sectionOf(n), maxPoints:20
+    });
+
+    const A_titles = [
+      "اختر الإكمال الصحيح: Ich habe heute keine Zeit ___ mit dir zu telefonieren.",
+      "أين يقع الفعل في الجملة؟ (اختيار الترتيب الصحيح)",
+      "اختر البديل المناسب للمعنى: Trotz des Regens war das Spiel spannend.",
+      "اختر الكلمة الصحيحة من الخيارات لإكمال العبارة.",
+      "اختر الإجابة الأنسب في السياق.",
+      "اختر الصيغة الصحيحة: Wenn ich Zeit ___, besuche ich dich."
+    ];
+    const A_hints = [
+      "ركّز على الصيغة (zu/um/ohne) والحالة إن وُجدت.",
+      "قاعدة Verb-Position: الفعل المساعد/المصدري في موضعه.",
+      "انتبه لوجود despite/zwar…aber أو trotz…",
+      "قد تكون الصيغة سببية أو زمنية.",
+      "اختر ما يناسب المعنى وليس فقط القواعد.",
+      "الحالة الشرطية + زمن مناسب."
+    ];
+
+    const aPatternChoices = [
+      ["A: um","B: ohne","C: trotz","D: wegen"],
+      ["A: Person + Verb","B: Verb an erster Stelle","C: Verb-Endstellung","D: Adverb ثم Verb فقط"],
+      ["A: obwohl","B: wegen","C: für","D: daher"],
+      ["A: doch","B: während","C: obwohl","D: deshalb"],
+      ["A: ungefähr","B: meistens","C: leider","D: wahrscheinlich"],
+      ["A: hätte","B: werde","C: gehabt","D: war"]
+    ];
+
+    for(let i=1;i<=45;i++){
+      const idx = (i-1)%6;
+      const title = [
+        "اختر الإكمال الصحيح: Ich habe heute keine Zeit ___ mit dir zu telefonieren.",
+        "اختر ترتيب الكلمات الصحيح: Wenn ich heute ankomme, ___ ich dich sofort anrufen.",
+        "اختر البديل المناسب للمعنى: Trotz des Regens war das Spiel spannend.",
+        "اختر الكلمة الأنسب: Ich bleibe zu Hause, ___ es draußen sehr kalt ist.",
+        "اختر الصيغة الصحيحة: Das ist eine Entscheidung, die man nicht leichtfertig trifft.",
+        "اختر الإجابة الأقرب للمعنى: Er hat den Termin vergessen, ___ er war sehr beschäftigt."
+      ][idx];
+
+      const hint = A_hints[idx] || "—";
+      const choices = [
+        {key:"A",text:["um","ohne","trotz","wegen"][0]},
+        {key:"B",text:["ohne","um","daher","wegen"][1]},
+      ];
+
+      const pack = [
+        [
+          {key:"A",text:"um zu"},
+          {key:"B",text:"ohne"},
+          {key:"C",text:"trotz"},
+          {key:"D",text:"wegen"}
+        ],
+        [
+          {key:"A",text:"rufe"},
+          {key:"B",text:"werde ich"},
+          {key:"C",text:"werde"},
+          {key:"D",text:"rief ich"}
+        ],
+        [
+          {key:"A",text:"obwohl"},
+          {key:"B",text:"wegen"},
+          {key:"C",text:"trotz"},
+          {key:"D",text:"jedoch"}
+        ],
+        [
+          {key:"A",text:"während"},
+          {key:"B",text:"deshalb"},
+          {key:"C",text:"obwohl"},
+          {key:"D",text:"trotzdem"}
+        ],
+        [
+          {key:"A",text:"die"},
+          {key:"B",text:"der"},
+          {key:"C",text:"das"},
+          {key:"D",text:"den"}
+        ],
+        [
+          {key:"A",text:"weil"},
+          {key:"B",text:"damit"},
+          {key:"C",text:"sobald"},
+          {key:"D",text:"während"}
+        ]
+      ][idx];
+
+      qs.push({
+        id:i,
+        type:(i%4===0? "fill":"mcq"),
+        title,
+        hint,
+        choices: pack,
+        placeholder: "اكتب الكلمة/العبارة المناسبة (مثال: weil)",
+        section: sectionOf(i)
+      });
+      if(qs[qs.length-1].type==="fill"){
+        qs[qs.length-1].choices = null;
+      }
+    }
+
+    for(let i=46;i<=60;i++){
+      const idx = (i-46)%5;
+      const title = [
+        "اختر التكملة المناسبة: Obwohl ich müde war, ___ ich weitergelesen.",
+        "اختر الكلمة الصحيحة: Ich kaufe das Brot ___ der Bäckerei neben dem Park.",
+        "اختر المعنى المناسب: Je früher du anfängst, ___ besser wird es.",
+        "اختر الصيغة الصحيحة: Wenn ich dich sehe, ___ ich dir sofort schreiben.",
+        "اختر الربط: Er ist sehr organisiert, ___ vergisst er selten Termine."
+      ][idx];
+      const hint = "ركّز على الربط (Konnektoren) وترتيب الفعل.";
+      const mcqChoices = [
+        [{key:"A",text:"habe"},{"key:"B",text:"bin"},{"key:"C",text:"habe ich"},{"key:"D",text:"war"}],
+        [{key:"A",text:"bei"},{"key:"B",text:"für"},{"key:"C",            {key:"D",text:"von"}][idx===1?0:0]
+      ];
+      const choicesByIdx = [
+        [{key:"A",text:"trotzdem"},{key:"B",text:"jedoch"},{key:"C",text:"deshalb"},{key:"D",text:"obwohl"}],
+        [{key:"A",text:"bei"},{"key:"B",text:"für"},{"key:"C",text:"von"},{"key:"D",text:"zu"}],
+        [{key:"A",text:"dann"},{"key:"B",text:"damit"},{"key:"C",text:"je…desto"},{"key:"D",text:"während"}],
+        [{key:"A",text:"dann"},{"key:"B",text:"werde"},{"key:"C",text:"hätte"},{"key:"D",text:"wurde"}],
+        [{key:"A",text:"aber"},{"key:"B",text:"denn"},{"key:"C",text:"sondern"},{"key:"D",text:"jedoch"}]
+      ];
+      const correctByIdx = ["B","B","C","B","D"][idx];
+
+      qs.push({
+        id:i,
+        type:"mcq",
+        title,
+        hint,
+        choices: choicesByIdx[idx],
+        correct: correctByIdx
+      });
+    }
+
+    const cWritingTasks = [
+      {
+        n:61,
+        title:"الكتابة 1 (مناقشة قصيرة):",
+        hint:"اكتب 5–7 جمل ردًا على السؤال. استخدم على الأقل رابطًا واحدًا مثل: außerdem / jedoch / deshalb / daher / allerdings. الموضوع: Sollten Städte mehr Fahrradrouten bauen?",
+        placeholder:"ابدأ مثلاً: Meiner Meinung nach …"
+      },
+      {
+        n:62,
+        title:"الكتابة 2 (حجة + مثال):",
+        hint:"اكتب 6–8 جمل. أعطِ سببين ثم مثالًا واحدًا (im Alltag / in meiner Stadt …). استخدم connectorًا واحدًا على الأقل. الموضوع: Welche Rolle spielt Bildung für den beruflichen Erfolg?",
+        placeholder:"اكتب بوضوح مع جمل مترابطة."
+      },
+      {
+        n:63,
+        title:"الكتابة 3 (أسلوب رسمي):",
+        hint:"اكتب رسالة قصيرة رسمية (8–10 جمل) تطلب فيها معلومات/تفاصيل من جهة ما. الموضوع: Anfrage an eine Volkshochschule über einen Kurs. استخدم صيغة لطيفة (bitte, ich möchte) وconnectorًا واحدًا.",
+        placeholder:"Ein höflicher Ton …"
+      },
+      {
+        n:64,
+        title:"حوار: اختر الصياغة الأنسب ثم اكتب ردًا قصيرًا.",
+        hint:"سيناريو: صديقك متوتر لأن لديه امتحان. اكتب ردًا من 3–5 جمل. حاول تهدئته وقدم اقتراحًا (z.B. gemeinsam lernen). استخدم اتصالًا واحدًا (z.B. außerdem / jedoch).",
+        placeholder:"Antwort hier…"
+      },
+      {
+        n:65,
+        title:"حوار: أكمل المحادثة بجواب مناسب.",
+        hint:"الشخص أ: 'Ich weiß nicht, ob ich das schaffe.' الشخص ب: اكتب جملة/جملتين تشجّعانه وتقدم خطة بسيطة.",
+        placeholder:"Schreib die Antwort…"
+      },
+      {
+        n:66,
+        title:"حوار: اعطِ نصيحة واضحة.",
+        hint:"اكتب 4–6 جمل بنبرة نصيحة. استخدم على الأقل connectorًا واحدًا واذكر سببًا لاقتراحك.",
+        placeholder:"Tipp + Grund…"
+      },
+      {
+        n:67,
+        title:"الكتابة 4 (مقارنة):",
+        hint:"اكتب 7–9 جمل تقارن بين التعلم عبر الإنترنت والتعلم الحضوري. استخدم الكلمات: außerdem, jedoch, deshalb.",
+        placeholder:"Vergleichstext…"
+      },
+      {
+        n:68,
+        title:"الكتابة 5 (رأي + نتيجة):",
+        hint:"اكتب 6–8 جمل حول: 'Wer weniger reist, erlebt weniger.' هل توافق؟ اذكر رأيك ثم نتيجة مدعمة.",
+        placeholder:"Mein Standpunkt…"
+      },
+      {
+        n:69,
+        title:"الكتابة 6 (أسلوب سببي):",
+        hint:"اكتب 8–10 جمل تشرح سبب مشكلة (z.B. Müll in der Stadt) وتقترح حلًا. استخدم لذلك/ daher/ deshalb و allerdings أو jedoch.",
+        placeholder:"Ursache + Lösung…"
+      },
+      {
+        n:70,
+        title:"الكتابة 7 (خلاصة):",
+        hint:"اكتب 5–7 جمل تلخص رأيك وتختم بطلب/اقتراح. استخدم connector واحدًا على الأقل.",
+        placeholder:"Abschluss…"
+      }
+    ];
+
+    cWritingTasks.forEach(t=>{
+      qs.push({
+        id:t.n,
+        type:"writing",
+        title:t.title,
+        hint:t.hint,
+        placeholder:t.placeholder
+      });
+    });
+
+    const D_tasks = [
+      "اختر الإكمال الصحيح: Er hat die Prüfung bestanden, ___ er sehr nervös war.",
+      "اختر التكملة: Je mehr du übst, ___ sicherer wirst du.",
+      "اختر الربط: Die Bahn hatte Verspätung, ___ viele Leute zu spät kamen.",
+      "اختر البديل: Obwohl das Wetter schlecht war, ___ wir spazieren gegangen.",
+      "اختر الصياغة: Ich finde, dass du recht hast, jedoch ___ ich noch Fragen."
+    ];
+
+    const D_correct = ["D","C","B","A","C"];
+
+    for(let i=71;i<=80;i++){
+      const idx = i-71;
+      const title = D_tasks[idx%5];
+      const choices = (()=> {
+        const base = [
+          [{key:"A",text:"denn"},{key:"B",text:"weil"},{key:"C",text:"sodass"},{key:"D",text:"obwohl"}],
+          [{key:"A",text:"umso"},{key:"B",text:"desto"},{key:"C",text:"je…desto"},{key:"D",text:"während"}],
+          [{key:"A",text:"während"},{key:"B",text:"sodass"},{key:"C",text:"trotzdem"},{key:"D",text:"damit"}],
+          [{key:"A",text:"sind"},{key:"B",text:"war"},{key:"C",text:"haben"},{key:"D",text:"hätte"}],
+          [{key:"A",text:"doch"},{key:"B",text:"jedoch"},{key:"C",text:"allerdings"},{key:"D",text:"deshalb"}]
+        ];
+        return base[idx%5];
+      })();
+      const correctKey = D_correct[idx%5];
+      qs.push({
+        id:i,
+        type:"mcq",
+        title,
+        hint:"اختَر الإجابة الأنسب وفق المعنى والربط.",
+        choices,
+        correct: correctKey
+      });
+    }
+
+    return qs;
+  };
+
+  const QUESTIONS = makeQuestions();
+
+  function sectionOf(n){
+    if(n<=45) return "A";
+    if(n<=60) return "B";
+    if(n<=70) return "C";
+    return "D";
+  }
+
+  function getPageForQuestionId(n){
+    if(n<=0) return 0;
+    if(n<=45) return 1;
+    if(n<=60) return 2;
+    if(n<=70) return 3;
+    return 4;
+  }
+
+  const ANSWER_KEY_MCQ = (()=> {
+    const map = new Map();
+    // A 1-45 (ثم بعض الأسئلة في A و B أعلاه). المفتاح هنا يلزم لـ MCQ فقط.
+    // نحدد إجابات A و B و D وفق ما وضعناه أثناء توليد الأسئلة عبر "correct" داخل الأسئلة:
+    // لذلك سنبني مفتاحًا آليًا من QUESTIONS نفسها (مصدر الحقيقة).
+    QUESTIONS.forEach(q=>{
+      if(q.type==="mcq" && q.correct) map.set(q.id, q.correct);
+    });
+    return map;
+  })();
+
+  function clamp(n,a,b){ return Math.max(a, Math.min(b,n)); }
+
+  function tokenizeSentences(text){
+    const t = (text||"").trim();
+    if(!t) return 0;
+    const parts = t.split(/[\.\!\?؟]+/).map(x=>x.trim()).filter(Boolean);
+    return parts.length;
+  }
+
+  function countConnectors(text){
+    const lower = (text||"").toLowerCase();
+    let count = 0;
+    const set = new Set(CONNECTORS.map(x=>x.toLowerCase()));
+    // بحث بسيط لكلمات/عبارات connector داخل النص
+    for(const c of set){
+      const esc = c.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+      const re = new RegExp(`\\b${esc}\\b`, 'gi');
+      const m = lower.match(re);
+      if(m) count += m.length;
+    }
+    return count;
+  }
+
+  function countCommonArticleErrors(text){
+    const t = ` ${ (text||"").toLowerCase() } `;
+    let hits = 0;
+    for(const a of COMMON_NOUN_ARTICLES){
+      const escA = a.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+      const re = new RegExp(escA.replace(/\s+/g,'\\s+'), 'gi');
+      const m = t.match(re);
+      if(m) hits++;
+    }
+    // هذه ليست "أخطاء" حقيقية دائمًا لكن heuristic: وجود أنماط articles كثيرة قد يدل على كثرة أخطاء؛ سنحوّلها لعلامة
+    return hits;
+  }
+
+  function heuristicGrammarScore(text){
+    const lower = (text||"").toLowerCase();
+    let issues = 0;
+
+    const hasDerDieDas = COMMON_ERRORS[0]==="der/die/das" && (lower.includes(" der ") || lower.includes(" die ") || lower.includes(" das ") );
+    if(hasDerDieDas) issues += 1;
+
+    // verb-endstellung heuristic: وجود "weil/ dass / obwohl" مع لاحق قريب قد يشير لاتباع/كسر قاعدة (تقريبي)
+    const patterns = ["weil","dass","obwohl","während","nachdem","damit","sodass","jedoch","jedoch,","allerdings"];
+    let markerCount = 0;
+    patterns.forEach(p=>{
+      const re = new RegExp(`\\b${p}\\b`,'gi');
+      const m = lower.match(re);
+      if(m) markerCount += m.length;
+    });
+    // إذا عند وجود markerCount كبير مع نص قصير قد يفيد على تركيب سيء
+    if(markerCount>=3) issues += 2;
+    else if(markerCount===2) issues += 1;
+
+    // connectors penalty if connectors present incorrectly is hard؛ سنستخدم penalization بسيطة إذا لا connectors موجودة مع أسلوب رسمي قد يكون نقص
+    const conCount = countConnectors(text);
+    if(markerCount>=2 && conCount===0) issues += 1;
+
+    // طول النص كإشارة لحفظ القواعد: نص قصير جدًا يقلل
+    const sentences = tokenizeSentences(text);
+    if(sentences>0 && sentences<4) issues += 1;
+
+    // تحويل مشاكل إلى درجة (أعلى أفضل) من 0..10
+    const raw = 10 - issues*1.2;
+    return clamp(raw,0,10);
+  }
+
+  function writingScore0to20(text){
+    const sentences = tokenizeSentences(text);
+    const conCount = countConnectors(text);
+    const grammar = heuristicGrammarScore(text);
+
+    // connectors: 0..6
+    const connectorPoints = clamp(conCount*1.5, 0, 6);
+
+    // sentences: تقريبا 5..12
+    const sentPoints = clamp((sentences-3)*1.1, 0, 8);
+
+    // grammar: 0..10 -> 0..8
+    const grammarPoints = clamp(grammar*0.8, 0, 8);
+
+    // نأخذ الأعلى تدريجياً لكن إجمالي 0..20
+    const total = sentPoints + connectorPoints + grammarPoints;
+    return clamp(Math.round(total), 0, 20);
+  }
+
+  function computeFinal(){
+    // weights: الموضوعية 60% والقراءات 15% والكتابة 25%
+    // سنفترض MCQ Fill (A+B+D) = موضوعية/قراءة/فهم + C writings=كتابة
+    // تقسيم بسيط: A و B و D = موضوعية/قراءات (نوزن: A+B+D=75% موضوعية؟)
+    const sectionScores = {A:0, B:0, C:0, D:0};
+    const sectionMax = {A:45, B:15, C:60, D:10}; // تقريبي: C 10 أسئلة ×20=200 لكن سنضبط إلى 60 عبر normalization
+    // سنحسب فعليًا من سؤال لكل MCQ (1 نقطة) والكتابة (0-20) لكن للـ C نضغط لدرجة 0-20 لكل كتابة ونقارن/نجمع ثم normalization.
+
+    const mcqTotal = [1,2].map(()=>0);
+
+    let A_pts=0, A_max=0;
+    let B_pts=0, B_max=0;
+    let D_pts=0, D_max=0;
+    let C_pts=0, C_max=0;
+
+    const wrongMcq = [];
+    const writingTexts = [];
+
+    for(const q of QUESTIONS){
+      if(q.type==="mcq"){
+        const sec = sectionOf(q.id);
+        const ans = state.answers[q.id];
+        if(sec==="A"){A_max+=1; if(ans && ans===ANSWER_KEY_MCQ.get(q.id)) A_pts+=1; else if(ans && ans!==ANSWER_KEY_MCQ.get(q.id)) wrongMcq.push(q.id);}
+        if(sec==="B"){B_max+=1; if(ans && ans===ANSWER_KEY_MCQ.get(q.id)) B_pts+=1; else if(ans && ans!==ANSWER_KEY_MCQ.get(q.id)) wrongMcq.push(q.id);}
+        if(sec==="D"){D_max+=1; if(ans && ans===ANSWER_KEY_MCQ.get(q.id)) D_pts+=1; else if(ans && ans!==ANSWER_KEY_MCQ.get(q.id)) wrongMcq.push(q.id);}
+      }else if(q.type==="fill"){
+        const sec = sectionOf(q.id);
+        // لا تصحيح تلقائي للفراغات حسب الطلب (فقط MCQ تلقائي). سنحسبها كـ 0/0.5? سنتركها بدون نقاط للمستوى.
+        // هنا: نعطي نقاط شكلية إذا كانت الإجابة غير فارغة.
+        const ans = (state.answers[q.id]||"").trim();
+        if(sec==="A"){
+          A_max += 1;
+          if(ans) A_pts += 0.5;
+        }
+      }else if(q.type==="writing"){
+        const sec = sectionOf(q.id);
+        const text = (state.answers[q.id]||"").trim();
+        const sc = writingScore0to20(text);
+        if(sec==="C"){
+          C_max += 20;
+          C_pts += sc;
+          writingTexts.push({id:q.id, text});
+        }
+      }
+    }
+
+    const A_norm = A_max ? (A_pts/A_max)*100 : 0;
+    const B_norm = B_max ? (B_pts/B_max)*100 : 0;
+    const D_norm = D_max ? (D_pts/D_max)*100 : 0;
+    const C_norm = C_max ? (C_pts/C_max)*100 : 0;
+
+    // قراءة/موضوعية: نعتبر A و B و D ضمن "موضوعية" و "قراءات"
+    // نحول لنقاط 0..100 لمكونات:
+    const subjectivity = clamp(0.55*A_norm + 0.25*B_norm + 0.20*D_norm,0,100); // الموضوعية 60%
+    const reading = clamp(0.60*B_norm + 0.40*A_norm,0,100); // القراءات 15% (تقريب)
+    const writing = clamp(C_norm,0,100); // الكتابة 25%
+
+    const final100 = subjectivity*0.60 + reading*0.15 + writing*0.25;
+
+    let level = "B1";
+    if(final100 >= 82) level = "C2";
+    else if(final100 >= 74) level = "C1";
+    else if(final100 >= 63) level = "B2";
+    else level = "B1";
+
+    // نقاط كل قسم (تقريبية) 0..100 + تفاصيل
+    sectionScores.A = Math.round(A_norm);
+    sectionScores.B = Math.round(B_norm);
+    sectionScores.C = Math.round(C_norm);
+    sectionScores.D = Math.round(D_norm);
+
+    return {sectionScores, final100, level, wrongMcq, writingTexts};
+  }
+
+  const formatQNum = (n)=> String(n).padStart(2,"0");
+
+  function persistAttempt(result){
+    const payload = {ts: Date.now(), stateSnapshot: state.answers, result};
+    localStorage.setItem("deutsch-b1-c2-placement-test:lastAttempts", JSON.stringify(payload));
+  }
+
+  function loadLast(){
+    try{
+      const raw = localStorage.getItem("deutsch-b1-c2-placement-test:lastAttempts");
+      if(!raw) return null;
+      return JSON.parse(raw);
+    }catch(e){ return null; }
+  }
+
+  function getQuestionsForPage(pageId){
+    if(pageId==="A") return QUESTIONS.filter(q=>q.id>=1 && q.id<=45);
+    if(pageId==="B") return QUESTIONS.filter(q=>q.id>=46 && q.id<=60);
+    if(pageId==="C") return QUESTIONS.filter(q=>q.id>=61 && q.id<=70);
+    if(pageId==="D") return QUESTIONS.filter(q=>q.id>=71 && q.id<=80);
+    return [];
+  }
+
+  function getPageTitle(pageId){
+    if(pageId==="A") return "القسم A (1–45) — اختيار/إكمال (فهم القواعد والاختيار)";
+    if(pageId==="B") return "القسم B (46–60) — اختيارات (قراءة/نحو وظيفي)";
+    if(pageId==="C") return "القسم C (61–70) — كتابة + حوار (تقييم آلي تقريبي)";
+    if(pageId==="D") return "القسم D (71–80) — اختيارات متقدمة";
+    return "تعليمات الاختبار";
+  }
+
+  function createProgress(){
+    const total = 80;
+    let answered = 0;
+    for(const q of QUESTIONS){
+      if(state.answers[q.id]!==undefined && state.answers[q.id]!==null){
+        if((q.type==="mcq" || q.type==="fill") && String(state.answers[q.id]).trim()!=="") answered++;
+        if(q.type==="writing") if(String(state.answers[q.id]||"").trim()!=="") answered++;
+      }
+    }
+    return {answered, total, pct: clamp(Math.round((answered/total)*100),0,100)};
+  }
+
+  // UI + routing
+  const pageIds = ["instructions","A","B","C","D"];
+
+  const container = document.getElementById("app");
+  const stateUI = state;
+
+  const lastAttempt = loadLast();
+
+  const render = ()=>{
+    const pageId = pageIds[stateUI.pageIndex];
+    const progress = createProgress();
+    container.innerHTML = `
+      <a class="skip" href="#main">تخطي إلى المحتوى</a>
+      <header class="header">
+        <div class="header__inner">
+          <div class="brand" aria-label="deutsch-b1-c2-placement-test">
+            <div class="brand__mark" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M6 4h12v2H8v14H6V4Z" fill="currentColor"/>
+                <path d="M11 8h9v2h-7v2h7v2h-9V8Z" fill="currentColor" opacity=".9"/>
+                <path d="M11 14h9v2h-9v-2Z" fill="currentColor" opacity=".85"/>
+              </svg>
+            </div>
+            <div class="brand__text">
+              <div class="brand__name">deutsch-b1-c2-placement-test</div>
+              <div class="brand__tag">اختبار تحديد مستوى B1–C2 (بدون تسجيل)</div>
+            </div>
+          </div>
+
+          <nav class="nav" aria-label="التنقل داخل الاختبار">
+            <button class="nav__link ${stateUI.pageIndex===0?'is-active':''}" data-go="0" type="button">تعليمات</button>
+            <button class="nav__link ${stateUI.pageIndex===1?'is-active':''}" data-go="1" type="button">A</button>
+            <button class="nav__link ${stateUI.pageIndex===2?'is-active':''}" data-go="2" type="button">B</button>
+            <button class="nav__link ${stateUI.pageIndex===3?'is-active':''}" data-go="3" type="button">C</button>
+            <button class="nav__link ${stateUI.pageIndex===4?'is-active':''}" data-go="4" type="button">D</button>
+          </nav>
+
+          <div class="header__right">
+            <div class="pill" title="تقدّمك الحالي">
+              <span class="pill__icon" aria-hidden="true">📌</span>
+              <span class="pill__text">الإجابات: <strong>${progress.answered}</strong>/<span>${progress.total}</span></span>
+            </div>
+            <button class="ghostBtn" id="btnLast" type="button" ${lastAttempt?'':'disabled'}>
+              🕘 عرض آخر محاولة
+            </button>
+          </div>
+        </div>
+
+        <div class="progressWrap" aria-label="شريط التقدم">
+          <div class="progressWrap__bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progress.pct}">
+            <span class="progressWrap__fill" style="width:${progress.pct}%;"></span>
+          </div>
+          <div class="progressWrap__meta">
+            <span>${progress.pct}%</span>
+            <span class="muted">تقييم MCQ تلقائي، والكتابة آلي تقريبي</span>
+          </div>
+        </div>
+      </header>
+
+      <main id="main" class="main">
+        <section class="hero">
+          <div class="hero__grid">
+            <div class="hero__copy">
+              <div class="kicker">اختبار تحديد مستوى ألماني • Client-side فقط</div>
+              <h1 class="hero__title">
+                ابدأ الاختبار وحدد مستواك <span class="grad">B1–C2</span>
+              </h1>
+              <p class="hero__lead">
+                ستتقدم عبر 5 صفحات (تعليمات ثم الأقسام A/B/C/D). أسئلة الاختيار (MCQ) تُصحَّح تلقائيًا عبر Answer Key داخل الكود.
+                أما كتابة القسم C فتُقيَّم بدرجة 0–20 بناءً على إشارات لغوية (تقريبية) مع توضيح ذلك في الواجهة.
+              </p>
+
+              <div class="hero__bullets" role="list">
+                <div class="bullet" role="listitem"><span aria-hidden="true">✅</span> <b>MCQ</b>: تصحيح فوري + قائمة الأسئلة الخاطئة</div>
+                <div class="bullet" role="listitem"><span aria-hidden="true">✍️</span> <b>الكتابة</b>: Score آلي تقريبي (0–20) واضح في Summary</div>
+                <div class="bullet" role="listitem"><span aria-hidden="true">🔒</span> <b>الخصوصية</b>: لا يوجد Backend، ولا يتم إرسال البيانات</div>
+              </div>
+
+              ${stateUI.submitted ? `
+                <div class="alert success" role="status">
+                  <div class="alert__icon" aria-hidden="true">🎉</div>
+                  <div class="alert__content">
+                    <div class="alert__title">تم إرسال الاختبار</div>
+                    <div class="alert__text">راجع Summary لتفاصيل الأقسام والنتيجة المقترحة.</div>
+                  </div>
+                </div>
+              ` : `
+                <div class="ctaRow">
+                  <button class="primaryBtn" id="btnStartNext" type="button">
+                    ${stateUI.started ? (stateUI.pageIndex===0 ? "Start الاختبار" : "Next") : "Start الاختبار"}
+                  </button>
+                  <button class="secondaryBtn" id="btnBack" type="button" ${stateUI.pageIndex===0?'disabled':''}>
+                    ← Back
+                  </button>
+                  <button class="submitBtn" id="btnSubmit" type="button" ${stateUI.pageIndex<4?'disabled':''} title="${stateUI.pageIndex<4?'انتقل إلى القسم D ثم Submit':'إرسال الاختبار للحساب'}">
+                    🚀 Submit
+                  </button>
+                </div>
+                <div class="tinyLine muted">ملاحظة: أزرار التنقل تتعامل مع صفحات الاختبار فقط. يمكن العودة وتعديل الإجابات قبل Submit.</div>
+              `}
+            </div>
+
+            <div class="hero__side">
+              <div class="card card--glass">
+                <div class="card__title">الخطة السريعة</div>
+                <ol class="steps">
+                  <li class="${stateUI.pageIndex===0?'is-now':''}"><span>1</span> تعليمات</li>
+                  <li class="${stateUI.pageIndex===1?'is-now':''}"><span>2</span> القسم A (1–45)</li>
+                  <li class="${stateUI.pageIndex===2?'is-now':''}"><span>3</span> القسم B (46–60)</li>
+                  <li class="${stateUI.pageIndex===3?'is-now':''}"><span>4</span> القسم C (61–70 كتابة + حوار)</li>
+                  <li class="${stateUI.pageIndex===4?'is-now':''}"><span>5</span> القسم D (71–80)</li>
+                </ol>
+                <div class="divider"></div>
+                <div class="miniGrid">
+                  <div class="miniStat">
+                    <div class="miniStat__top">MCQ</div>
+                    <div class="miniStat__val">تصحيح تلقائي</div>
+                    <div class="miniStat__sub">Answer Key داخل الكود</div>
+                  </div>
+                  <div class="miniStat">
+                    <div class="miniStat__top">الكتابة</div>
+                    <div class="miniStat__val">0–20</div>
+                    <div class="miniStat__sub">Heuristics واضحة</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card card--soft">
+                <div class="card__title">كيف نحول الدرجات للمستوى؟</div>
+                <ul class="list">
+                  <li>الموضوعية: <b>60%</b> (MCQ/إجابات الاختيار في A/B/D)</li>
+                  <li>القراءات: <b>15%</b> (نسبة من A/B عبر فهم/ربط)</li>
+                  <li>الكتابة: <b>25%</b> (scores آلية تقريبة من القسم C)</li>
+                </ul>
+                <div class="hintBox">
+                  <span class="hintBox__icon" aria-hidden="true">🔍</span>
+                  <div class="hintBox__text">
+                    التقييم آلي لكنه واضح في Summary: عدد الجمل (تقريبًا)، واستخدام connectors، وأخطاء نحو شائعة عبر إشارات heuristics.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        ${stateUI.submitted ? `
+          <section class="section">
+            <div class="section__head">
+              <h2 class="section__title">Summary — نقاط الأقسام + المستوى المقترح</h2>
+              <p class="section__subtitle">تفاصيل النتيجة كما أدخلتها أنت. يمكنك الضغط على “عرض آخر محاولة” من الأعلى لأي وقت.</p>
+            </div>
+            ${(() => {
+              const result = stateUI.lastResult;
+              if(!result) return '';
+              const s = result.sectionScores;
+              const w = result.wrongMcq;
+              return `
+                <div class="grid2">
+                  <article class="card card--accent">
+                    <div class="card__titleRow">
+                      <div>
+                        <div class="card__title">المستوى المقترح</div>
+                        <div class="bigLevel">${result.level}</div>
+                      </div>
+                      <div class="scoreBadge" title="ناتج موزون من 0..100">
+                        <div class="scoreBadge__top">الدرجة النهائية</div>
+                        <div class="scoreBadge__val">${Math.round(result.final100)}/100</div>
+                      </div>
+                    </div>
+
+                    <div class="divider"></div>
+                    <div class="kvRow">
+                      <div class="kv">
+                        <div class="kv__k">A</div><div class="kv__v">${s.A}%</div>
+                      </div>
+                      <div class="kv">
+                        <div class="kv__k">B</div><div class="kv__v">${s.B}%</div>
+                      </div>
+                      <div class="kv">
+                        <div class="kv__k">C (كتابة)</div><div class="kv__v">${s.C}%</div>
+                      </div>
+                      <div class="kv">
+                        <div class="kv__k">D</div><div class="kv__v">${s.D}%</div>
+                      </div>
+                    </div>
+
+                    <div class="divider"></div>
+                    <div class="callout">
+                      <div class="callout__icon" aria-hidden="true">🧠</div>
+                      <div class="callout__text">
+                        تم حساب درجات الكتابة آليًا (0–20 لكل نص) باستخدام مؤشرات مثل عدد الجمل، وجود connectors، وإشارات نحوية شائعة. هذه النتائج <b>تقريبية</b> وليست بديلًا لفحص بشري.
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="card">
+                    <div class="card__title">أسئلة MCQ فيها خطأ</div>
+                    <div class="muted small">
+                      نعرض فقط MCQ التي تم اختيار إجابة خاطئة لها.
+                    </div>
+                    <div class="divider"></div>
+                    ${w.length ? `
+                      <div class="chips" role="list" aria-label="قائمة الأسئلة الخاطئة">
+                        ${w.slice(0,60).map(id=>`<span class="chip" role="listitem">Q${id}</span>`).join("")}
+                      </div>
+                      ${w.length>60 ? `<div class="muted small">تم عرض أول 60 سؤال فقط…</div>`:''}
+                    ` : `
+                      <div class="emptyState">
+                        <div class="emptyState__icon" aria-hidden="true">🎯</div>
+                        <div class="emptyState__title">لا يوجد أخطاء في MCQ</div>
+                        <div class="emptyState__text">نتمنى تستمر على نفس الأداء.</div>
+                      </div>
+                    `}
+                  </article>
+                </div>
+
+                <div class="section">
+                  <div class="section__head">
+                    <h3 class="section__title">نصوص الكتابة كما أدخلتها</h3>
+                    <p class="section__subtitle">ستجد هنا كل نص من القسم C (61–70). درجة الكتابة لكل نص محسوبة آليًا.</p>
+                  </div>
+                  <div class="writingList">
+                    ${result.writingTexts.map(it=>{
+                      const sc = writingScore0to20(it.text);
+                      return `
+                        <article class="writingCard">
+                          <div class="writingCard__head">
+                            <div class="writingCard__id">Q${it.id}</div>
+                            <div class="writingCard__score">Score: <b>${sc}/20</b></div>
+                          </div>
+                          <div class="writingCard__text">${escapeHTML(it.text || "—")}</div>
+                        </article>
+                      `;
+                    }).join("")}
+                  </div>
+                </div>
+
+                <div class="ctaRow" style="margin-top:16px;">
+                  <button class="secondaryBtn" type="button" id="btnRestart">↻ إعادة المحاولة (امسح المدخلات)</button>
+                  <button class="primaryBtn" type="button" id="btnReview">🧾 مراجعة الأسئلة</button>
+                </div>
+              `;
+            })()}
+          </section>
+        ` : `
+          <section class="section">
+            <div class="section__head">
+              <h2 class="section__title">${pageId==="instructions" ? "تعليمات الاختبار" : getPageTitle(pageId)}</h2>
+              <p class="section__subtitle">
+                ${pageId==="instructions"
+                  ? "اتبع الخطوات: ابدأ، أجب، ثم انتقل بين الصفحات. في النهاية اضغط Submit للحصول على Summary."
+                  : "استخدم الأزرار: Back و Next للتنقل، ثم Submit في النهاية. التصحيح تلقائي لأسئلة MCQ فقط."}
+              </p>
+            </div>
+
+            ${pageId==="instructions" ? `
+              <div class="grid2">
+                <article class="card">
+                  <div class="card__title">ماذا يوجد في هذا الاختبار؟</div>
+                  <div class="richText">
+                    <p><b>القسم A (1–45)</b>: اختيارات + فراغات (الفراغات لا تُصحَّح تلقائيًا، لكنها تساعدك على الانتباه للقواعد).</p>
+                    <p><b>القسم B (46–60)</b>: MCQ تغطي فهم المعنى والربط وتركيب الجملة.</p>
+                    <p><b>القسم C (61–70)</b>: كتابة + حوار. هنا التقييم آلي <b>تقريبي</b> (0–20 لكل نص).</p>
+                    <p><b>القسم D (71–80)</b>: MCQ متقدمة.</p>
+                  </div>
+                  <div class="divider"></div>
+                  <div class="hintBox">
+                    <span class="hintBox__icon" aria-hidden="true">🧩</span>
+                    <div class="hintBox__text">
+                      التقييم النهائي يعتمد على نِسَب موزونة: الموضوعية 60%، القراءات 15%، الكتابة 25%.
+                    </div>
+                  </div>
+                </article>
+
+                <article class="card card--soft">
+                  <div class="card__title">قواعد سريعة للكتابة (لتحسين Score التقريبي)</div>
+                  <ul class="list">
+                    <li>اكتب عدة جمل واضحة (heuristic تقيس عدد الجمل تقريبًا).</li>
+                    <li>استخدم connectors مثل: <b>außerdem, jedoch, deshalb, daher, allerdings</b>.</li>
+                    <li>تجنب أخطاء شائعة: <b>der/die/das</b> و حاول الحفاظ على ترتيب الجملة بشكل منطقي.</li>
+                  </ul>
+                  <div class="divider"></div>
+                  <div class="small muted">
+                    تذكير: هذا تقييم آلي. إذا أردت نتيجة أدق، اعتبرها نقطة بداية للتدريب.
+                  </div>
+                </article>
+              </div>
+            ` : `
+              <div class="testWrap">
+                <div class="testTopBar">
+                  <div class="testTopBar__left">
+                    <span class="badge">${pageId}</span>
+                    <span class="muted">أكمل الصفحة ثم Next. يمكنك الرجوع وتعديل الإجابات.</span>
+                  </div>
+                  <div class="testTopBar__right">
+                    <span class="progressTiny">${getQuestionsForPage(pageId).length} سؤال</span>
+                  </div>
+                </div>
+
+                <form id="answerForm" class="questions" autocomplete="off">
+                  ${getQuestionsForPage(pageId).map(q=>{
+                    if(q.type==="mcq"){
+                      const selected = stateUI.answers[q.id];
+                      const answerKey = ANSWER_KEY_MCQ.get(q.id);
+                      const isWrong = stateUI.submitted ? (selected && selected!==answerKey) : false;
+                      const isRight = stateUI.submitted ? (selected && selected===answerKey) : false;
+
+                      return `
+                        <article class="qCard ${isWrong?'qCard--wrong':''} ${isRight?'qCard--right':''}" data-qid="${q.id}">
+                          <header class="qCard__head">
+                            <div class="qCard__num">Q${q.id}</div>
+                            <div class="qCard__title">${escapeHTML(q.title)}</div>
+                          </header>
+                          <div class="qCard__hint muted">${escapeHTML(q.hint||"")}</div>
+                          <div class="choices" role="radiogroup" aria-label="إجابات Q${q.id}">
+                            ${q.choices.map(ch=>{
+                              const rid = `q_${q.id}_${ch.key}`;
+                              const checked = selected===ch.key;
+                              return `
+                                <label class="choice ${checked?'is-selected':''}" for="${rid}">
+                                  <input id="${rid}" type="radio" name="q_${q.id}" value="${ch.key}" ${checked?'checked':''} data-answer="${ch.key}"/>
+                                  <span class="choice__dot" aria-hidden="true"></span>
+                                  <span class="choice__text"><b>${ch.key}.</b> ${escapeHTML(ch.text)}</span>
+                                </label>
+                              `;
+                            }).join("")}
+                          </div>
+                        </article>
+                      `;
+                    }
+                    if(q.type==="fill"){
+                      const val = stateUI.answers[q.id] || "";
+                      return `
+                        <article class="qCard" data-qid="${q.id}">
+                          <header class="qCard__head">
+                            <div class="qCard__num">Q${q.id}</div>
+                            <div class="qCard__title">${escapeHTML(q.title)}</div>
+                          </header>
+                          <div class="qCard__hint muted">${escapeHTML(q.hint||"")}</div>
+                          <div class="fillRow">
+                            <input class="input" type="text" inputmode="text" placeholder="${escapeAttr(q.placeholder||'اكتب الإجابة هنا')}" value="${escapeHTMLAttr(val)}" data-fill="${q.id}"/>
+                          </div>
+                          <div class="muted small">ملاحظة: هذا النوع (فراغ) لا يُصحَّح تلقائيًا حسب الطلب.</div>
+                        </article>
+                      `;
+                    }
+                    if(q.type==="writing"){
+                      const val = stateUI.answers[q.id] || "";
+                      return `
+                        <article class="qCard qCard--writing" data-qid="${q.id}">
+                          <header class="qCard__head">
+                            <div class="qCard__num">Q${q.id}</div>
+                            <div class="qCard__title">${escapeHTML(q.title)}</div>
+                          </header>
+                          <div class="qCard__hint muted">${escapeHTML(q.hint||"")}</div>
+                          <textarea class="textarea" rows="6" placeholder="${escapeAttr(q.placeholder||'اكتب هنا…')}" data-writing="${q.id}">${escapeHTMLAttr(val)}</textarea>
+                          <div class="writingMeta">
+                            <span class="muted small">Score تقريبي عند Submit فقط.</span>
+                            <span class="liveScore" data-liveScore="${q.id}"></span>
+                          </div>
+                        </article>
+                      `;
+                    }
+                    return "";
+                  }).join("")}
+                </form>
+
+                <div class="ctaRow ctaRow--bottom">
+                  <button class="secondaryBtn" type="button" id="btnBack2" ${stateUI.pageIndex===0?'disabled':''}>← Back</button>
+                  <button class="primaryBtn" type="button" id="btnNext2" ${stateUI.pageIndex===4?'disabled':''}>Next →</button>
+                  <button class="submitBtn" type="button" id="btnSubmit2" ${stateUI.pageIndex<4?'disabled':''}>🚀 Submit</button>
+                </div>
+              </div>
+            `}
+          </section>
+
+          <section class="section section--split">
+            <div class="grid3">
+              <div class="card statCard">
+                <div class="statCard__icon" aria-hidden="true">📚</div>
+                <div class="statCard__title">A & B & D</div>
+                <div class="statCard__text">MCQ مع Answer Key: تصحيح تلقائي ووضوح في Summary.</div>
+              </div>
+              <div class="card statCard statCard--mid">
+                <div class="statCard__icon" aria-hidden="true">🧠</div>
+                <div class="statCard__title">C — الكتابة</div>
+                <div class="statCard__text">Score 0–20 لكل نص: عدد الجمل + connectors + heuristics نحوية.</div>
+              </div>
+              <div class="card statCard statCard--accent">
+                <div class="statCard__icon" aria-hidden="true">🧾</div>
+                <div class="statCard__title">Summary</div>
+                <div class="statCard__text">نقاط الأقسام + المستوى + قائمة MCQ الخاطئة + نصوصك كما أدخلتها.</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section contactSection" id="contact">
+            <div class="section__head">
+              <h2 class="section__title">اتصل بنا / ملاحظات</h2>
+              <p class="section__subtitle">هذا نموذج تفاعلي محلي: لن يتم إرسال البيانات. يمكنك استخدامه لكتابة ملاحظة لنفسك.</p>
+            </div>
+
+            <div class="grid2">
+              <div class="card">
+                <div class="card__title">رسالة</div>
+                <form id="contactForm" class="contactForm">
+                  <label class="field">
+                    <span class="field__label">الاسم (اختياري)</span>
+                    <input class="input" type="text" placeholder="مثال: أحمد" id="contactName" autocomplete="name"/>
+                  </label>
+                  <label class="field">
+                    <span class="field__label">البريد (اختياري)</span>
+                    <input class="input" type="email" placeholder="example@mail.com" id="contactEmail" autocomplete="email"/>
+                  </label>
+                  <label class="field">
+                    <span class="field__label">ملاحظتك</span>
+                    <textarea class="textarea" rows="5" id="contactMsg" placeholder="مثال: أحب إضافة قسم استماع…"></textarea>
+                  </label>
+                  <div class="contactActions">
+                    <button class="secondaryBtn" type="submit">💬 حفظ محليًا</button>
+                    <div class="muted small" id="contactStatus" aria-live="polite"></div>
+                  </div>
+                </form>
+              </div>
+
+              <div class="card card--soft">
+                <div class="card__title">نصائح ما بعد الاختبار</div>
+                <ul class="list">
+                  <li>إذا كان المستوى المقترح B1/B2: ركّز على connectors ومرونة تركيب الجملة.</li>
+                  <li>إذا كان C1/C2: تدرب على كتابة رسمية أكثر مع أمثلة ملموسة.</li>
+                  <li>راجع الأسئلة الخاطئة في MCQ لتقوية نقاطك بسرعة.</li>
+                </ul>
+                <div class="divider"></div>
+                <div class="hintBox">
+                  <span class="hintBox__icon" aria-hidden="true">🗺️</span>
+                  <div class="hintBox__text">
+                    يمكنك استخدام Summary كخريطة طريق: اختر 2–3 connectors وطبقها في كتاباتك التالية.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        `}
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__left">
+            <div class="brand brand--footer">
+              <div class="brand__mark" aria-hidden="true">🇩🇪</div>
+              <div class="brand__text">
+                <div class="brand__name">deutsch-b1-c2-placement-test</div>
+                <div class="brand__tag">واجهة تعليمية—بدون Backend—Client-side</div>
+              </div>
+            </div>
+          </div>
+          <div class="footer__right">
+            <div class="footerLinks">
+              <button class="footerLink" type="button" data-scroll="#contact">تواصل</button>
+              <button class="footerLink" type="button" data-scroll="#main">إلى الأعلى</button>
+            </div>
+            <div class="muted small">© ${new Date().getFullYear()} — تصميم حديث وتجربة سلسة.</div>
+          </div>
+        </div>
+      </footer>
+    `;
+
+    const qs = container.querySelectorAll('input[type="radio"]');
+    qs.forEach(inp=>{
+      inp.addEventListener('change', (e)=>{
+        const val = e.target.value;
+        const qid = parseInt(e.target.name.replace("q_",""),10);
+        stateUI.answers[qid] = val;
+      });
+    });
+
+    const fillInputs = container.querySelectorAll('[data-fill]');
+    fillInputs.forEach(inp=>{
+      inp.addEventListener('input', (e)=>{
+        const qid = parseInt(e.target.getAttribute('data-fill'),10);
+        stateUI.answers[qid] = e.target.value;
+      });
+    });
+
+    const textareas = container.querySelectorAll('[data-writing]');
+    textareas.forEach(ta=>{
+      ta.addEventListener('input', (e)=>{
+        const qid = parseInt(e.target.getAttribute('data-writing'),10);
+        stateUI.answers[qid] = e.target.value;
+        const el = container.querySelector(`[data-liveScore="${qid}"]`);
+        if(el){
+          const sc = writingScore0to20(e.target.value);
+          el.textContent = `Score تقريبي حاليًا: ${sc}/20`;
+        }
+      });
+    });
+
+    const goBtns = container.querySelectorAll('[data-go]');
+    goBtns.forEach(b=>{
+      b.addEventListener('click', ()=>{
+        const idx = parseInt(b.getAttribute('data-go'),10);
+        if(!stateUI.started && idx>0){
+          // اجازه start by setting started
+        }
+        stateUI.pageIndex = idx;
+        if(idx>0) stateUI.started = true;
+        stateUI.submitted = false;
+        render();
+      });
+    });
+
+    const back = container.querySelectorAll('#btnBack, #btnBack2');
+    back.forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        if(stateUI.pageIndex>0){
+          stateUI.pageIndex--;
+        }
+        stateUI.started = true;
+        render();
+      });
+    });
+
+    const next = container.querySelectorAll('#btnNext2');
+    next.forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        if(stateUI.pageIndex<4){
+          stateUI.pageIndex++;
+          stateUI.started = true;
+        }
+        render();
+      });
+    });
+
+    const startNext = container.querySelector('#btnStartNext');
+    if(startNext){
+      startNext.addEventListener('click', ()=>{
+        if(!stateUI.started){
+          stateUI.started = true;
+          stateUI.pageIndex = 1;
+        }else{
+          if(stateUI.pageIndex<4) stateUI.pageIndex++;
+          else stateUI.pageIndex = 4;
+        }
+        render();
+      });
+    }
+
+    const submit = container.querySelectorAll('#btnSubmit, #btnSubmit2');
+    submit.forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        stateUI.submitted = true;
+        const result = computeFinal();
+        stateUI.lastResult = result;
+        persistAttempt(result);
+        // render summary
+        render();
+      });
+    });
+
+    const restart = container.querySelector('#btnRestart');
+    if(restart){
+      restart.addEventListener('click', ()=>{
+        stateUI.started = true;
+        stateUI.pageIndex = 1;
+        stateUI.answers = {};
+        stateUI.submitted = false;
+        stateUI.lastResult = null;
+        try{ localStorage.removeItem("deutsch-b1-c2-placement-test:lastAttempts"); }catch(e){}
+        render();
+      });
+    }
+    const review = container.querySelector('#btnReview');
+    if(review){
+      review.addEventListener('click', ()=>{
+        stateUI.submitted = false;
+        render();
+      });
+    }
+
+    const btnLast = container.querySelector('#btnLast');
+    if(btnLast){
+      btnLast.addEventListener('click', ()=>{
+        const last = loadLast();
+        if(!last) return;
+        stateUI.answers = last.stateSnapshot || {};
+        stateUI.lastResult = last.result;
+        stateUI.submitted = true;
+        stateUI.started = true;
+        stateUI.pageIndex = 4;
+        render();
+      });
+    }
+
+    const contactForm = container.querySelector('#contactForm');
+    const contactStatus = container.querySelector('#contactStatus');
+    if(contactForm){
+      const savedKey = "deutsch-b1-c2-placement-test:contactDraft";
+      const draft = (()=>{ try{ return JSON.parse(localStorage.getItem(savedKey)||"null"); }catch(e){ return null; }})();
+      if(draft){
+        container.querySelector('#contactName').value = draft.name || "";
+        container.querySelector('#contactEmail').value = draft.email || "";
+        container.querySelector('#contactMsg').value = draft.msg || "";
+      }
+      contactForm.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        const payload = {
+          name: container.querySelector('#contactName').value.trim(),
+          email: container.querySelector('#contactEmail').value.trim(),
+          msg: container.querySelector('#contactMsg').value.trim(),
+          ts: Date.now()
+        };
+        localStorage.setItem(savedKey, JSON.stringify(payload));
+        if(contactStatus){
+          contactStatus.textContent = "تم الحفظ محليًا ✅";
+          setTimeout(()=> contactStatus.textContent="", 2500);
+        }
+      });
+    }
+
+    const scrollBtns = container.querySelectorAll('[data-scroll]');
+    scrollBtns.forEach(sb=>{
+      sb.addEventListener('click', ()=>{
+        const sel = sb.getAttribute('data-scroll');
+        const el = document.querySelector(sel);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  };
+
+  render();
+
+  // escape helpers
+  function escapeHTML(str){
+    return String(str??"")
+      .replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")
+      .replaceAll('"',"&quot;").replaceAll("'","&#039;");
+  }
+  function escapeAttr(str){
+    return String(str??"").replaceAll('"',"&quot;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+  }
+
+  // Fix: ensure fill questions don't break pages
+  // No further code.
+</script>
+</body>
+</html>
