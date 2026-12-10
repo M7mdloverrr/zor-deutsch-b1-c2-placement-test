@@ -2,2972 +2,1755 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>اختبار تحديد مستوى Deutsch B1–C2 • SPA</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>اختبار تحديد مستوى Deutsch B1–C2 | Placement Test</title>
   <style>
     :root{
       --bg0:#070A12;
       --bg1:#0B1224;
-      --card:rgba(255,255,255,.06);
-      --card2:rgba(255,255,255,.085);
-      --stroke:rgba(255,255,255,.12);
+      --card:rgba(255,255,255,.08);
+      --card2:rgba(255,255,255,.06);
+      --stroke:rgba(255,255,255,.14);
       --text:rgba(255,255,255,.92);
-      --muted:rgba(255,255,255,.70);
+      --muted:rgba(255,255,255,.7);
       --muted2:rgba(255,255,255,.55);
-      --brand1:#8B5CF6;
-      --brand2:#22D3EE;
-      --good:#34D399;
-      --warn:#FBBF24;
-      --bad:#FB7185;
-      --shadow: 0 18px 55px rgba(0,0,0,.45);
-      --shadow2: 0 10px 30px rgba(0,0,0,.35);
-      --radius:18px;
-      --radius2:26px;
-      --ring: 0 0 0 4px rgba(139,92,246,.22);
-      --max: 1120px;
+      --brand1:#7C3AED;
+      --brand2:#22C55E;
+      --brand3:#06B6D4;
+      --warn:#F59E0B;
+      --danger:#EF4444;
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+      --shadow2: 0 12px 30px rgba(0,0,0,.22);
+      --r:18px;
+      --r2:26px;
+      --gap:14px;
+      --max:1120px;
+      --focus: 0 0 0 3px rgba(124,58,237,.35), 0 0 0 6px rgba(34,197,94,.18);
+      --grid: rgba(255,255,255,.06);
+      --ease: cubic-bezier(.2,.8,.2,1);
     }
     *{box-sizing:border-box}
     html,body{height:100%}
     body{
       margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans Arabic", "Noto Sans", "Helvetica Neue", sans-serif;
-      color:var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans Arabic", "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
       background:
-        radial-gradient(1200px 700px at 18% -10%, rgba(139,92,246,.35), transparent 55%),
-        radial-gradient(900px 560px at 90% 12%, rgba(34,211,238,.25), transparent 58%),
-        radial-gradient(800px 520px at 45% 100%, rgba(16,185,129,.14), transparent 60%),
-        linear-gradient(180deg, var(--bg0), var(--bg1));
+        radial-gradient(1000px 600px at 15% -10%, rgba(124,58,237,.35), transparent 55%),
+        radial-gradient(900px 540px at 90% 10%, rgba(6,182,212,.25), transparent 55%),
+        radial-gradient(900px 540px at 50% 110%, rgba(34,197,94,.18), transparent 55%),
+        linear-gradient(180deg, var(--bg0), var(--bg1) 60%, #070915 100%);
+      color:var(--text);
+      line-height:1.55;
       overflow-x:hidden;
     }
-    a{color:inherit}
-    .wrap{max-width:var(--max); margin:0 auto; padding: 0 16px}
-    .topbar{
-      position:sticky; top:0; z-index:50;
-      backdrop-filter: blur(12px);
-      background: linear-gradient(180deg, rgba(10,14,28,.78), rgba(10,14,28,.56));
-      border-bottom: 1px solid rgba(255,255,255,.10);
+    a{color:inherit; text-decoration:none}
+    .container{max-width:var(--max); margin:0 auto; padding:0 16px}
+    .skip-link{
+      position:absolute; right:12px; top:12px;
+      background:#111827; color:#fff;
+      padding:10px 12px; border-radius:12px;
+      border:1px solid rgba(255,255,255,.16);
+      transform:translateY(-120%); transition:transform .2s var(--ease);
+      z-index:9999;
     }
-    .topbar-inner{
+    .skip-link:focus{transform:translateY(0); outline:none; box-shadow:var(--focus)}
+    header{
+      position:sticky; top:0; z-index:1000;
+      backdrop-filter: blur(10px);
+      background: linear-gradient(180deg, rgba(7,10,18,.82), rgba(7,10,18,.55));
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav{
       display:flex; align-items:center; justify-content:space-between;
-      padding: 14px 0;
-      gap: 12px;
+      padding:12px 0;
+      gap:12px;
     }
     .brand{
-      display:flex; align-items:center; gap:10px; min-width: 180px;
-      text-decoration:none;
+      display:flex; align-items:center; gap:10px;
+      min-width: 160px;
     }
     .logo{
-      width:40px; height:40px; border-radius:14px;
-      background: radial-gradient(14px 14px at 30% 30%, rgba(255,255,255,.75), transparent 55%),
-                  linear-gradient(135deg, rgba(139,92,246,1), rgba(34,211,238,1));
-      box-shadow: 0 10px 30px rgba(139,92,246,.28);
-      display:grid; place-items:center;
+      width:38px; height:38px; border-radius:14px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.35), transparent 45%),
+                  linear-gradient(135deg, rgba(124,58,237,1), rgba(6,182,212,1));
       border:1px solid rgba(255,255,255,.18);
+      box-shadow: 0 16px 40px rgba(124,58,237,.25);
+      display:grid; place-items:center;
+      flex:0 0 auto;
     }
-    .brand-title{font-weight:800; letter-spacing:.2px; line-height:1.05}
-    .brand-sub{display:block; font-size:12px; color:var(--muted); font-weight:600; margin-top:2px}
-    nav{
-      display:flex; align-items:center; gap: 8px; flex-wrap:wrap; justify-content:flex-end;
+    .logo svg{width:20px; height:20px}
+    .brand-title{display:flex; flex-direction:column; line-height:1.1}
+    .brand-title strong{font-size:14px; letter-spacing:.2px}
+    .brand-title span{font-size:12px; color:var(--muted2)}
+    nav ul{
+      list-style:none; margin:0; padding:0;
+      display:flex; gap:16px; align-items:center;
     }
-    .navlink{
-      text-decoration:none;
-      padding:10px 12px;
-      border-radius: 14px;
-      border:1px solid transparent;
+    nav a{
       color:var(--muted);
-      font-weight:700;
-      font-size:13px;
-      transition: transform .15s ease, background .2s ease, border-color .2s ease, color .2s ease;
+      font-weight:650;
+      font-size:14px;
+      padding:10px 10px;
+      border-radius:12px;
+      transition: background .2s var(--ease), color .2s var(--ease), transform .2s var(--ease);
+      outline:none;
     }
-    .navlink:hover{
-      color:rgba(255,255,255,.92);
-      border-color: rgba(255,255,255,.14);
-      background: rgba(255,255,255,.05);
-      transform: translateY(-1px);
+    nav a:hover{background:rgba(255,255,255,.06); color:#fff; transform: translateY(-1px)}
+    nav a:focus-visible{box-shadow:var(--focus)}
+    .nav-cta{
+      display:flex; gap:10px; align-items:center;
     }
-    .navlink.primary{
-      color:#0B1224;
-      background: linear-gradient(135deg, rgba(139,92,246,.95), rgba(34,211,238,.9));
-      border-color: rgba(255,255,255,.18);
-      box-shadow: 0 14px 40px rgba(139,92,246,.22);
+    .btn{
+      border:none; cursor:pointer; user-select:none;
+      border-radius: 14px;
+      padding:12px 14px;
+      font-weight:800; letter-spacing:.2px;
+      transition: transform .18s var(--ease), box-shadow .2s var(--ease), background .2s var(--ease), opacity .2s var(--ease);
+      display:inline-flex; align-items:center; gap:10px;
+      outline:none;
+      white-space:nowrap;
     }
-    header{padding: 34px 0 22px}
+    .btn:focus-visible{box-shadow:var(--focus)}
+    .btn-primary{
+      background: linear-gradient(135deg, rgba(124,58,237,1), rgba(34,197,94,1));
+      color:#071015;
+      box-shadow: 0 14px 40px rgba(124,58,237,.22);
+      border:1px solid rgba(255,255,255,.15);
+    }
+    .btn-primary:hover{transform: translateY(-2px); box-shadow: 0 18px 55px rgba(124,58,237,.28)}
+    .btn-ghost{
+      background: rgba(255,255,255,.06);
+      color:#fff;
+      border:1px solid rgba(255,255,255,.12);
+    }
+    .btn-ghost:hover{transform: translateY(-2px); background: rgba(255,255,255,.08)}
+    .btn-small{padding:10px 12px; border-radius:12px; font-size:14px}
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 12px; border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color:var(--muted);
+      font-weight:700; font-size:13px;
+      backdrop-filter: blur(8px);
+    }
     .hero{
-      display:grid; grid-template-columns: 1fr;
-      gap: 18px;
-      padding: 18px 0 10px;
+      position:relative;
+      padding:34px 0 26px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:18px;
+      align-items:stretch;
     }
     .hero-card{
-      border-radius: var(--radius2);
       background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
       border:1px solid rgba(255,255,255,.12);
-      box-shadow: var(--shadow);
+      border-radius: var(--r2);
+      box-shadow: var(--shadow2);
       overflow:hidden;
       position:relative;
     }
     .hero-card:before{
       content:"";
       position:absolute; inset:-2px;
-      background: radial-gradient(700px 240px at 30% 0%, rgba(139,92,246,.33), transparent 55%),
-                  radial-gradient(620px 260px at 90% 20%, rgba(34,211,238,.22), transparent 55%);
-      pointer-events:none;
-      filter:saturate(1.1);
-    }
-    .hero-inner{
-      position:relative;
-      padding: 18px 16px;
-      display:grid;
-      gap: 16px;
-    }
-    .hero-top{
-      display:flex; flex-direction:column; gap: 10px;
-    }
-    .pillrow{display:flex; gap:10px; flex-wrap:wrap}
-    .pill{
-      display:inline-flex; align-items:center; gap:8px;
-      padding: 8px 12px;
-      border-radius: 999px;
-      background: rgba(255,255,255,.06);
-      border: 1px solid rgba(255,255,255,.12);
-      color:var(--muted);
-      font-weight:800;
-      font-size:12px;
-    }
-    .hero h1{
-      margin:0;
-      font-size: 26px;
-      line-height: 1.25;
-      letter-spacing:.2px;
-    }
-    .hero p{
-      margin:0;
-      color:var(--muted);
-      line-height:1.8;
-      font-weight:600;
-      font-size:14.5px;
-    }
-    .hero-actions{
-      display:flex; gap:12px; flex-wrap:wrap;
-      align-items:center;
-      margin-top: 6px;
-    }
-    .btn{
-      appearance:none;
-      border: 1px solid rgba(255,255,255,.14);
-      background: rgba(255,255,255,.06);
-      color: rgba(255,255,255,.92);
-      border-radius: 16px;
-      padding: 12px 14px;
-      font-weight:900;
-      cursor:pointer;
-      transition: transform .15s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
-      display:inline-flex; align-items:center; gap:10px;
-      user-select:none;
-      white-space:nowrap;
-    }
-    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.22)}
-    .btn:active{transform: translateY(0px)}
-    .btn:focus-visible{outline:none; box-shadow: var(--ring)}
-    .btn.primary{
-      border-color: rgba(255,255,255,.18);
-      background: linear-gradient(135deg, rgba(139,92,246,.95), rgba(34,211,238,.9));
-      color:#0B1224;
-      box-shadow: 0 18px 50px rgba(139,92,246,.25);
-    }
-    .btn.ghost{
-      background: rgba(255,255,255,.04);
-      color: var(--muted);
-    }
-    .grid-two{
-      display:grid; grid-template-columns: 1fr;
-      gap: 14px;
-      align-items:stretch;
-    }
-    .panel{
-      border-radius: var(--radius2);
-      background: rgba(255,255,255,.045);
-      border:1px solid rgba(255,255,255,.12);
-      box-shadow: var(--shadow2);
-      overflow:hidden;
-      position:relative;
-    }
-    .panel-head{
-      padding: 14px 14px 10px;
-      border-bottom: 1px solid rgba(255,255,255,.10);
-      display:flex; align-items:flex-start; justify-content:space-between; gap: 12px;
-    }
-    .panel-title{
-      font-weight:950;
-      letter-spacing:.2px;
-      margin:0;
-      font-size: 15.5px;
-    }
-    .panel-sub{
-      margin: 6px 0 0;
-      color:var(--muted);
-      font-weight:700;
-      font-size:12.5px;
-      line-height:1.6;
-    }
-    .progress{
-      min-width: 118px;
-      text-align:left;
-    }
-    .progressbar{
-      height:10px; border-radius: 999px;
-      background: rgba(255,255,255,.08);
-      border: 1px solid rgba(255,255,255,.10);
-      overflow:hidden;
-      margin-top: 6px;
-    }
-    .progressfill{
-      height:100%;
-      width:0%;
-      border-radius:999px;
-      background: linear-gradient(90deg, rgba(139,92,246,.95), rgba(34,211,238,.9));
-      transition: width .35s ease;
-    }
-    .panel-body{padding: 14px}
-    .step{display:none; animation: fadeInUp .25s ease}
-    .step.active{display:block}
-    @keyframes fadeInUp{
-      from{opacity:0; transform: translateY(8px)}
-      to{opacity:1; transform: translateY(0)}
-    }
-    .qblock{
-      display:grid; gap: 12px;
-    }
-    .qtop{
-      display:flex; justify-content:space-between; align-items:flex-start; gap: 12px; flex-wrap:wrap;
-    }
-    .qtitle{
-      margin:0;
-      font-size: 14px;
-      font-weight:950;
-      letter-spacing:.2px;
-    }
-    .qmeta{
-      color:var(--muted2);
-      font-weight:800;
-      font-size: 12.5px;
-    }
-    .options{
-      display:grid; gap: 10px;
-    }
-    .opt{
-      display:flex; gap: 10px; align-items:flex-start;
-      padding: 12px 12px;
-      border-radius: 16px;
-      border: 1px solid rgba(255,255,255,.12);
-      background: rgba(255,255,255,.04);
-      transition: border-color .2s ease, background .2s ease, transform .15s ease;
-      cursor:pointer;
-      user-select:none;
-    }
-    .opt:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.20)}
-    .radio{
-      width:18px; height:18px; border-radius:999px;
-      border:2px solid rgba(255,255,255,.35);
-      margin-top: 2px;
-      display:grid; place-items:center;
-      flex: 0 0 auto;
-    }
-    .radio:after{
-      content:"";
-      width:10px; height:10px; border-radius:999px;
-      background: linear-gradient(135deg, rgba(139,92,246,.95), rgba(34,211,238,.9));
-      transform: scale(0);
-      transition: transform .15s ease;
-    }
-    .opt input{display:none}
-    .opt.selected{
-      border-color: rgba(139,92,246,.45);
-      background: rgba(139,92,246,.12);
-    }
-    .opt    .opt.selected .radio:after{transform: scale(1)}
-    textarea, select, input{
-      width:100%;
-      border-radius: 16px;
-      border:1px solid rgba(255,255,255,.14);
-      background: rgba(255,255,255,.04);
-      color: rgba(255,255,255,.92);
-      padding: 12px 12px;
-      font-weight:750;
-      outline:none;
-      transition: box-shadow .2s ease, border-color .2s ease, background .2s ease;
-    }
-    textarea{min-height: 110px; resize:vertical}
-    textarea:focus, select:focus, input:focus{
-      box-shadow: var(--ring);
-      border-color: rgba(139,92,246,.45);
-      background: rgba(255,255,255,.06);
-    }
-    .row{
-      display:flex; gap:12px; flex-wrap:wrap; align-items:center; justify-content:space-between;
-      margin-top: 12px;
-    }
-    .btnrow{display:flex; gap:12px; flex-wrap:wrap}
-    .btn.small{padding:10px 12px; border-radius: 14px; font-weight:950}
-    .btn:disabled{
-      opacity:.5; cursor:not-allowed; transform:none;
-    }
-    .formgrid{
-      display:grid; grid-template-columns: 1fr; gap:12px;
-    }
-    .helper{
-      color: var(--muted2);
-      font-size: 12.5px;
-      font-weight:750;
-      line-height:1.6;
-      margin-top: 8px;
-    }
-    .callouts{
-      display:grid; grid-template-columns: 1fr;
-      gap: 12px;
-    }
-    .callout{
-      padding: 14px;
-      border-radius: var(--radius2);
-      background: rgba(255,255,255,.04);
-      border: 1px solid rgba(255,255,255,.12);
-      box-shadow: var(--shadow2);
-      overflow:hidden;
-      position:relative;
-    }
-    .callout:before{
-      content:"";
-      position:absolute; inset:-2px;
-      background: radial-gradient(500px 160px at 10% 0%, rgba(34,211,238,.18), transparent 55%),
-                  radial-gradient(520px 160px at 80% 20%, rgba(139,92,246,.22), transparent 55%);
+      background:
+        radial-gradient(900px 300px at 20% 0%, rgba(124,58,237,.25), transparent 55%),
+        radial-gradient(900px 300px at 90% 20%, rgba(6,182,212,.18), transparent 55%);
       pointer-events:none;
       opacity:.9;
     }
-    .callout > *{position:relative}
-    .callout h3{
-      margin:0 0 6px;
-      font-size: 15px; font-weight:980; letter-spacing:.2px;
-      display:flex; align-items:center; gap:10px;
+    .hero-inner{position:relative; padding:20px}
+    .hero-title{
+      font-size:28px; margin:10px 0 10px;
+      letter-spacing:-.3px;
+      line-height:1.25;
     }
-    .callout p{
-      margin:0;
+    .grad-text{
+      background: linear-gradient(135deg, #fff, rgba(255,255,255,.88) 30%, rgba(34,197,94,1) 70%, rgba(6,182,212,1));
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .hero-sub{
       color:var(--muted);
-      font-weight:700;
-      line-height:1.7;
-      font-size: 13.5px;
+      font-size:15.5px;
+      margin:0 0 16px;
+      max-width: 60ch;
     }
-    .divider{
-      height:1px;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,.14), transparent);
-      margin: 10px 0;
+    .hero-actions{
+      display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+      margin-top:14px;
     }
-    .section{
-      padding: 26px 0;
+    .fineprint{
+      margin-top:14px;
+      color:var(--muted2);
+      font-size:12.5px;
+      display:flex; gap:10px; flex-wrap:wrap;
+      align-items:center;
     }
-    .section h2{
-      margin:0 0 12px;
-      font-size: 18px;
-      font-weight:990;
-      letter-spacing:.2px;
-    }
-    .subtext{
-      color:var(--muted);
-      font-weight:700;
-      line-height:1.8;
-      margin:0 0 18px;
-      font-size: 14px;
-    }
-    .results{
-      display:grid; gap: 12px;
-    }
-    .scorecard{
-      padding: 16px;
-      border-radius: var(--radius2);
-      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.035));
-      border: 1px solid rgba(255,255,255,.14);
-      box-shadow: var(--shadow2);
-    }
-    .scoretop{
-      display:flex; gap: 14px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap;
-    }
-    .badge{
-      display:inline-flex; gap:8px; align-items:center;
-      padding: 10px 12px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,.14);
-      background: rgba(255,255,255,.05);
-      font-weight:980;
-      letter-spacing:.2px;
-    }
-    .scorevalue{
-      font-size: 32px;
-      font-weight:1100;
-      letter-spacing:-.8px;
-      margin:0;
-    }
-    .scorelabel{
-      margin: 4px 0 0;
-      color: var(--muted);
-      font-weight:800;
-      line-height:1.6;
-      font-size: 13.5px;
-    }
-    .recommend{
-      color: var(--muted);
-      font-weight:750;
-      line-height:1.8;
-      font-size: 14px;
-      margin: 0;
-    }
-    .list{
-      display:grid; gap: 10px;
-      margin-top: 12px;
-    }
-    .li{
-      display:flex; gap:10px; align-items:flex-start;
-      padding: 12px;
-      border-radius: 16px;
-      border: 1px solid rgba(255,255,255,.12);
+    .fineprint span{
+      display:inline-flex; align-items:center; gap:8px;
       background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.10);
+      padding:8px 10px;
+      border-radius:999px;
     }
-    .li b{font-weight:980}
-    .li span{
-      color:var(--muted);
-      font-weight:750;
-      line-height:1.7;
-      font-size: 13.5px;
-    }
-    .toastwrap{
-      position: fixed;
-      top: 70px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 1000;
-      width: min(520px, calc(100vw - 24px));
-      pointer-events:none;
-    }
-    .toast{
-      pointer-events:none;
-      background: rgba(8,12,24,.86);
-      border: 1px solid rgba(255,255,255,.14);
-      box-shadow: 0 20px 70px rgba(0,0,0,.45);
-      border-radius: 18px;
-      padding: 12px 12px;
-      display:flex; gap:12px; align-items:flex-start;
-      opacity:0;
-      transform: translateY(-10px);
-      transition: opacity .2s ease, transform .2s ease;
-      margin-top: 10px;
-    }
-    .toast.show{
-      opacity:1;
-      transform: translateY(0);
-    }
-    .toast .ticon{
-      width: 34px; height: 34px;
-      border-radius: 12px;
-      display:grid; place-items:center;
-      background: rgba(139,92,246,.18);
-      border: 1px solid rgba(139,92,246,.35);
-      flex: 0 0 auto;
-    }
-    .toast .ttext{
-      display:grid; gap: 3px;
-    }
-    .toast .ttitle{
-      font-weight:1000;
-      letter-spacing:.2px;
-      font-size: 13.5px;
-    }
-    .toast .tdesc{
-      color: var(--muted);
-      font-weight:750;
-      line-height:1.6;
-      font-size: 12.8px;
-    }
-    footer{
-      padding: 26px 0 40px;
-      border-top: 1px solid rgba(255,255,255,.10);
-      margin-top: 10px;
-    }
-    .footgrid{
+    .hero-media{
       display:grid;
       grid-template-columns: 1fr;
-      gap: 14px;
+      gap:14px;
+    }
+    .media-block{
+      border-radius: var(--r2);
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      overflow:hidden;
+      position:relative;
+      min-height: 240px;
+    }
+    .media-block img{
+      width:100%; height:100%;
+      object-fit:cover;
+      display:block;
+      filter: saturate(1.05) contrast(1.03);
+      transform: scale(1.01);
+    }
+    .media-overlay{
+      position:absolute; inset:auto 0 0 0;
+      background: linear-gradient(180deg, transparent, rgba(7,10,18,.78) 65%, rgba(7,10,18,.92));
+      padding:14px 14px 16px;
+      display:flex; justify-content:space-between; gap:12px; align-items:flex-end;
+    }
+    .meter{
+      display:flex; flex-direction:column; gap:6px;
+      min-width: 170px;
+    }
+    .meter strong{font-size:14px}
+    .meter span{color:var(--muted2); font-size:12.5px}
+    .bar{
+      height:10px; border-radius:999px;
+      background: rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.12);
+      overflow:hidden;
+    }
+    .bar i{
+      display:block; height:100%;
+      width:0%;
+      background: linear-gradient(90deg, rgba(124,58,237,1), rgba(34,197,94,1));
+      border-radius:999px;
+      transition: width .9s var(--ease);
+    }
+    section{
+      padding: 18px 0;
+    }
+    .section-title{
+      font-size:20px; margin:0 0 8px; letter-spacing:-.2px;
+    }
+    .section-sub{
+      color:var(--muted);
+      margin:0 0 16px;
+      max-width: 75ch;
+      font-size:15px;
+    }
+    .grid-3{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:12px;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      border:1px solid rgba(255,255,255,.12);
+      border-radius: var(--r);
+      padding:14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.18);
+      transition: transform .2s var(--ease), border-color .2s var(--ease), background .2s var(--ease);
+      position:relative;
+      overflow:hidden;
+    }
+    .card:before{
+      content:"";
+      position:absolute; inset:-1px;
+      background: radial-gradient(400px 180px at 10% 0%, rgba(124,58,237,.18), transparent 55%),
+                  radial-gradient(340px 160px at 90% 10%, rgba(6,182,212,.14), transparent 55%);
+      opacity:0;
+      transition: opacity .25s var(--ease);
+      pointer-events:none;
+    }
+    .card:hover{transform: translateY(-3px); border-color: rgba(255,255,255,.18)}
+    .card:hover:before{opacity:1}
+    .card .top{
+      display:flex; align-items:flex-start; justify-content:space-between; gap:12px;
+      position:relative;
+    }
+    .icon{
+      width:42px; height:42px; border-radius:16px;
+      display:grid; place-items:center;
+      background: rgba(255,255,255,.07);
+      border:1px solid rgba(255,255,255,.12);
+      flex:0 0 auto;
+    }
+    .icon svg{width:20px; height:20px}
+    .card h3{
+      margin:10px 0 6px;
+      font-size:16px;
+      letter-spacing:-.15px;
+      position:relative;
+    }
+    .card p{margin:0; color:var(--muted); font-size:14.5px; position:relative}
+    .list{
+      margin:10px 0 0; padding:0; list-style:none;
+      display:grid; gap:10px;
+    }
+    .list li{
+      display:flex; gap:10px; align-items:flex-start;
+      color:var(--muted);
+      font-size:14.5px;
+    }
+    .check{
+      width:20px; height:20px; border-radius:8px;
+      background: rgba(34,197,94,.14);
+      border:1px solid rgba(34,197,94,.35);
+      display:grid; place-items:center;
+      flex:0 0 auto;
+      margin-top:2px;
+      color: rgba(34,197,94,1);
+      font-weight:900;
+      font-size:12px;
+    }
+
+    .split{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:12px;
+      align-items:stretch;
+    }
+    .test-panel{
+      border-radius: var(--r2);
+      border:1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+    }
+    .test-panel header{
+      position:relative; top:auto;
+      background: rgba(255,255,255,.03);
+      border-bottom:1px solid rgba(255,255,255,.10);
+      backdrop-filter:none;
+    }
+    .test-panel .panel-head{
+      padding:14px 14px;
+      display:flex; align-items:flex-start; justify-content:space-between; gap:10px; flex-wrap:wrap;
+    }
+    .panel-head h2{
+      margin:0;
+      font-size:16px;
+      letter-spacing:-.15px;
+    }
+    .panel-head p{
+      margin:4px 0 0;
+      color:var(--muted2);
+      font-size:13px;
+    }
+    .stepper{
+      display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:999px;
+      background: rgba(255,255,255,.18);
+      border:1px solid rgba(255,255,255,.18);
+    }
+    .dot.active{
+      background: linear-gradient(135deg, rgba(124,58,237,1), rgba(6,182,212,1));
+      border-color: rgba(255,255,255,.28);
+      box-shadow: 0 10px 25px rgba(124,58,237,.25);
+    }
+    .panel-body{padding:14px}
+    .qbox{
+      border-radius: 18px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.04);
+      padding:14px;
+    }
+    .qmeta{
+      display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap;
+      margin-bottom:10px;
+    }
+    .qmeta .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px; border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      color:var(--muted);
+      font-weight:800;
+      font-size:12.5px;
+    }
+    .qmeta .time{
+      color:var(--muted2); font-size:12.5px; font-weight:700;
+    }
+    .question{
+      font-size:16px;
+      margin:0 0 12px;
+      letter-spacing:-.1px;
+    }
+    .choices{
+      display:grid;
+      gap:10px;
+    }
+    .choice{
+      text-align:right;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:16px;
+      padding:12px;
+      display:flex; align-items:flex-start; gap:10px;
+      cursor:pointer;
+      transition: transform .15s var(--ease), background .2s var(--ease), border-color .2s var(--ease);
+      outline:none;
+    }
+    .choice:hover{transform: translateY(-2px); background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.16)}
+    .choice:focus-visible{box-shadow: var(--focus)}
+    .radio{
+      width:20px; height:20px; border-radius:9px;
+      border:1px solid rgba(255,255,255,.22);
+      background: rgba(255,255,255,.03);
+      display:grid; place-items:center;
+      flex:0 0 auto;
+      margin-top:1px;
+    }
+    .choice.selected{
+      border-color: rgba(124,58,237,.45);
+      background: rgba(124,58,237,.12);
+    }
+    .choice.selected .radio{
+      border-color: rgba(124,58,237,.6);
+      background: rgba(124,58,237,.18);
+      color:#E9D5FF;
+    }
+    .choice span{color:var(--text); font-weight:800}
+    .choice small{display:block; color:var(--muted2); margin-top:2px; font-weight:650; font-size:12.5px}
+    .panel-actions{
+      display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+      margin-top:12px;
+    }
+    .status{
+      color:var(--muted2);
+      font-size:13px;
+      font-weight:750;
+      display:flex; gap:8px; align-items:center;
+    }
+    .status b{color:var(--text)}
+    .badge-ok{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px; border-radius:999px;
+      background: rgba(34,197,94,.14);
+      border:1px solid rgba(34,197,94,.35);
+      color: rgba(220,255,232,1);
+      font-weight:900;
+      font-size:13px;
+    }
+    .hidden{display:none !important}
+    .result{
+      display:grid; gap:12px;
+    }
+    .result-grid{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:12px;
+      align-items:stretch;
+    }
+    .result-card{
+      border-radius: var(--r2);
+      border:1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      padding:14px;
+      box-shadow: 0 12px 34px rgba(0,0,0,.18);
+      position:relative;
+      overflow:hidden;
+    }
+    .result-card:before{
+      content:"";
+      position:absolute; inset:-1px;
+      background: radial-gradient(500px 220px at 15% 0%, rgba(34,197,94,.18), transparent 55%),
+                  radial-gradient(420px 200px at 90% 10%, rgba(124,58,237,.20), transparent 55%);
+      opacity:.9;
+      pointer-events:none;
+    }
+    .result-card > *{position:relative}
+    .result-level{
+      display:flex; justify-content:space-between; gap:12px; align-items:flex-start; flex-wrap:wrap;
+    }
+    .score-ring{
+      width:86px; height:86px; border-radius:28px;
+      background: rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.12);
+      display:grid; place-items:center;
+      flex:0 0 auto;
+    }
+    .score-ring svg{width:72px; height:72px}
+    .result-card h3{margin:10px 0 6px; font-size:16px}
+    .result-card p{margin:0; color:var(--muted); font-size:14.5px}
+    .recommendations{
+      margin-top:12px;
+      display:grid; gap:10px;
+    }
+    .rec{
+      display:flex; gap:10px; align-items:flex-start;
+      padding:12px;
+      border-radius: 18px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.04);
+    }
+    .rec .emoji{width:34px; height:34px; border-radius:14px; display:grid; place-items:center; background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12)}
+    .rec b{display:block; margin-bottom:3px}
+    .rec span{color:var(--muted); font-size:14px}
+
+    .cta{
+      border-radius: var(--r2);
+      border:1px solid rgba(255,255,255,.14);
+      background: linear-gradient(135deg, rgba(124,58,237,.16), rgba(6,182,212,.10), rgba(34,197,94,.10));
+      padding:16px;
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+      position:relative;
+    }
+    .cta:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background: radial-gradient(600px 240px at 10% 0%, rgba(124,58,237,.22), transparent 55%),
+                  radial-gradient(540px 240px at 90% 10%, rgba(6,182,212,.18), transparent 55%);
+      opacity:.95; pointer-events:none;
+    }
+    .cta > *{position:relative}
+    .cta-row{
+      display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    }
+    .cta h2{margin:0; font-size:18px; letter-spacing:-.2px}
+    .cta p{margin:6px 0 0; color:var(--muted); font-size:14.5px; max-width:70ch}
+    .cta-actions{display:flex; gap:10px; flex-wrap:wrap}
+
+    .form{
+      display:grid; gap:12px;
+      grid-template-columns:1fr;
+    }
+    label{font-weight:800; color:var(--muted); font-size:13px}
+    .field{
+      display:grid; gap:8px;
+    }
+    input, textarea, select{
+      width:100%;
+      border-radius: 16px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      padding:12px 12px;
+      outline:none;
+      transition: box-shadow .2s var(--ease), border-color .2s var(--ease), background .2s var(--ease);
+      font-weight:700;
+    }
+    textarea{min-height:110px; resize:vertical}
+    input:focus, textarea:focus, select:focus{box-shadow:var(--focus); border-color: rgba(124,58,237,.4); background: rgba(255,255,255,.06)}
+    input::placeholder, textarea::placeholder{color: rgba(255,255,255,.45); font-weight:650}
+    .contact-card{
+      border-radius: var(--r2);
+      border:1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+    }
+    .contact-grid{
+      display:grid; grid-template-columns:1fr;
+      gap:0;
+    }
+    .contact-map{
+      padding:14px;
+      border-bottom:1px solid rgba(255,255,255,.10);
+      background:
+        radial-gradient(800px 260px at 20% 0%, rgba(6,182,212,.18), transparent 55%),
+        radial-gradient(700px 240px at 90% 20%, rgba(124,58,237,.20), transparent 55%),
+        rgba(255,255,255,.02);
+    }
+    .contact-map img{
+      width:100%; height:220px; border-radius: var(--r2);
+      object-fit:cover; border:1px solid rgba(255,255,255,.12);
+      display:block;
+      filter: saturate(1.05) contrast(1.03);
+    }
+    .contact-body{padding:14px}
+    .contact-body h2{margin:0 0 6px; font-size:18px}
+    .contact-body p{margin:0 0 12px; color:var(--muted); font-size:14.5px}
+    footer{
+      margin-top: 18px;
+      padding: 18px 0 26px;
+      border-top: 1px solid rgba(255,255,255,.08);
+      background: rgba(0,0,0,.12);
+    }
+    .footer-row{
+      display:flex; flex-direction:column; gap:12px;
       align-items:flex-start;
     }
-    .footbrand{
-      display:flex; gap:12px; align-items:center;
+    .footer-row .small{
+      color:var(--muted2); font-size:12.5px; max-width: 80ch;
     }
-    .logo{
-      width: 40px; height: 40px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, rgba(139,92,246,.95), rgba(34,211,238,.9));
-      box-shadow: 0 16px 45px rgba(139,92,246,.25);
-      display:grid; place-items:center;
-      border: 1px solid rgba(255,255,255,.18);
+    .footer-links{
+      display:flex; gap:12px; flex-wrap:wrap;
+      align-items:center;
     }
-    .footbrand h3{
-      margin:0;
-      font-weight:1100;
-      letter-spacing:.2px;
-      font-size: 14.5px;
-    }
-    .footbrand p{
-      margin: 4px 0 0;
-      color: var(--muted);
-      font-weight:750;
-      line-height:1.7;
-      font-size: 13px;
-    }
-    .footlinks{
-      display:flex; gap: 10px; flex-wrap:wrap;
-    }
-    .slink{
-      color: rgba(255,255,255,.84);
-      text-decoration:none;
-      font-weight:850;
-      padding: 10px 12px;
-      border-radius: 14px;
+    .footer-links a{
+      color:var(--muted); font-weight:750; font-size:13.5px;
+      padding:10px 12px; border-radius:14px;
+      border:1px solid rgba(255,255,255,.10);
       background: rgba(255,255,255,.04);
-      border: 1px solid rgba(255,255,255,.10);
-      transition: transform .15s ease, background .2s ease, border-color .2s ease;
+      transition: transform .18s var(--ease), background .2s var(--ease), border-color .2s var(--ease);
     }
-    .slink:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.18)}
-    .copyright{
-      color: var(--muted2);
-      font-weight:800;
-      font-size: 12.5px;
-      line-height:1.7;
-      margin: 0;
+    .footer-links a:hover{transform: translateY(-2px); background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.16)}
+    .mobile-menu-btn{display:none}
+    @media (min-width: 860px){
+      .hero-grid{grid-template-columns: 1.15fr .85fr; gap:16px}
+      .hero-inner{padding:26px}
+      .hero-title{font-size:36px}
+      .grid-3{grid-template-columns: repeat(3, 1fr)}
+      .split{grid-template-columns: 1fr 1fr}
+      .result-grid{grid-template-columns: 1fr 1fr}
+      .form{grid-template-columns: 1fr 1fr}
+      .field.full{grid-column:1 / -1}
+      nav a{padding:10px 12px}
+      .media-block{min-height: 320px}
+      .contact-grid{grid-template-columns: 1fr 1.2fr}
+      .contact-map{border-bottom:none; border-right:1px solid rgba(255,255,255,.10)}
+      .footer-row{flex-direction:row; align-items:center; justify-content:space-between}
+      .mobile-menu-btn{display:none}
     }
-    .modalOverlay{
+    @media (max-width: 859px){
+      nav ul{display:none}
+      .brand{min-width:auto}
+      .nav-cta .btn-ghost{display:none}
+      .mobile-menu-btn{
+        display:inline-flex;
+        border-radius:14px;
+        padding:11px 12px;
+        border:1px solid rgba(255,255,255,.12);
+        background: rgba(255,255,255,.06);
+        color:#fff;
+      }
+    }
+    .mobile-drawer{
       position:fixed; inset:0;
       background: rgba(0,0,0,.55);
       display:none;
-      align-items:flex-end;
-      justify-content:center;
-      padding: 12px;
-      z-index: 1100;
+      z-index:2000;
+      padding:18px;
     }
-    .modalOverlay.show{display:flex; animation: fadeIn .16s ease}
-    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
-    .modal{
-      width: min(720px, 100%);
-      background: rgba(10,14,28,.86);
-      border: 1px solid rgba(255,255,255,.14);
-      border-radius: 22px;
-      box-shadow: 0 30px 120px rgba(0,0,0,.65);
+    .mobile-drawer.open{display:block}
+    .drawer-panel{
+      background: rgba(10,14,27,.92);
+      border:1px solid rgba(255,255,255,.14);
+      border-radius: var(--r2);
+      box-shadow: var(--shadow);
+      padding:14px;
+      max-width: 520px;
+      margin: 70px auto 0;
       overflow:hidden;
     }
-    .modalHead{
-      padding: 14px 14px 10px;
-      border-bottom: 1px solid rgba(255,255,255,.10);
-      display:flex; gap:12px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap;
+    .drawer-panel header{
+      position:relative; top:auto; background: transparent; border-bottom:1px solid rgba(255,255,255,.08);
+      backdrop-filter:none;
+      padding:0 0 12px;
+      margin-bottom:12px;
     }
-    .modalHead h3{
-      margin:0;
-      font-weight:1100;
-      letter-spacing:.2px;
-      font-size: 15px;
+    .drawer-links{
+      display:grid; gap:8px;
     }
-    .modalHead p{
-      margin: 6px 0 0;
-      color: var(--muted);
-      font-weight:800;
-      font-size: 12.8px;
-      line-height:1.7;
+    .drawer-links a{
+      background: rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:16px;
+      padding:12px;
+      color:#fff;
+      font-weight:850;
     }
-    .modalBody{padding: 14px}
-    .modalBtns{display:flex; gap: 10px; justify-content:flex-end; flex-wrap:wrap; padding-top: 10px}
-    @media (min-width: 760px){
-      .hero{grid-template-columns: 1.1fr .9fr; align-items:stretch; padding: 22px 0 10px}
-      .hero-inner{padding: 20px}
-      .grid-two{grid-template-columns: 1fr 1fr}
-      .callouts{grid-template-columns: 1fr 1fr}
-      .formgrid{grid-template-columns: 1fr 1fr}
-      .footgrid{grid-template-columns: 1.2fr 1fr}
-      .modalOverlay{align-items:center}
-      header{padding: 38px 0 22px}
-      .hero h1{font-size: 34px}
-      .hero p{font-size: 15.5px}
-      .toastwrap{top: 86px}
+    .drawer-actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+    @media (prefers-reduced-motion: reduce){
+      *{scroll-behavior:auto !important; transition:none !important; animation:none !important}
     }
   </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطّي إلى المحتوى</a>
 
-  <div class="toastwrap" aria-live="polite" aria-atomic="true">
-    <div id="toast" class="toast" role="status">
-      <div class="ticon" aria-hidden="true">⚠️</div>
-      <div class="ttext">
-        <div id="toastTitle" class="ttitle">حدث خطأ</div>
-        <div id="toastDesc" class="tdesc">جرّب مرة أخرى</div>
+  <header>
+    <div class="container">
+      <div class="nav" role="navigation" aria-label="التنقل الرئيسي">
+        <div class="brand" aria-label="العلامة">
+          <div class="logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M7 17V7a2 2 0 0 1 2-2h7v14H9a2 2 0 0 1-2-2Z" stroke="rgba(255,255,255,.95)" stroke-width="1.8"/>
+              <path d="M16 5v14" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M9.2 9.1h4.7" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M9.2 12.1h3.6" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M9.2 15.1h4" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="brand-title">
+            <strong>Deutsch Placement Test</strong>
+            <span>تحديد مستوى B1–C2 بدقة</span>
+          </div>
+        </div>
+
+        <nav aria-label="روابط الموقع">
+          <ul>
+            <li><a href="#about">كيف يعمل</a></li>
+            <li><a href="#sections">محتوى الاختبار</a></li>
+            <li><a href="#prepare">نصائح قبل البدء</a></li>
+            <li><a href="#contact">تواصل</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-cta">
+          <button class="mobile-menu-btn" type="button" id="openMenu" aria-label="فتح القائمة">☰</button>
+          <a class="btn btn-ghost btn-small" href="#contact" aria-label="انتقل إلى قسم التواصل">
+            تواصل معنا <span aria-hidden="true">✉️</span>
+          </a>
+          <button class="btn btn-primary btn-small" id="startBtnHero" type="button" aria-label="بدء اختبار تحديد المستوى">
+            ابدأ الاختبار <span aria-hidden="true">▶️</span>
+          </button>
+        </div>
       </div>
-    </div>
-  </div>
-
-  <header class="sticky" role="banner">
-    <div class="container nav">
-      <a class="brand" href="#top" aria-label="العودة للأعلى">
-        <span class="logo" aria-hidden="true">🗺️</span>
-        <span>
-          <span class="brandname">Deutch-B1→C2 Placement</span>
-          <span class="brandsub">اختبار تحديد المستوى داخل الصفحة</span>
-        </span>
-      </a>
-      <nav aria-label="التنقل">
-        <a class="navlink" href="#how">كيف يعمل</a>
-        <a class="navlink" href="#test">الاختبار</a>
-        <a class="navlink" href="#results">النتائج</a>
-        <a class="navlink" href="#contact">تواصل</a>
-        <button id="navStart" class="btn small primary" type="button" data-scroll="test">
-          <span aria-hidden="true">🚀</span> ابدأ الاختبار
-        </button>
-      </nav>
     </div>
   </header>
 
-  <main id="top" role="main">
-    <section class="hero container" aria-label="مقدمة">
-      <div class="hero-card">
-        <div class="hero-inner">
-          <div class="hero-top">
-            <div class="pillrow" aria-hidden="true">
-              <span class="pill">🎯 B1–C2</span>
-              <span class="pill">🧠 أسئلة واقعية</span>
-              <span class="pill">⚡ SPA بدون إعادة تحميل</span>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="قائمة الهاتف">
+      <header>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <div class="pill"><span aria-hidden="true">🧭</span> تنقل سريع</div>
+          <button class="btn btn-ghost btn-small" type="button" id="closeMenu" aria-label="إغلاق القائمة">✕ إغلاق</button>
+        </div>
+      </header>
+      <div class="drawer-links">
+        <a href="#about" data-close-drawer>كيف يعمل</a>
+        <a href="#sections" data-close-drawer>محتوى الاختبار</a>
+        <a href="#prepare" data-close-drawer>نصائح قبل البدء</a>
+        <a href="#contact" data-close-drawer>تواصل</a>
+      </div>
+      <div class="drawer-actions">
+        <button class="btn btn-primary btn-small" type="button" data-close-drawer id="startBtnMobile">
+          ابدأ الاختبار <span aria-hidden="true">▶️</span>
+        </button>
+        <a class="btn btn-ghost btn-small" href="#contact" data-close-drawer>
+          اكتب لنا <span aria-hidden="true">✍️</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-card">
+            <div class="hero-inner">
+              <div class="pill"><span aria-hidden="true">🎯</span> اختبار تحديد مستوى سريع من B1 إلى C2</div>
+              <h1 class="hero-title">
+                طوّر مسارك في Deutsch خلال دقائق—<span class="grad-text">اعرف مستواك بدقة</span> وابدأ التدريب المناسب.
+              </h1>
+              <p class="hero-sub">
+                هذا الاختبار يقيّم: فهم القراءة، القواعد، أسلوب الكتابة، واستخدام المفردات. في النهاية تحصل على مستوى مقترح + خطة مذاكرة واضحة.
+              </p>
+
+              <div class="hero-actions">
+                <button class="btn btn-primary" id="startBtnHero" type="button">
+                  ابدأ الاختبار الآن <span aria-hidden="true">🚀</span>
+                </button>
+                <a class="btn btn-ghost" href="#sections">
+                  شاهد محتوى الاختبار <span aria-hidden="true">🧩</span>
+                </a>
+              </div>
+
+              <div class="fineprint" aria-label="معلومات إضافية">
+                <span><span aria-hidden="true">⏱️</span> 7–10 دقائق</span>
+                <span><span aria-hidden="true">🧠</span> أسئلة تطبيقية وليست حفظًا</span>
+                <span><span aria-hidden="true">🔒</span> لا نستخدم بياناتك للإعلانات</span>
+              </div>
             </div>
-            <h1>ابدأ اختبار تحديد المستوى بالألمانية… وخلّيه يطلع لك مستواك بدقة</h1>
+          </div>
+
+          <div class="hero-media">
+            <div class="media-block" aria-label="صورة توضيحية">
+              <img src="https://picsum.photos/seed/1ih4qr50/1200/800" alt="دفتر دراسة اللغة الألمانية وإكسسوارات تعلم" />
+              <div class="media-overlay">
+                <div class="meter">
+                  <strong>دقة التقييم</strong>
+                  <span>مبنية على أسئلة متدرجة</span>
+                  <div class="bar" aria-hidden="true"><i id="heroBar" style="width:0%"></i></div>
+                </div>
+                <div class="pill" style="background:rgba(255,255,255,.06)">
+                  <span aria-hidden="true">✅</span> مستوى مقترح
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">كيف يعمل اختبار Deutsch B1–C2؟</h2>
+        <p class="section-sub">
+          يبدأ الاختبار بمستوى أساسي ثم يتدرج حسب إجاباتك. تركيزنا على ما يجعلك قادرًا على استخدام الألمانية فعليًا: فهم المعنى، الاختيار الصحيح، وتراكيب الجمل.
+        </p>
+        <div class="grid-3" id="aboutCards">
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 4h10a2 2 0 0 1 2 2v14H5V6a2 2 0 0 1 2-2Z" stroke="rgba(255,255,255,.95)" stroke-width="1.8"/>
+                  <path d="M9 8h6" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M9 12h4" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="pill">1) قراءة + معنى</div>
+            </div>
+            <h3>فهم نص قصير</h3>
+            <p>تُجيب عن أسئلة تقيس: الفكرة العامة، التفاصيل، والضمائر/الإحالة—بدون حيل.</p>
+          </article>
+
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M8 21h8" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M12 17V3" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M7 8l5-5 5 5" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="pill">2) قواعد دقيقة</div>
+            </div>
+            <h3>تراكيب وقواعد أساسية</h3>
+            <p>نختبر: حالات الأسماء (Akk/Dat), زمن الأفعال، ووضع الكلمات داخل الجملة.</p>
+          </article>
+
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 19V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14H4Z" stroke="rgba(255,255,255,.95)" stroke-width="1.8"/>
+                  <path d="M7 8h10" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M7 12h7" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M7 16h9" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="pill">3) أسلوب</div>
+            </div>
+            <h3>اختيار صياغة مناسبة</h3>
+            <p>كيف تكتب جملة صحيحة ومقنعة؟ نركّز على الأسلوب وملاءمة التعبير للسياق.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sections">
+      <div class="container">
+        <h2 class="section-title">محتوى الاختبار (عينات)</h2>
+        <p class="section-sub">
+          أدناه بعض الأمثلة لكيف ستبدو الأسئلة. يمكنك البدء فورًا—وسنحسب نتيجتك ضمن لوحة الاختبار في هذه الصفحة.
+        </p>
+
+        <div class="split">
+          <div class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">📚</div>
+              <div class="pill">فهم القراءة</div>
+            </div>
+            <h3>سؤال: الضمائر والمرجع</h3>
             <p>
-              اضغط “ابدأ الاختبار”، ثم انتقل بين الخطوات (التالي/السابق) داخل نفس الصفحة.
-              عند الإرسال سنعرض توصية مناسبة لبناء مستواك من B1 إلى C2.
+              مثال على صياغة السؤال: «Worauf bezieht sich das Wort „diese“ im Text?“
+              <br>الهدف: فهم الإحالة بشكل طبيعي مثل الامتحانات الأوروبية.
             </p>
-            <div class="hero-actions">
-              <button id="startBtn" class="btn primary" type="button">
-                <span aria-hidden="true">▶️</span> ابدأ الاختبار
+          </div>
+
+          <div class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">🧩</div>
+              <div class="pill">القواعد</div>
+            </div>
+            <h3>سؤال: ترتيب الجملة + الزمن</h3>
+            <p>
+              مثال: اختيار الصيغة الصحيحة مع ظرف/فاعل + موقع الفعل في الجملة الفرعية.
+              <br>لن نطلب حفظًا—بل تطبيقًا.
+            </p>
+          </div>
+        </div>
+
+        <div style="height:12px"></div>
+
+        <div class="cta" aria-label="دعوة لاتخاذ إجراء">
+          <div class="cta-row">
+            <div>
+              <h2>جاهز؟ ابدأ الآن واحصل على مستوى B1/B2/C1/C2 المقترح</h2>
+              <p>
+                اضغط زر «ابدأ الاختبار» وسنبدأ مباشرة في لوحة الأسئلة. زر الهيرو يعمل كما طلبت: <b>id=startBtnHero</b>.
+              </p>
+            </div>
+            <div class="cta-actions">
+              <button class="btn btn-primary" type="button" id="startBtnHero2">
+                بدء سريع <span aria-hidden="true">⚡</span>
               </button>
-              <a class="btn ghost" href="#how">
-                <span aria-hidden="true">📘</span> شاهد كيف يعمل
-              </a>
-            </div>
-            <div class="helper">
-              تلميح: إذا كانت صفحة الاختبار موجودة قبل ذلك، استخدم زر “ابدأ الاختبار” فقط—النقل يتم عبر hash مثل #step-1.
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel">
-        <div class="panel-head">
-          <div>
-            <p class="panel-title">لماذا هذا الاختبار؟</p>
-            <p class="panel-sub">مختصر لكن شامل: مفردات + قواعد + فهم نص + إنتاج كتابي.</p>
-          </div>
-          <div class="progress" aria-label="تقدّم تقريبي">
-            <div class="panel-title" style="font-size:13px;color:rgba(255,255,255,.88)">التقدّم</div>
-            <div class="progressbar" aria-hidden="true"><div id="progressFill" class="progressfill"></div></div>
-          </div>
-        </div>
-        <div class="panel-body">
-          <div class="callouts">
-            <div class="callout">
-              <h3>🗣️ قراءة وفهم
-              </h3>
-              <p>أسئلة على سياق واقعي كي نعرف هل فهمك “عام” أم “تفصيلي”.</p>
-            </div>
-            <div class="callout">
-              <h3>✍️ قواعد واستخدام
-              </h3>
-              <p>اختيار إجابات دقيقة تعتمد على التراكيب الأكثر شيوعًا في B1–C2.</p>
-            </div>
-          </div>
-          <div class="divider"></div>
-          <div class="callouts" style="margin-top:12px">
-            <div class="callout">
-              <h3>📚 مفردات حيّة
-              </h3>
-              <p>تمييز دقيق بين المتقاربين في المعنى: هل تختار “الأقرب” أم “الأفصح”.</p>
-            </div>
-            <div class="callout">
-              <h3>🧩 إنتاج كتابي
-              </h3>
-              <p>نقيس القدرة على تنظيم الأفكار والالتزام بالتراكيب المناسبة للمستوى.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="how" class="section container" aria-label="كيف يعمل">
-      <h2>كيف يعمل الاختبار داخل الصفحة؟</h2>
-      <p class="subtext">
-        هذا مشروع SPA: لا توجد إعادة تحميل. كل خطوة لها عرض خاص بها، والأزرار تعمل مباشرة:
-        Start → step-1، Next/Back لتغيير العرض، Submit لاحتساب النتيجة.
-      </p>
-      <div class="grid-two">
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <p class="panel-title">1) ابدأ</p>
-              <p class="panel-sub">الزر يفعّل renderStep(1) ويكتب hash #step-1.</p>
-            </div>
-          </div>
-          <div class="panel-body">
-            <p class="recommend">سيتم تهيئة الأسئلة والنتيجة داخل JS مع حماية try/catch وتوست عند أي خطأ.</p>
-          </div>
-        </div>
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <p class="panel-title">2) تنقّل</p>
-              <p class="panel-sub">Next/Back يبدّل المحتوى ويرفع/يخفض التقدم.</p>
-            </div>
-          </div>
-          <div class="panel-body">
-            <p class="recommend">أي زر “لا يعمل” عادة يكون بسبب عدم ربط event listener أو فشل تهيئة صامت—هنا تمت معالجته.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="test" class="section container" aria-label="الاختبار">
-      <h2>اختبار تحديد المستوى (Deutch B1–C2)</h2>
-      <p class="subtext">
-        اختر الإجابات ثم أكمل للخطوة التالية. يمكنك الرجوع وتعديل ما اخترته قبل الإرسال.
-      </p>
-
-      <div class="panel" role="region" aria-label="مسار الاختبار">
-        <div class="panel-head">
-          <div>
-            <p class="panel-title">الخطوة الحالية: <span id="stepLabel">—</span></p>
-            <p class="panel-sub" id="stepHint">اضغط “ابدأ الاختبار” للبدء.</p>
-          </div>
-          <div class="progress" aria-label="تقدم">
-            <div class="panel-title" style="font-size:13px;color:rgba(255,255,255,.88)">التقدّم</div>
-            <div class="progressbar" aria-hidden="true"><div id="progressFill" class="progressfill"></div></div>
-          </div>
-        </div>
-
-        <div class="panel-body">
-          <form id="quizForm" novalidate>
-            <div id="step-1" class="step active" data-step="1" role="group" aria-label="الخطوة 1">
-              <div class="qblock">
-                <div class="qtop">
-                  <p class="qtitle">س1: اختر الإجابة الصحيحة.</p>
-                  <div class="qmeta">الطابع: قواعد B1–B2</div>
-                </div>
-                <div class="divider"></div>
-                <p class="recommend" style="margin:0">
-                  Ergänzen Sie: „Wenn ich heute Zeit hätte, <b>___</b> ich dich anrufen.“
-                </p>
-                <div class="options" role="radiogroup" aria-label="اختيارات س1">
-                  <label class="opt" data-q="q1" data-v="A">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span>
-                      <b>würde</b> <span style="color:var(--muted)">… anrufe</span>
-                    </span>
-                    <input type="radio" name="q1" value="A" />
-                  </label>
-                  <label class="opt" data-q="q1" data-v="B">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span>
-                      <b>habe</b> <span style="color:var(--muted)">… rufe</span>
-                    </span>
-                    <input type="radio" name="q1" value="B" />
-                  </label>
-                  <label class="opt" data-q="q1" data-v="C">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span>
-                      <b>hatte</b> <span style="color:var(--muted)">… anruft</span>
-                    </span>
-                    <input type="radio" name="q1" value="C" />
-                  </label>
-                  <label class="opt" data-q="q1" data-v="D">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span>
-                      <b>werde</b> <span style="color:var(--muted)">… anrufen</span>
-                    </span>
-                    <input type="radio" name="q1" value="D" />
-                  </label>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="btnrow">
-                  <button type="button" id="backBtn" class="btn small ghost" disabled>
-                    <span aria-hidden="true">←</span> السابق
-                  </button>
-                </div>
-                <div class="btnrow">
-                  <button type="button" id="nextBtn" class="btn small primary">
-                    التالي <span aria-hidden="true">→</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div id="step-2" class="step" data-step="2" role="group" aria-label="الخطوة 2">
-              <div class="qblock">
-                <div class="qtop">
-                  <p class="qtitle">س2: فهم نص قصير.</p>
-                  <div class="qmeta">الطابع: فهم قراءة B2</div>
-                </div>
-                <div class="divider"></div>
-                <p class="recommend" style="margin:0">
-                  اقرأ الجملة: „Viele Menschen nutzen Sprachlern-Apps, weil sie flexibel sind.“
-                  ما المقصود الأقرب؟
-                </p>
-                <div class="options" role="radiogroup" aria-label="اختيارات س2">
-                  <label class="opt" data-q="q2" data-v="A">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span><b>Die Apps sind günstig</b> <span style="color:var(--muted)">(السعر مهم)</span></span>
-                    <input type="radio" name="q2" value="A" />
-                  </label>
-                  <label class="opt" data-q="q2" data-v="B">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span><b>Die Apps sind flexibel</b> <span style="color:var(--muted)">(مرنة)</span></span>
-                    <input type="radio" name="q2" value="B" />
-                  </label>
-                  <label class="opt" data-q="q2" data-v="C">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span><b>Die Apps sind langweilig</b> <span style="color:var(--muted)">(غير ممتعة)</span></span>
-                    <input type="radio" name="q2" value="C" />
-                  </label>
-                  <label class="opt" data-q="q2" data-v="D">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span><b>Die Apps sind kompliziert</b> <span style="color:var(--muted)">(معقدة)</span></span>
-                    <input type="radio" name="q2" value="D" />
-                  </label>
-                </div>
-              </div>
-
-              <div class="row">
-                <div class="btnrow">
-                  <button type="button" id="backBtn2" class="btn small ghost">
-                    <span aria-hidden="true">←</span> السابق
-                  </button>
-                </div>
-                <div class="btnrow">
-                  <button type="button" id="nextBtn2" class="btn small primary">
-                    التالي <span aria-hidden="true">→</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div id="step-3" class="step" data-step="3" role="group" aria-label="الخطوة 3">
-              <div class="qblock">
-                <div class="qtop">
-                  <p class="qtitle">س3: اختيار كلمة مناسبة.</p>
-                  <div class="qmeta">الطابع: مفردات B2–C1</div>
-                </div>
-                <div class="divider"></div>
-                <p class="recommend" style="margin:0">
-                  أكمل: „Ich möchte mein Deutsch verbessern, weil ich mich auf ein Studium in Deutschland <b>___</b>.“
-                </p>
-                <div class="options" role="radiogroup" aria-label="اختيارات س3">
-                  <label class="opt" data-q="q3" data-v="A">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span><b>vorbereiten</b></span>
-                    <input type="radio" name="q3" value="A" />
-                  </label>
-                  <label class="opt" data-q="q3" data-v="B">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span><b>vergessen</b></span>
-                    <input type="radio" name="q3" value="B" />
-                  </label>
-                  <label class="opt" data-q="q3" data-v="C">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span><b>verhindern</b></span>
-                    <input type="radio" name="q3" value="C" />
-                  </label>
-                  <label class="opt" data-q="q3" data-v="D">
-                    <span class="radio" aria-hidden="true"></span>
-                    <span><b>verlieren</b></span>
-                    <input type="radio" name="q3" value="D" />
-                  </label>
-                </div>
-
-                <div class="helper">تلميح: التركيب هنا يحتاج فعلًا بمعنى “التحضير/الاستعداد”.</div>
-              </div>
-
-              <div class="row">
-                <div class="btnrow">
-                  <button type="button" id="backBtn3" class="btn small ghost">
-                    <span aria-hidden="true">←</span> السابق
-                  </button>
-                </div>
-                <div class="btnrow">
-                  <button type="button" id="nextBtn3" class="btn small primary">
-                    التالي <span aria-hidden="true">→</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div id="step-4" class="step" data-step="4" role="group" aria-label="الخطوة 4">
-              <div class="qblock">
-                <div class="qtop">
-                  <p class="qtitle">س4: إنتاج كتابي قصير.</p>
-                  <div class="qmeta">الطابع: كتابة C1</div>
-                </div>
-                <div class="divider"></div>
-                <p class="recommend" style="margin:0">
-                  اكتب فقرة ألمانية من 4–6 جمل حول: „Warum ist regelmäßiges Üben beim Sprachenlernen wichtig?“
-                  حاول تضمين رابطين مثل: <b>deshalb</b>, <b>obwohl</b>.
-                </p>
-                <div class="helper">لن نحتسب “الصحة المثالية” فقط—نقيس وضوح الأفكار وتماسك الجمل.</div>
-                <label class="helper" style="display:block;margin-top:10px;color:rgba(255,255,255,.85)">
-                  نصك:
-                  <textarea id="writing" name="writing" placeholder="Schreibe hier…"></textarea>
-                </label>
-              </div>
-
-              <div class="row">
-                <div class="btnrow">
-                  <button type="button" id="backBtn4" class="btn small ghost">
-                    <span aria-hidden="true">←</span> السابق
-                  </button>
-                </div>
-                <div class="btnrow">
-                  <button type="button" id="submitBtn" class="btn small primary">
-                    <span aria-hidden="true">✅</span> إرسال والحصول على النتيجة
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div id="step-results" class="step" data-step="5" role="group" aria-label="النتائج">
-              <div class="results">
-                <div class="scorecard" aria-label="بطاقة النتيجة">
-                  <div class="scoretop">
-                    <div>
-                      <div class="badge" id="levelBadge"><span aria-hidden="true">🏷️</span> المستوى</div>
-                      <p class="scorevalue" id="scoreValue">—</p>
-                      <p class="scorelabel" id="scoreSubtitle">—</p>
-                    </div>
-                    <div style="min-width:220px">
-                      <div class="panel-title" style="font-size:13.5px;color:rgba(255,255,255,.88)">ماذا تفعل الآن؟</div>
-                      <p class="recommend" id="recText" style="margin-top:8px"></p>
-                    </div>
-                  </div>
-                  <div class="list" id="recList"></div>
-                </div>
-
-                <div class="panel" style="background:rgba(255,255,255,.03)">
-                  <div class="panel-head">
-                    <div>
-                      <p class="panel-title">ملخص إجاباتك</p>
-                      <p class="panel-sub">لمحة سريعة بما اخترته/كتبته.</p>
-                    </div>
-                    <div class="progress" style="min-width:160px">
-                      <div class="panel-title" style="font-size:13px;color:rgba(255,255,255,.88)">الخطوات</div>
-                      <div class="progressbar" aria-hidden="true"><div id="progressFill2" class="progressfill" style="width:100%"></div></div>
-                    </div>
-                  </div>
-                  <div class="panel-body">
-                    <div class="grid-two">
-                      <div class="callout">
-                        <h3>🧾 س1: الشرط (würde)…</h3>
-                        <p id="sumQ1">—</p>
-                      </div>
-                      <div class="callout">
-                        <h3>🧾 س2: السبب (flexibel)</h3>
-                        <p id="sumQ2">—</p>
-                      </div>
-                      <div class="callout">
-                        <h3>🧾 س3: التحضير (vorbereiten)</h3>
-                        <p id="sumQ3">—</p>
-                      </div>
-                      <div class="callout">
-                        <h3>🧾 س4: كتابة</h3>
-                        <p id="sumQ4">—</p>
-                      </div>
-                    </div>
-                    <div class="divider"></div>
-                    <div class="modalBtns">
-                      <button type="button" id="retakeBtn" class="btn small ghost">
-                        <span aria-hidden="true">↩️</span> أعد الاختبار
-                      </button>
-                      <a class="btn small primary" href="#contact" id="goContactBtn" style="text-decoration:none">
-                        <span aria-hidden="true">💬</span> تواصل مع المدرب
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="row" style="justify-content:flex-end">
-                <div class="btnrow">
-                  <button type="button" id="backFromResults" class="btn small ghost">
-                    <span aria-hidden="true">←</span> العودة للخطوة 4
-                  </button>
-                </div>
-              </div>
-            </div>
-          </form>
-
-          <div class="helper" id="jsStatus" style="margin-top:10px"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="results" class="section container" aria-label="معلومات عن النتائج">
-      <h2>كيف نترجم نتيجتك لمستوى عملي؟</h2>
-      <p class="subtext">
-        بدل “رقم فقط”، نعطيك توصية واضحة: ما المهارة التي تحتاجها أكثر وكيف تُقاس بعد أسبوع.
-      </p>
-      <div class="grid-two">
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <p class="panel-title">B1–B2</p>
-              <p class="panel-sub">تثبيت القواعد وبناء جمل صحيحة بثقة.</p>
-            </div>
-          </div>
-          <div class="panel-body">
-            <p class="recommend">
-              إذا كانت إجاباتك على الاختيار واضحة لكن الكتابة تحتاج تنظيمًا، ركز على: الأزمنة الأكثر استخدامًا + روابط سبب ونتيجة.
-            </p>
-          </div>
-        </div>
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <p class="panel-title">B2–C1</p>
-              <p class="panel-sub">دقة المفردات وتماسك الأفكار.</p>
-            </div>
-          </div>
-          <div class="panel-body">
-            <p class="recommend">
-              ستلاحظ تحسنًا سريعًا عندما تُراجع أخطاءك “حسب نوعها”: ترتيب الكلمات، اختيار الفعل، والاتساق داخل الفقرة.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" aria-label="دعوة لاتخاذ إجراء">
-      <div class="grid-two">
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <p class="panel-title">جاهز لخطوة واضحة؟</p>
-              <p class="panel-sub">ابدأ الآن… وخذ توصية مبنية على نتائجك.</p>
-            </div>
-          </div>
-          <div class="panel-body">
-            <p class="recommend">
-              جرّب الاختبار لمدة قصيرة ثم حدد مسارك: خطة 14 يوم (مفردات + قواعد + كتابة) أو مسار 30 يوم للتثبيت العميق.
-            </p>
-            <div class="modalBtns" style="justify-content:flex-start">
-              <button type="button" class="btn small primary" id="ctaStart">
-                <span aria-hidden="true">🚀</span> ابدأ الآن
-              </button>
-              <a class="btn small ghost" href="#contact" style="text-decoration:none">
-                <span aria-hidden="true">📩</span> استفسر قبل البدء
+              <a class="btn btn-ghost" href="#prepare">
+                نصائح سريعة <span aria-hidden="true">📝</span>
               </a>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <p class="panel-title">متوافق مع الجوال</p>
-              <p class="panel-sub">واجهة نظيفة + تنقل سريع بين الخطوات.</p>
+    <section id="test">
+      <div class="container">
+        <div class="test-panel">
+          <header aria-label="لوحة اختبار تحديد المستوى">
+            <div class="panel-head">
+              <div>
+                <h2>لوحة الاختبار</h2>
+                <p>اختر إجابتك ثم اضغط «التالي». سنعرض النتيجة في النهاية.</p>
+              </div>
+              <div class="stepper" aria-hidden="true">
+                <span class="dot active" id="stepDot1"></span>
+                <span class="dot" id="stepDot2"></span>
+                <span class="dot" id="stepDot3"></span>
+                <span class="dot" id="stepDot4"></span>
+              </div>
+            </div>
+          </header>
+
+          <div class="panel-body">
+            <div class="qbox" id="testStartHint">
+              <div class="qmeta">
+                <div class="tag"><span aria-hidden="true">✨</span> ابدأ عندما تكون جاهزًا</div>
+                <div class="time">بدون تسجيل • عبر المتصفح</div>
+              </div>
+              <p class="question" style="margin-bottom:0">
+                اضغط «ابدأ الاختبار» من الهيرو أو هذا القسم لبدء الأسئلة.
+              </p>
+            </div>
+
+            <div class="hidden" id="testArea">
+              <div class="qbox">
+                <div class="qmeta">
+                  <div class="tag" id="qTag"><span aria-hidden="true">🧠</span> سؤال 1</div>
+                  <div class="time" id="timeHint">المدة المقترحة: 60 ثانية</div>
+                </div>
+
+                <p class="question" id="questionText"></p>
+
+                <div class="choices" role="radiogroup" aria-label="خيارات الإجابة" id="choices"></div>
+
+                <div class="panel-actions">
+                  <div class="status" id="statusLine"><span aria-hidden="true">🧾</span> تقدم: <b id="progressText">0/4</b></div>
+                  <div style="flex:1"></div>
+                  <button class="btn btn-ghost btn-small" type="button" id="skipBtn" aria-label="تخطي السؤال">تخطي ⏭️</button>
+                  <button class="btn btn-primary btn-small" type="button" id="nextBtn" aria-label="التالي">التالي ▶️</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="hidden result" id="resultArea">
+              <div class="result-grid">
+                <div class="result-card">
+                  <div class="result-level">
+                    <div>
+                      <div class="pill" style="margin-bottom:10px"><span aria-hidden="true">🏁</span> نتيجتك</div>
+                      <h3 id="resultTitle">—</h3>
+                      <p id="resultSummary">—</p>
+                    </div>
+                    <div class="score-ring" aria-label="مؤشر النتيجة">
+                      <svg viewBox="0 0 100 100" aria-hidden="true">
+                        <defs>
+                          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#7C3AED"/>
+                            <stop offset="100%" stop-color="#22C55E"/>
+                          </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="42" stroke="rgba(255,255,255,.12)" stroke-width="10" fill="none"/>
+                        <circle cx="50" cy="50" r="42" stroke="url(#g1)" stroke-width="10" fill="none"
+                          stroke-linecap="round" id="ringCircle" stroke-dasharray="264" stroke-dashoffset="264" transform="rotate(-90 50 50)"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="recommendations">
+                    <div class="rec">
+                      <div class="emoji" aria-hidden="true">📌</div>
+                      <div>
+                        <b>تركّز الأسبوع القادم على…</b>
+                        <span id="rec1">—</span>
+                      </div>
+                    </div>
+                    <div class="rec">
+                      <div class="emoji" aria-hidden="true">🗣️</div>
+                      <div>
+                        <b>تمرين سريع يوميًا</b>
+                        <span id="rec2">—</span>
+                      </div>
+                    </div>
+                    <div class="rec">
+                      <div class="emoji" aria-hidden="true">✍️</div>
+                      <div>
+                        <b>كتابة قصيرة لتحسين الدقة</b>
+                        <span id="rec3">—</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="panel-actions" style="margin-top:14px">
+                    <button class="btn btn-ghost btn-small" type="button" id="retryBtn">إعادة الاختبار 🔁</button>
+                    <a class="btn btn-primary btn-small" href="#contact" id="contactCTA">احجز مراجعة مستوى</a>
+                  </div>
+                </div>
+
+                <div class="result-card">
+                  <div class="pill" style="margin-bottom:10px"><span aria-hidden="true">🧠</span> تفسير سريع</div>
+                  <h3 style="margin-top:0">لماذا حصلت على هذا المستوى؟</h3>
+                  <p id="whyText">—</p>
+                  <div class="qbox" style="margin-top:12px">
+                    <div class="qmeta">
+                      <div class="tag"><span aria-hidden="true">📊</span> ملخص نقاطك</div>
+                      <div class="time" id="scoreText">—</div>
+                    </div>
+                    <div style="display:grid;gap:10px">
+                      <div class="rec" style="padding:10px">
+                        <div class="emoji" aria-hidden="true">📚</div>
+                        <div><b>قراءة/معنى</b><span id="sRead">—</span></div>
+                      </div>
+                      <div class="rec" style="padding:10px">
+                        <div class="emoji" aria-hidden="true">🧩</div>
+                        <div><b>قواعد/تراكيب</b><span id="sGrammar">—</span></div>
+                      </div>
+                      <div class="rec" style="padding:10px">
+                        <div class="emoji" aria-hidden="true">✍️</div>
+                        <div><b>أسلوب/صياغة</b><span id="sStyle">—</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="smallprint" style="margin:12px 0 0; color:var(--muted2); font-size:12.5px">
+                    ملاحظة: الاختبار هنا نموذج واجهة (عينة) داخل الصفحة لأجل التحقق من زر البدء وعرض النتيجة.
+                    يمكنك توسيعه بنفس هيكل الأسئلة.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prepare">
+      <div class="container">
+        <h2 class="section-title">نصائح سريعة قبل البدء</h2>
+        <p class="section-sub">
+          حتى لو مستواك متوسط، هذه الخطوات ترفع دقة التقييم وتساعدك على اختيار الإجابة الصحيحة بسرعة.
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">🎧</div>
+              <div class="pill">التركيز</div>
+            </div>
+            <h3>اقرأ السؤال مرة واحدة فقط بتركيز</h3>
+            <p>لا تعِد القراءة عدة مرات—الاختبار يقيس سرعة الفهم والتطبيق الواقعي.</p>
+          </article>
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">🧠</div>
+              <div class="pill">تطبيق</div>
+            </div>
+            <h3>اعتمد على معنى الجملة لا على ترجمتها حرفيًا</h3>
+            <p>في الألمانية، ترتيب الكلمات وتفاصيل الحالات تعطي المعنى أكثر من المفردات وحدها.</p>
+          </article>
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">⏱️</div>
+              <div class="pill">الإيقاع</div>
+            </div>
+            <h3>أجب بسرعة ثم راجع فقط عند الحاجة</h3>
+            <p>إذا ترددت طويلًا، غالبًا ستضيع نقاط القراءة—استخدم استبعاد الخيارات الخاطئة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="test" aria-labelledby="testTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="testTitle">اختبار وضع المستوى (Deutsch B1–C2)</h2>
+            <p class="section-sub">
+              اختر الإجابة الأقرب للمعنى الصحيح. الزر <b>ابدأ الاختبار</b> في الهيرو يشغّل الصفحة هنا مباشرة.
+            </p>
+          </div>
+          <div class="statbar" role="group" aria-label="معلومات الاختبار">
+            <div class="stat">
+              <div class="stat-num">4</div>
+              <div class="stat-label">أسئلة نموذجية</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">6–8</div>
+              <div class="stat-label">دقائق تقديريًا</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">B1→C2</div>
+              <div class="stat-label">تحديد نطاقك</div>
             </div>
           </div>
-          <div class="panel-body">
-            <p class="recommend">
-              زر البداية يفتح الخطوة الأولى مباشرة داخل نفس الصفحة ويغيّر العرض عبر hash.
-              إذا فشل أي جزء من التهيئة سترى رسالة واضحة في واجهة الموقع (toast).
+        </div>
+
+        <div class="test-wrap">
+          <aside class="side-notice">
+            <div class="pill"><span aria-hidden="true">🧾</span> تلميح سريع</div>
+            <p class="muted">
+              لا يوجد تسجيل دخول. الاختبار يعمل داخل الصفحة فقط، لذلك يمكنك تجربة زر البدء والتأكد من تدفق UX.
+            </p>
+            <ul class="bullets">
+              <li><span aria-hidden="true">✅</span> واجهة واضحة</li>
+              <li><span aria-hidden="true">⚡</span> زر ثابت في الأسفل</li>
+              <li><span aria-hidden="true">🔎</span> نتيجة فورية</li>
+            </ul>
+          </aside>
+
+          <div class="test-card" aria-live="polite">
+            <div class="test-top">
+              <div class="pill" id="qPill"><span aria-hidden="true">📝</span> سؤال 1</div>
+              <div class="progress" aria-label="التقدم">
+                <div class="progress-bar" id="progressBar" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"></div>
+              </div>
+              <div class="qcounter" aria-hidden="true">
+                <span id="counterText">0/4</span>
+              </div>
+            </div>
+
+            <div class="qbox" id="questionArea">
+              <div class="qtitle" id="questionText">—</div>
+              <fieldset class="answers" id="answersList"></fieldset>
+            </div>
+
+            <div class="panel-actions">
+              <div class="status" id="statusLine"><span aria-hidden="true">🧾</span> تقدم: <b id="progressText">0/4</b></div>
+              <div style="flex:1"></div>
+              <button class="btn btn-ghost btn-small" type="button" id="skipBtn" aria-label="تخطي السؤال">تخطي ⏭️</button>
+              <button class="btn btn-primary btn-small" type="button" id="nextBtn" aria-label="التالي">التالي ▶️</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hidden result" id="resultArea">
+          <div class="result-grid">
+            <div class="result-card">
+              <div class="result-level">
+                <div>
+                  <div class="pill" style="margin-bottom:10px"><span aria-hidden="true">🏁</span> نتيجتك</div>
+                  <h3 id="resultTitle">—</h3>
+                  <p id="resultSummary">—</p>
+                </div>
+                <div class="score-ring" aria-label="مؤشر النتيجة">
+                  <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#7C3AED"/>
+                        <stop offset="100%" stop-color="#22C55E"/>
+                      </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="42" stroke="rgba(255,255,255,.12)" stroke-width="10" fill="none"/>
+                    <circle cx="50" cy="50" r="42" stroke="url(#g1)" stroke-width="10" fill="none"
+                      stroke-linecap="round" id="ringCircle" stroke-dasharray="264" stroke-dashoffset="264" transform="rotate(-90 50 50)"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="recommendations">
+                <div class="rec">
+                  <div class="emoji" aria-hidden="true">📌</div>
+                  <div>
+                    <b>تركّز الأسبوع القادم على…</b>
+                    <span id="rec1">—</span>
+                  </div>
+                </div>
+                <div class="rec">
+                  <div class="emoji" aria-hidden="true">🗣️</div>
+                  <div>
+                    <b>تمرين سريع يوميًا</b>
+                    <span id="rec2">—</span>
+                  </div>
+                </div>
+                <div class="rec">
+                  <div class="emoji" aria-hidden="true">✍️</div>
+                  <div>
+                    <b>كتابة قصيرة لتحسين الدقة</b>
+                    <span id="rec3">—</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel-actions" style="margin-top:14px">
+                <button class="btn btn-ghost btn-small" type="button" id="retryBtn">إعادة الاختبار 🔁</button>
+                <a class="btn btn-primary btn-small" href="#contact" id="contactCTA">احجز مراجعة مستوى</a>
+              </div>
+            </div>
+
+            <div class="result-card">
+              <div class="pill" style="margin-bottom:10px"><span aria-hidden="true">🧠</span> تفسير سريع</div>
+              <h3 style="margin-top:0">لماذا حصلت على هذا المستوى؟</h3>
+              <p id="whyText">—</p>
+              <div class="qbox" style="margin-top:12px">
+                <div class="qmeta">
+                  <div class="tag"><span aria-hidden="true">📊</span> ملخص نقاطك</div>
+                  <div class="time" id="scoreText">—</div>
+                </div>
+                <div style="display:grid;gap:10px">
+                  <div class="rec" style="padding:10px">
+                    <div class="emoji" aria-hidden="true">📚</div>
+                    <div><b>قراءة/معنى</b><span id="sRead">—</span></div>
+                  </div>
+                  <div class="rec" style="padding:10px">
+                    <div class="emoji" aria-hidden="true">🧩</div>
+                    <div><b>قواعد/تراكيب</b><span id="sGrammar">—</span></div>
+                  </div>
+                  <div class="rec" style="padding:10px">
+                    <div class="emoji" aria-hidden="true">✍️</div>
+                    <div><b>أسلوب/صياغة</b><span id="sStyle">—</span></div>
+                  </div>
+                </div>
+              </div>
+              <p class="smallprint" style="margin:12px 0 0; color:var(--muted2); font-size:12.5px">
+                ملاحظة: هذا الاختبار نموذج واجهة (عينة) داخل الصفحة. لدمج نسخة حقيقية، استبدل الأسئلة بنفس هيكل الواجهة.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" aria-labelledby="whyTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="whyTitle">لماذا هذا الاختبار مفيد؟</h2>
+            <p class="section-sub">
+              لأن التحديد الصحيح للمستوى لا يعتمد على الحفظ فقط، بل على الفهم والتطبيق والدقة في الصياغة.
             </p>
           </div>
         </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">🔍</div>
+              <div class="pill">قراءة</div>
+            </div>
+            <h3>تقيس فهم المعنى في سياق حقيقي</h3>
+            <p>بدل اختيار كلمات “تشبه” الإجابة، تعتمد الأسئلة على سياق الجملة والضمائر وحالات الأفعال.</p>
+          </article>
+
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">🧱</div>
+              <div class="pill">قواعد</div>
+            </div>
+            <h3>تراكيب دقيقة بدون تعقيد زائد</h3>
+            <p>نختبر نقاطًا شائعة بين B1 وC2: ترتيب، صرف، وضمائر/تراكيب نحوية تُحدث فرقًا كبيرًا.</p>
+          </article>
+
+          <article class="card">
+            <div class="top">
+              <div class="icon" aria-hidden="true">🎯</div>
+              <div class="pill">صياغة</div>
+            </div>
+            <h3>أسلوب يفرق بين مستويين قريبين</h3>
+            <p>تقييم بسيط لملاءمة الأسلوب: هل الإجابة رسمية بما يكفي؟ وهل التراكيب طبيعية؟</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section container" aria-label="تواصل">
-      <h2>تواصل</h2>
-      <p class="subtext">
-        إذا تريد خطة مناسبة لمستواك بعد الاختبار، أرسل رسالة. سنرد باقتراح مسار واضح.
-      </p>
-
-      <div class="panel">
-        <div class="panel-head">
-          <div>
-            <p class="panel-title">اكتب لنا</p>
-            <p class="panel-sub">نستخدم بياناتك فقط للرد على رسالتك.</p>
+    <section id="cta" aria-labelledby="ctaTitle">
+      <div class="container">
+        <div class="cta">
+          <div class="cta-copy">
+            <div class="pill"><span aria-hidden="true">✨</span> خطوة عملية</div>
+            <h2 id="ctaTitle">إذا جاوبت، احصل على خطة واضحة حسب نتيجتك</h2>
+            <p class="section-sub" style="margin-top:8px">
+              بعد الاختبار، نراجع نقاط القوة والضعف ونقترح برنامجًا واقعيًا (قراءة + قواعد + إنتاج كتابي/شفهي).
+            </p>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="#test">ابدأ الاختبار الآن</a>
+              <a class="btn btn-ghost" href="#contact">احجز مراجعة</a>
+            </div>
           </div>
-          <div class="progress" style="min-width:160px">
-            <div class="panel-title" style="font-size:13px;color:rgba(255,255,255,.88)">وقت الرد</div>
-            <div class="progressbar" aria-hidden="true"><div class="progressfill" style="width:72%"></div></div>
+          <div class="cta-media" aria-hidden="true">
+            <img src="https://picsum.photos/seed/6ujl8v1/1200/800" alt="خطة تعلم ألمانية" />
           </div>
         </div>
-        <div class="panel-body">
-          <form id="contactForm" class="formgrid" autocomplete="on">
-            <label class="helper" style="display:block;color:rgba(255,255,255,.85)">
-              الاسم
-              <input id="cName" name="name" type="text" placeholder="مثال: أحمد" required />
-            </label>
-            <label class="helper" style="display:block;color:rgba(255,255,255,.85)">
-              البريد الإلكتروني
-              <input id="cEmail" name="email" type="email" placeholder="you@example.com" required />
-            </label>
-            <label class="helper" style="grid-column:1 / -1; display:block;color:rgba(255,255,255,.85)">
-              رسالتك
-              <textarea id="cMsg" name="message" placeholder="أرسل استفسارك… (مثلاً: أريد خطة 30 يوم لـ B2→C1)"></textarea>
-            </label>
-            <div class="row" style="margin-top:0; grid-column:1/-1">
-              <div class="btnrow">
-                <button type="button" id="contactSubmitBtn" class="btn small primary">
-                  <span aria-hidden="true">📨</span> إرسال الرسالة
-                </button>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="contactTitle">تواصل واحجز مراجعة مستوى</h2>
+            <p class="section-sub">
+              اترك معلوماتك وسنرد عليك برسالة توضح الخطوة التالية وتوافق برنامجك مع هدفك (B1–C2).
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-card" id="contactForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">الاسم</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="مثال: مريم أحمد" required>
               </div>
-              <div class="btnrow">
-                <button type="button" id="contactPrefillBtn" class="btn small ghost">
-                  <span aria-hidden="true">🪄</span> املأ النص من نتيجتي
-                </button>
+              <div class="field">
+                <label for="email">البريد الإلكتروني</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
               </div>
             </div>
-            <div class="helper" id="contactStatus" style="margin-top:-2px"></div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="goal">هدفك في الألمانية</label>
+                <select id="goal" name="goal" required>
+                  <option value="study">تحضير للدراسة/الجامعة</option>
+                  <option value="job">مقابلات/عمل</option>
+                  <option value="integration">اندماج/إقامة</option>
+                  <option value="exam">امتحان (TestDaF / telc / Goethe)</option>
+                  <option value="general">تحسين عام</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="level">مستواك الحالي (إن عرفت)</label>
+                <select id="level" name="level">
+                  <option value="unknown" selected>غير متأكد</option>
+                  <option value="a2">A2</option>
+                  <option value="b1">B1</option>
+                  <option value="b2">B2</option>
+                  <option value="c1">C1</option>
+                  <option value="c2">C2</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">رسالة مختصرة</label>
+              <textarea id="message" name="message" rows="4" placeholder="مثال: أواجه صعوبة في ترتيب الجملة وأحتاج خطة أسبوعية." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                إرسال الطلب <span aria-hidden="true">📨</span>
+              </button>
+              <div class="form-note" aria-live="polite" id="formNote">—</div>
+            </div>
+            <p class="smallprint" style="margin:10px 0 0;color:var(--muted2)">
+              هذا نموذج واجهة. عند النشر على Vercel يمكنك ربطه بـ API (مثل Next.js route) لاستقبال الرسائل.
+            </p>
           </form>
+
+          <div class="contact-aside">
+            <div class="side-card">
+              <div class="pill"><span aria-hidden="true">🗓️</span> ماذا سيحدث بعد الإرسال؟</div>
+              <div class="steps">
+                <div class="step">
+                  <div class="step-ico" aria-hidden="true">1</div>
+                  <div>
+                    <b>تقييم سريع</b>
+                    <div class="muted">نراجع هدفك ونقترح إطار مستوى واضح.</div>
+                  </div>
+                </div>
+                <div class="step">
+                  <div class="step-ico" aria-hidden="true">2</div>
+                  <div>
+                    <b>خطة 2–4 أسابيع</b>
+                    <div class="muted">تمارين قراءة + قواعد + إنتاج (شفهي/كتابي).</div>
+                  </div>
+                </div>
+                <div class="step">
+                  <div class="step-ico" aria-hidden="true">3</div>
+                  <div>
+                    <b>متابعة مرنة</b>
+                    <div class="muted">تصحيح أخطاء حقيقية وتحسين تدريجي للثقة.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="side-card" style="margin-top:14px">
+              <div class="pill"><span aria-hidden="true">📍</span> تواصل سريع</div>
+              <div class="contact-quick">
+                <a class="quick-item" href="mailto:info@example.com" aria-label="إرسال بريد">
+                  <span aria-hidden="true">✉️</span> info@example.com
+                </a>
+                <a class="quick-item" href="#test" aria-label="ابدأ الاختبار">
+                  <span aria-hidden="true">▶️</span> ابدأ الاختبار أولاً
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
+
       </div>
     </section>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2l8 4.5v11L12 22l-8-4.5v-11L12 2z" stroke="currentColor" stroke-width="1.7" />
+              <path d="M8.4 9.2l3.6-2 3.6 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <path d="M8.4 14.8l3.6 2 3.6-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <b>Deutsch B1–C2 Placement</b>
+            <p class="muted" style="margin:8px 0 0">
+              تجربة اختبار وضع مستوى مصممة بتدفق سلس وتصميم احترافي—مع زر بدء مضمون يعمل.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-links" aria-label="روابط">
+          <a href="#test">الاختبار</a>
+          <a href="#prepare">نصائح قبل البدء</a>
+          <a href="#why">لماذا هذا الاختبار</a>
+          <a href="#contact">التواصل</a>
+        </div>
+
+        <div class="footer-meta">
+          <div class="pill" style="justify-content:flex-start">
+            <span aria-hidden="true">🛡️</span> قابل للنشر على Vercel
+          </div>
+          <p class="muted" style="margin:10px 0 0">
+            © <span id="year"></span> جميع الحقوق محفوظة.
+          </p>
+        </div>
+      </div>
+    </footer>
+
   </main>
 
-  <footer role="contentinfo">
-    <div class="container">
-      <div class="footgrid">
-        <div class="footbrand">
-          <span class="logo" aria-hidden="true">🧩</span>
-          <div>
-            <h3>Deutch-B1-C2 Placement Test</h3>
-            <p>تنقل SPA داخل نفس الصفحة + توست عند أي فشل تهيئة. جاهز للاستخدام على Vercel.</p>
-          </div>
-        </div>
-        <div>
-          <div class="footlinks">
-            <a class="slink" href="#test">الاختبار</a>
-            <a class="slink" href="#results">النتائج</a>
-            <a class="slink" href="#contact">تواصل</a>
-          </div>
-          <p class="copyright">© <span id="year"></span> — تم تصميم الواجهة لتكون سريعة وواضحة على الجوال.</p>
-        </div>
-      </div>
-    </div>
-  </footer>
-
   <script>
-    (() => {
-      const $ = (sel, root=document) => root.querySelector(sel);
-      const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
+    (function () {
+      const $ = (id) => document.getElementById(id);
 
-      const toastEl = $('#toast');
-      const toastTitle = $('#toastTitle');
-      const toastDesc = $('#toastDesc');
+      const startBtnHero = $("startBtnHero");
+      const testSection = $("test");
+      const questionText = $("questionText");
+      const answersList = $("answersList");
+      const qPill = $("qPill");
+      const progressBar = $("progressBar");
+      const counterText = $("counterText");
+      const progressText = $("progressText");
+      const nextBtn = $("nextBtn");
+      const skipBtn = $("skipBtn");
+      const questionArea = $("questionArea");
+      const resultArea = $("resultArea");
 
-      const stepNodes = () => $$('.step');
-      const quizForm = $('#quizForm');
+      const retryBtn = $("retryBtn");
+      const ringCircle = $("ringCircle");
+      const resultTitle = $("resultTitle");
+      const resultSummary = $("resultSummary");
+      const whyText = $("whyText");
+      const scoreText = $("scoreText");
+      const sRead = $("sRead");
+      const sGrammar = $("sGrammar");
+      const sStyle = $("sStyle");
+      const rec1 = $("rec1");
+      const rec2 = $("rec2");
+      const rec3 = $("rec3");
 
-      const startBtn = $('#startBtn');
-      const navStart = $('#navStart');
-      const ctaStart = $('#ctaStart');
+      const contactForm = $("contactForm");
+      const formNote = $("formNote");
 
-      const backBtn = $('#backBtn');
-      const nextBtn = $('#nextBtn');
-      const backBtn2 = $('#backBtn2');
-      const nextBtn2 = $('#nextBtn2');
-      const backBtn3 = $('#backBtn3');
-      const nextBtn3 = $('#nextBtn3');
-      const backBtn4 = $('#backBtn4');
-      const submitBtn = $('#submitBtn');
-      const backFromResults = $('#backFromResults');
-      const retakeBtn = $('#retakeBtn');
+      const data = [
+        {
+          levelHint: "B1",
+          category: "read",
+          question: "Wählen Sie den Satz, der am besten passt: „Heute habe ich ___ Zeit, weil ich später einen Termin habe.“",
+          answers: ["viel", "keine", "genug", "nur"],
+          correctIndex: 1,
+          score: { read: 1, grammar: 0, style: 0 },
+          why: "استخدام „keine Zeit“ يطابق البنية الصحيحة للنفـي مع المعدود/الوقت في سياق الجملة."
+        },
+        {
+          levelHint: "B2",
+          category: "grammar",
+          question: "Welche Satzstellung ist korrekt? „Wenn ich früher anfange, ___ ich mehr schaffen.“",
+          answers: ["werde", "würde", "habe", "kann"],
+          correctIndex: 0,
+          score: { read: 0, grammar: 1, style: 0 },
+          why: "بعد „wenn“ مع احتمال/مستقبل تستخدم غالبًا „werde“ (تركيب الشرط في الألمانية)."
+        },
+        {
+          levelHint: "C1",
+          category: "style",
+          question: "Welche Formulierung klingt am natürlichsten und angemessen? (förmliche E-Mail)",
+          answers: [
+            "Könnten Sie mir bitte so schnell wie möglich antworten?",
+            "Ich will jetzt Antwort bekommen.",
+            "Antworten Sie doch bald, ich brauche das.",
+            "Geben Sie mir Antwort!"
+          ],
+          correctIndex: 0,
+          score: { read: 0, grammar: 0, style: 1 },
+          why: "صيغة الطلب المهذب „Könnten Sie mir bitte…?“ مناسبة جدًا للأسلوب الرسمي وتبدو طبيعية."
+        },
+        {
+          levelHint: "C2",
+          category: "read",
+          question: "Welche Antwort trifft den Sinn am präzisesten? „Obwohl das Projekt komplex ist, wird es bis Ende des Monats abgeschlossen.“",
+          answers: [
+            "Das Projekt ist einfach, aber es wird bis Ende des Monats fertig.",
+            "Trotz der Komplexität wird das Projekt bis Ende des Monats fertig.",
+            "Das Projekt wird später abgeschlossen, weil es zu komplex ist.",
+            "Das Projekt wird nur teilweise fertig, weil es kompliziert ist."
+          ],
+          correctIndex: 1,
+          score: { read: 1, grammar: 0, style: 0 },
+          why: "„Obwohl“ تعني أن النتيجة تحدث رغم وجود عقبة؛ إذًا: رغم التعقيد سيتم الإنجاز."
+        }
+      ];
 
-      const progressFill = $('#progressFill');
-      const stepLabel = $('#stepLabel');
-      const stepHint = $('#stepHint');
+      let i = 0;
+      let answers = new Array(data.length).fill(null);
+      let pickedIndex = null;
 
-      const jsStatus = $('#jsStatus');
+      function clamp(n, a, b) { return Math.max(a, Math.min(b, n)); }
 
-      const sumQ1 = $('#sumQ1');
-      const sumQ2 = $('#sumQ2');
-      const sumQ3 = $('#sumQ3');
-      const sumQ4 = $('#sumQ4');
-
-      const levelBadge = $('#levelBadge');
-      const scoreValue = $('#scoreValue');
-      const scoreSubtitle = $('#scoreSubtitle');
-      const recText = $('#recText');
-      const recList = $('#recList');
-
-      const writing = $('#writing');
-
-      const contactForm = $('#contactForm');
-      const cName = $('#cName');
-      const cEmail = $('#cEmail');
-      const cMsg = $('#cMsg');
-      const contactSubmitBtn = $('#contactSubmitBtn');
-      const contactPrefillBtn = $('#contactPrefillBtn');
-      const contactStatus = $('#contactStatus');
-
-      const answers = { q1:null, q2:null, q3:null, writing:'' };
-      const correct = { q1:'A', q2:'B', q3:'A' };
-
-      let currentStep = 0;
-
-      function showToast(title, desc){
-        toastTitle.textContent = title;
-        toastDesc.textContent = desc;
-        toastEl.classList.add('show');
-        clearTimeout(showToast._t);
-        showToast._t = setTimeout(() => toastEl.classList.remove('show'), 3400);
+      function scrollToTest() {
+        const y = testSection.getBoundingClientRect().top + window.scrollY - 84;
+        window.scrollTo({ top: y, behavior: "smooth" });
       }
 
-      function setProgress(step){
-        const max = 5;
-        const pct = Math.round((Math.min(step, max) / max) * 100);
-        if(progressFill) progressFill.style.width = pct + '%';
-      }
+      function renderQuestion() {
+        const q = data[i];
+        pickedIndex = null;
+        questionArea.classList.add("fade-in");
+        setTimeout(() => questionArea.classList.remove("fade-in"), 260);
 
-      function activateStep(step){
-        const map = {
-          1: $('#step-1'),
-          2: $('#step-2'),
-          3: $('#step-3'),
-          4: $('#step-4'),
-          5: $('#step-results')
-        };
-        stepNodes().forEach(n => n.classList.remove('active'));
-        const node = map[step];
-        if(node) node.classList.add('active');
-        currentStep = step;
+        qPill.innerHTML = `<span aria-hidden="true">📝</span> سؤال ${i + 1}`;
+        questionText.textContent = q.question;
 
-        const labels = {
-          1:'س1/اختيار قواعد',
-          2:'س2/قراءة وفهم',
-          3:'س3/مفردات',
-          4:'س4/كتابة',
-          5:'النتائج'
-        };
-        stepLabel.textContent = step <= 4 ? `#step-${step}` : '—';
-        stepHint.textContent = labels[step] || '—';
+        const progress = i / data.length;
+        const pct = clamp(progress * 100, 0, 100);
+        progressBar.style.width = pct.toFixed(1) + "%";
+        counterText.textContent = `${i}/${data.length}`;
+        progressText.textContent = `${i}/${data.length}`;
+        answersList.innerHTML = "";
 
-        setProgress(step);
+        const selectedPrev = answers[i];
 
-        const isFirst = step === 1;
-        const isLast = step === 5;
+        q.answers.forEach((txt, idx) => {
+          const id = `ans_${i}_${idx}`;
+          const label = document.createElement("label");
+          label.className = "answer";
+          label.setAttribute("for", id);
 
-        if(backBtn) backBtn.disabled = isFirst;
-        if(nextBtn) nextBtn.disabled = isFirst || isLast;
+          const radio = document.createElement("input");
+          radio.type = "radio";
+          radio.name = `q_${i}`;
+          radio.id = id;
+          radio.value = String(idx);
+          radio.hidden = true;
 
-        // Disable/enable bottom buttons per active view
-        [backBtn2, nextBtn2, backBtn3, nextBtn3, backBtn4, submitBtn, backFromResults].forEach(btn => {
-          if(!btn) return;
-          btn.disabled = false;
+          if (selectedPrev !== null && selectedPrev === idx) {
+            radio.checked = true;
+            label.classList.add("selected");
+            pickedIndex = idx;
+          }
+
+          label.addEventListener("click", () => {
+            pickedIndex = idx;
+            answersList.querySelectorAll(".answer").forEach(el => el.classList.remove("selected"));
+            label.classList.add("selected");
+            answers[i] = idx;
+          });
+
+          const left = document.createElement("span");
+          left.className = "answer-badge";
+          left.textContent = String.fromCharCode(65 + idx);
+
+          const right = document.createElement("span");
+          right.className = "answer-text";
+          right.textContent = txt;
+
+          label.appendChild(radio);
+          label.appendChild(left);
+          label.appendChild(right);
+          answersList.appendChild(label);
         });
 
-        if(step !== 2 && backBtn2) backBtn2.disabled = true;
-        if(step !== 2 && nextBtn2) nextBtn2.disabled = true;
-
-        if(step !== 3 && backBtn3) backBtn3.disabled = true;
-        if(step !== 3 && nextBtn3) nextBtn3.disabled = true;
-
-        if(step !== 4 && backBtn4) backBtn4.disabled = true;
-        if(step !== 4 && submitBtn) submitBtn.disabled = true;
-
-        if(step !== 5 && backFromResults) backFromResults.disabled = true;
-
-        if(jsStatus) jsStatus.textContent = `الحالة: عرض ${step <= 4 ? 'الخطوة ' + step : 'النتائج'}.`;
+        nextBtn.textContent = i === data.length - 1 ? "اعرض النتيجة 🏁" : "التالي ▶️";
       }
 
-      function updateHash(step){
-        if(typeof history !== 'undefined'){
-          history.replaceState(null, '', `#step-${step <= 4 ? step : 'results'}`);
+      function getTotals() {
+        const totals = { read: 0, grammar: 0, style: 0, correct: 0 };
+        for (let k = 0; k < data.length; k++) {
+          const chosen = answers[k];
+          const correct = data[k].correctIndex;
+          if (chosen === correct) {
+            totals.correct += 1;
+            totals.read += data[k].score.read;
+            totals.grammar += data[k].score.grammar;
+            totals.style += data[k].score.style;
+          }
+        }
+        return totals;
+      }
+
+      function determineLevel(totals) {
+        const correct = totals.correct;
+        if (correct <= 1) return { title: "A2–B1", sum: correct, summary: "نتيجة مبدئية: تحتاج أساسًا قويًا في ترتيب الجملة والقراءة اليومية." };
+        if (correct === 2) return { title: "B1", sum: correct, summary: "مستوى B1 واضح: تقدّم جيد مع بعض تردد في التراكيب والاختيار الدقيق." };
+        if (correct === 3) return { title: "B2", sum: correct, summary: "أداء قوي: تمييز أفضل للسياق والأسلوب، مع مساحة لتحسين الدقة." };
+        return { title: "C1–C2", sum: correct, summary: "أداء متقن: فهم سياق قوي وصياغة طبيعية. ركّز على الصقل لمستوى أعلى." };
+      }
+
+      function fillRecommendations(level) {
+        if (level === "B1") {
+          rec1.textContent = "التراكيب الأساسية مع „wenn/obwohl“";
+          rec2.textContent = "5 جمل يوميًا: نفي/شرط/استثناء";
+          rec3.textContent = "فقرة قصيرة (4–6 جمل) بأسلوب بسيط وواضح";
+        } else if (level === "B2") {
+          rec1.textContent = "ترتيب الكلمات في الجمل الطويلة";
+          rec2.textContent = "محادثة قصيرة: 3 أسئلة + إجابات مبنية على سبب";
+          rec3.textContent = "كتابة بريد رسمي من 8–10 سطور مع تدقيق الضمائر";
+        } else if (level === "C1–C2") {
+          rec1.textContent = "تنويع الأساليب وربط الأفكار (denn/obwohl/daher)";
+          rec2.textContent = "قراءة سريعة + تلخيص في 60 ثانية";
+          rec3.textContent = "إنتاج كتابي أكثر دقة: حجج مع تعابير رسمية";
         } else {
-          location.hash = `step-${step <= 4 ? step : 'results'}`;
+          rec1.textContent = "الأساسيات: الحالات/النفي/الزمن";
+          rec2.textContent = "تمارين يومية قصيرة (10 دقائق) على قواعد 1–2";
+          rec3.textContent = "كتابة قصيرة جدًا + تصحيح سريع للأخطاء";
         }
       }
 
-      function parseHash(){
-        const h = (location.hash || '').replace('#','');
-        if(/^step-\d+$/.test(h)){
-          const n = Number(h.split('-')[1]);
-          if(n >= 1 && n <= 4) return n;
-        }
-        if(h === 'step-results') return 5;
-        if(h === 'top' || h === '') return 0;
-        return 0;
-      }
+      function showResult() {
+        const totals = getTotals();
+        const level = determineLevel(totals);
 
-      function renderStep(step){
-        if(!step || step < 1 || step > 5) step = 1;
-        activateStep(step);
-        if(step === 1){
-          if($('#step-1').contains(document.activeElement)){}
-        }
-        // Restore selections
-        ['q1','q2','q3'].forEach(q=>{
-          const val = answers[q];
-          if(!val){
-            $$(`input[name="${q}"]`).forEach(r => r.checked = false);
-            return;
-          }
-          const input = $(`input[name="${q}"][value="${val}"]`);
-          if(input) input.checked = true;
-        });
+        const scorePercent = (totals.correct / data.length) * 100;
+        const dash = 264;
+        const offset = dash * (1 - scorePercent / 100);
+        ringCircle.style.strokeDashoffset = offset.toFixed(1);
 
-        // Sync .selected styles
-        $$('[data-q]').forEach(el => el.classList.remove('selected'));
-        ['q1','q2','q3'].forEach(q=>{
-          const val = answers[q];
-          if(!val) return;
-          const opt = $(`.opt[data-q="${q}"][data-v="${val}"]`);
-          if(opt) opt.classList.add('selected');
-        });
+        resultTitle.textContent = level.title;
+        resultSummary.textContent = level.summary;
 
-        if(writing) writing.value = answers.writing || '';
-      }
+        whyText.textContent = [
+          totals.correct === 4 ? "اختياراتك كانت دقيقة جدًا: سياق المعنى والأسلوب والقواعد اتضحت بشكل ممتاز." :
+          totals.correct === 3 ? "تمييزك كان قويًا: أغلب أسئلتك جاءت صحيحة مع نقاط تحتاج صقل بسيط." :
+          totals.correct === 2 ? "أداؤك جيد: تظهر فجوات صغيرة في التراكيب أو في حس الأسلوب الرسمي." :
+          totals.correct === 1 ? "أنت قريب من الفهم الجيد لكن يلزم تقوية التراكيب المتداولة والتطبيق اليومي." :
+          "تحتاج أساسًا أكثر: ركّز على القراءة مع فهم المعنى وتثبيت البنى."
+        ].join("");
 
-      function bindOptionClicks(){
-        $$('.opt[data-q]').forEach(opt => {
-          opt.addEventListener('click', () => {
-            const q = opt.getAttribute('data-q');
-            const v = opt.getAttribute('data-v');
-            if(!q) return;
-            answers[q] = v;
-            // update radio
-            const radio = $(`input[name="${q}"][value="${v}"]`);
-            if(radio) radio.checked = true;
-            // update styles
-            $$('.opt[data-q="'+q+'"]').forEach(o => o.classList.remove('selected'));
-            opt.classList.add('selected');
-          });
+        scoreText.textContent = `عدد الإجابات الصحيحة: ${totals.correct}/${data.length} • نسبة: ${scorePercent.toFixed(0)}%`;
+
+        sRead.textContent = totals.read ? `+${totals.read}` : "0";
+        sGrammar.textContent = totals.grammar ? `+${totals.grammar}` : "0";
+        sStyle.textContent = totals.style ? `+${totals.style}` : "0";
+
+        const levelKey = level.title.includes("B2") ? "B2" : (level.title.includes("C1") || level.title.includes("C2")) ? "C1–C2" : (level.title.includes("B1")) ? "B1" : "A2–B1";
+        fillRecommendations(levelKey);
+
+        questionArea.parentElement.classList.add("hidden");
+        resultArea.classList.remove("hidden");
+
+        resultArea.style.opacity = 0;
+        resultArea.style.transform = "translateY(10px)";
+        resultArea.style.transition = "opacity .25s ease, transform .25s ease";
+        requestAnimationFrame(() => {
+          resultArea.style.opacity = 1;
+          resultArea.style.transform = "translateY(0)";
         });
       }
 
-      function selectedFor(q){
-        return answers[q] || null;
+      function resetTest() {
+        i = 0;
+        answers = new Array(data.length).fill(null);
+        resultArea.classList.add("hidden");
+        resultArea.style.opacity = "";
+        resultArea.style.transform = "";
+        questionArea.parentElement.classList.remove("hidden");
+        ringCircle.style.strokeDashoffset = "264";
+        nextBtn.textContent = "التالي ▶️";
+        renderQuestion();
       }
 
-      function validateStep(step){
-        if(step === 1){
-          if(!selectedFor('q1')){ showToast('أكمِل س1','اختر إجابة واحدة قبل المتابعة.'); return false; }
-        }
-        if(step === 2){
-          if(!selectedFor('q2')){ showToast('أكمِل س2','اختر الإجابة قبل المتابعة.'); return false; }
-        }
-        if(step === 3){
-          if(!selectedFor('q3')){ showToast('أكمِل س3','اختر الإجابة قبل المتابعة.'); return false; }
-        }
-        if(step === 4){
-          const t = (answers.writing || '').trim();
-          if(t.length < 30){ showToast('أكمِل س4','اكتب 4–6 جمل (على الأقل ~30 حرف).'); return false; }
-        }
-        return true;
-      }
-
-      function computeScore(){
-        let score = 0;
-        const q1Ok = answers.q1 === correct.q1;
-        const q2Ok = answers.q2 === correct.q2;
-        const q3Ok = answers.q3 === correct.q3;
-        if(q1Ok) score += 1;
-        if(q2Ok) score += 1;
-        if(q3Ok) score += 1;
-
-        const text = (answers.writing || '').trim();
-        const markers = ['deshalb','obwohl','weil','aber','trotzdem','damit','daher','somit'];
-        const hasMarker = markers.filter(m => text.toLowerCase().includes(m)).length;
-        const lenPoints = Math.min(2, Math.floor(text.length / 120));
-        score += lenPoints;
-        score += hasMarker >= 2 ? 1 : hasMarker >= 1 ? 0.5 : 0;
-
-        const max = 6;
-        const pct = Math.round((score / max) * 100);
-
-        let level = 'B1';
-        let subtitle = 'تحتاج إلى تثبيت الأساس وبناء ثقة في الجمل.';
-        let rec = 'ركّز أسبوعين على القواعد الأساسية + مفردات يومية مع تدريب كتابة قصير.';
-        if(pct >= 83){
-          level = 'C2';
-          subtitle = 'قدرتك عالية على التعبير المنظم واختيار تراكيب مناسبة.';
-          rec = 'تابع بخطة C1→C2: مقالات أطول + مراجعة دقيقة للأخطاء حسب النوع.';
-        } else if(pct >= 66){
-          level = 'C1';
-          subtitle = 'جيد جدًا: لديك تماسك في الفكرة وتمكن من مفردات مناسبة.';
-          rec = 'ركّز على الدقة: روابط أكثر تنوعًا + تدريبات على أساليب مختلفة في الكتابة.';
-        } else if(pct >= 50){
-          level = 'B2';
-          subtitle = 'مستوى قوي يحتاج تحسين في المفردات الدقيقة والاتساق.';
-          rec = 'حلّل أخطاءك السابقة واكتب فقرتين أسبوعيًا (بسبب/نتيجة + تباين).';
-        } else {
-          level = 'B1';
-          subtitle = 'ما زال هناك مجال لبناء الدقة وتطوير تنظيم الجمل.';
-          rec = 'ابدأ بتمارين قصيرة ومتكررة: 10 دقائق قواعد + 10 دقائق كتابة يوميًا.';
+      function nextStep() {
+        if (i < data.length) {
+          const chosen = answers[i];
+          if (chosen === null) answers[i] = -1;
         }
 
-        const list = [];
-        if(q1Ok){
-          list.push({t:'✅ س1', d:'فهم جيد لبناء الجمل الشرطية (würde-Kontext).'});
-        }else{
-          list.push({t:'🛠️ س1', d:'راجع: إذا/شرط غير حقيقي (Konjunktiv II: würde + Infinitiv).'});
-        }
-        if(q2Ok){
-          list.push({t:'✅ س2', d:'تفهم سريع للسياق: سبب/نتيجة واضح في النص.'});
-        }else{
-          list.push({t:'🛠️ س2', d:'تدرب على كلمات “السبب” و”النتيجة” داخل الجمل.'});
-        }
-        if(q3Ok){
-          list.push({t:'✅ س3', d:'اختيار ممتاز لفعل مناسب للسياق (vorbereiten).'});
-        }else{
-          list.push({t:'🛠️ س3', d:'اجمع أفعال شائعة في التعلم (verb + Kontext) وحفظها ضمن جمل.'});
-        }
-
-        const t = (answers.writing || '').trim();
-        const usesConnectors = (['deshalb','obwohl','weil','aber','damit'].filter(x => t.toLowerCase().includes(x)).length);
-        list.push({
-          t:'✍️ س4',
-          d: usesConnectors >= 2 ? 'كتابِتك تستخدم روابط: ممتاز للتدرج نحو C1.' : 'أضف رابطين واضحين (deshalb / obwohl / weil) لتقوية التماسك.'
-        });
-
-        return { score: pct, pct, level, subtitle, rec, list, q1Ok, q2Ok, q3Ok };
-      }
-
-      function showResults(){
-        const res = computeScore();
-
-        levelBadge.innerHTML = `<span aria-hidden="true">🏷️</span> المستوى: ${res.level}`;
-        scoreValue.textContent = `${res.pct}%`;
-        scoreSubtitle.textContent = res.subtitle;
-        recText.textContent = res.rec;
-
-        recList.innerHTML = '';
-        res.list.forEach(item=>{
-          const div = document.createElement('div');
-          div.className = 'li';
-          div.innerHTML = `<b>${item.t}</b><span>${item.d}</span>`;
-          recList.appendChild(div);
-        });
-
-        sumQ1.textContent = answers.q1 ? `اختيارك: ${answers.q1} — ${answers.q1 === correct.q1 ? 'صحيح' : 'غير ذلك'}` : '—';
-        sumQ2.textContent = answers.q2 ? `اختيارك: ${answers.q2sumQ3.textContent = answers.q3 ? `اختيارك: ${answers.q3} — ${answers.q3 === correct.q3 ? 'صحيح' : 'غير ذلك'}` : '—';
-sumW.textContent = (answers.writing || '').trim() ? `كتابتك: ${((answers.writing||'').trim().slice(0,120))}${(answers.writing||'').trim().length>120?'…':''}` : '—';
-
-        resultScreen.classList.remove('hidden');
-        activateStep(5);
-      }
-
-      function handleSubmit(){
-        try{
-          const ok = validateStep(4);
-          if(!ok) return;
-          answers.writing = writing.value || '';
-          showResults();
-        }catch(e){
-          console.error(e);
-          showToast('تعذّر إرسال الاختبار', 'جرّب مرة أخرى. إذا استمرت المشكلة أرسل رسالة للدعم.');
-        }
-      }
-
-      function setupNav(){
-        const links = $$('.nav a[href^="#"]');
-        links.forEach(a=>{
-          a.addEventListener('click', (ev)=>{
-            const h = a.getAttribute('href');
-            if(!h || h === '#') return;
-            const m = h.match(/^#step-(\d)$/);
-            if(!m) return;
-            ev.preventDefault();
-            const step = parseInt(m[1],10);
-            try{
-              activateStep(step);
-              history.pushState(null,'',h);
-            }catch(e){
-              console.error(e);
-              showToast('تعذّر فتح خطوة', 'حدث خطأ أثناء الانتقال.');
-            }
-          });
-        });
-      }
-
-      function initFromHash(){
-        const h = (location.hash || '').trim();
-        if(h){
-          const m = h.match(/^#step-(\d+)$/);
-          if(m){
-            const s = parseInt(m[1],10);
-            try{
-              activateStep(s);
-            }catch(e){
-              console.error(e);
-              showToast('تعذّر تهيئة الصفحة', 'جرّب إعادة تحميل الموقع.');
-            }
-            return;
-          }
-        }
-        activateStep(1);
-      }
-
-      function bindGlobalButtons(){
-        startBtn.addEventListener('click', ()=>{
-          try{
-            activateStep(1);
-            history.pushState(null,'','#step-1');
-          }catch(e){
-            console.error(e);
-            showToast('تعذّر بدء الاختبار', 'تحقّق من المتصفح أو أعد تحميل الصفحة.');
-          }
-        });
-
-        $$('.btn-next').forEach(btn=>{
-          btn.addEventListener('click', ()=>{
-            try{
-              const step = parseInt(btn.closest('[id^="step-"]')?.id?.match(/^step-(\d+)$/)?.[1] || activeStepEl, 10);
-              const next = (step || activeStepEl || 1) + 1;
-              if(!validateStep(step || activeStepEl || 1)) return;
-              activateStep(next);
-              history.pushState(null,'',`#step-${next}`);
-            }catch(e){
-              console.error(e);
-              showToast('تعذّر المتابعة', 'حدث خطأ عند الانتقال للخطوة التالية.');
-            }
-          });
-        });
-
-        $$('.btn-back').forEach(btn=>{
-          btn.addEventListener('click', ()=>{
-            try{
-              const step = parseInt(btn.closest('[id^="step-"]')?.id?.match(/^step-(\d+)$/)?.[1] || activeStepEl, 10);
-              const prev = Math.max(1,(step || activeStepEl || 1) - 1);
-              activateStep(prev);
-              history.pushState(null,'',`#step-${prev}`);
-            }catch(e){
-              console.error(e);
-              showToast('تعذّر الرجوع', 'جرّب مرة أخرى.');
-            }
-          });
-        });
-
-        submitBtn.addEventListener('click', ()=>{
-          try{
-            handleSubmit();
-          }catch(e){
-            console.error(e);
-            showToast('تعذّر الإرسال', 'جرّب مرة أخرى.');
-          }
-        });
-      }
-
-      function bindWritingSync(){
-        if(!writing) return;
-        writing.addEventListener('input', ()=>{
-          try{
-            answers.writing = writing.value || '';
-          }catch(e){
-            console.error(e);
-          }
-        });
-      }
-
-      function bindHashRouting(){
-        window.addEventListener('hashchange', ()=>{
-          try{
-            const m = (location.hash||'').match(/^#step-(\d+)$/);
-            if(!m) return;
-            const s = parseInt(m[1],10);
-            activateStep(s);
-          }catch(e){
-            console.error(e);
-            showToast('تعذّر تحديث العرض', 'جرّب إعادة تحميل الصفحة.');
-          }
-        });
-      }
-
-      function init(){
-        try{
-          bindOptionClicks();
-          bindWritingSync();
-          bindGlobalButtons();
-          setupNav();
-          bindHashRouting();
-
-          initFromHash();
-          $$('.opt[data-q]').forEach(el=>{
-            const q = el.getAttribute('data-q');
-            const v = el.getAttribute('data-v');
-            if(!q || !v) return;
-          });
-
-          const observer = new MutationObserver(()=>{
-            try{
-              const hash = location.hash;
-              if(hash && /^#step-(\d+)$/.test(hash)){
-                const s = parseInt(hash.match(/^#step-(\d+)$/)[1],10);
-                if(s && s !== activeStepEl){
-                  activateStep(s);
-                }
-              }
-            }catch(e){
-              console.error(e);
-            }
-          });
-          observer.observe(document.documentElement,{attributes:true,attributeFilter:['class','style']});
-        }catch(e){
-          console.error(e);
-          showToast('فشل تشغيل الاختبار', 'تعذّر تهيئة JavaScript. جرّب إعادة تحميل الصفحة.');
-        }
-      }
-
-      document.addEventListener('DOMContentLoaded', init);<style>
-  :root{
-    --bg0:#070A12;
-    --bg1:#0B1225;
-    --card:rgba(255,255,255,.07);
-    --card2:rgba(255,255,255,.10);
-    --stroke:rgba(255,255,255,.12);
-    --text:rgba(255,255,255,.92);
-    --muted:rgba(255,255,255,.68);
-    --brand:#7C5CFF;
-    --brand2:#22D3EE;
-    --good:#2EE59D;
-    --warn:#FFB020;
-    --bad:#FF5C7C;
-    --shadow: 0 18px 60px rgba(0,0,0,.45);
-    --shadow2: 0 10px 30px rgba(0,0,0,.35);
-    --radius:18px;
-    --radius2:14px;
-    --focus: 0 0 0 4px rgba(124,92,255,.28);
-  }
-  *{box-sizing:border-box}
-  html,body{height:100%}
-  body{
-    margin:0;
-    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans Arabic", "Noto Sans", "Helvetica Neue", sans-serif;
-    color:var(--text);
-    background:
-      radial-gradient(1200px 700px at 20% -10%, rgba(124,92,255,.45), transparent 60%),
-      radial-gradient(900px 650px at 95% 15%, rgba(34,211,238,.28), transparent 55%),
-      linear-gradient(180deg, var(--bg0), var(--bg1) 55%, #070A12);
-    overflow-x:hidden;
-  }
-  a{color:inherit}
-  .container{width:min(1120px, 92vw); margin:0 auto}
-  .hidden{display:none!important}
-  .visually-hidden{
-    position:absolute!important; width:1px; height:1px; overflow:hidden; clip:rect(1px, 1px, 1px, 1px);
-    white-space:nowrap; border:0; padding:0; margin:-1px;
-  }
-  .btn{
-    appearance:none; border:1px solid var(--stroke);
-    background:linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
-    color:var(--text);
-    padding:.78rem 1rem; border-radius:14px;
-    font-weight:650; letter-spacing:.2px;
-    cursor:pointer; display:inline-flex; align-items:center; gap:.6rem;
-    transition: transform .15s ease, background .15s ease, border-color .15s ease, box-shadow .15s ease;
-    box-shadow: 0 10px 22px rgba(0,0,0,.25);
-    user-select:none;
-  }
-  .btn:hover{transform: translateY(-1px); border-color: rgba(255,255,255,.20); box-shadow: 0 14px 28px rgba(0,0,0,.30)}
-  .btn:active{transform: translateY(0px)}
-  .btn:focus{outline:none; box-shadow: var(--focus), 0 14px 28px rgba(0,0,0,.30)}
-  .btn.primary{
-    border-color: rgba(124,92,255,.45);
-    background: linear-gradient(135deg, rgba(124,92,255,.95), rgba(34,211,238,.55));
-  }
-  .btn.ghost{
-    background: rgba(255,255,255,.03);
-    box-shadow:none;
-  }
-  .btn.danger{
-    border-color: rgba(255,92,124,.45);
-    background: linear-gradient(180deg, rgba(255,92,124,.22), rgba(255,255,255,.04));
-    box-shadow:none;
-  }
-  header{
-    position:sticky; top:0; z-index:50;
-    backdrop-filter: blur(10px);
-    background: linear-gradient(180deg, rgba(7,10,18,.75), rgba(7,10,18,.35));
-    border-bottom:1px solid rgba(255,255,255,.08);
-  }
-  .header-inner{display:flex; align-items:center; justify-content:space-between; padding:.9rem 0}
-  .brand{
-    display:flex; align-items:center; gap:.7rem; font-weight:800; letter-spacing:.2px;
-  }
-  .logo{
-    width:38px; height:38px; border-radius:12px;
-    background: radial-gradient(circle at 20% 20%, rgba(255,255,255,.35), transparent 50%),
-      linear-gradient(135deg, rgba(124,92,255,1), rgba(34,211,238,.8));
-    box-shadow: 0 18px 40px rgba(124,92,255,.24);
-    border:1px solid rgba(255,255,255,.18);
-    display:grid; place-items:center;
-  }
-  .logo svg{filter: drop-shadow(0 10px 18px rgba(0,0,0,.35))}
-  nav{display:flex; align-items:center; gap:.6rem; flex-wrap:wrap}
-  .nav a{
-    text-decoration:none;
-    padding:.55rem .7rem; border-radius:12px;
-    border:1px solid transparent;
-    color: var(--muted);
-    transition: background .15s ease, border-color .15s ease, color .15s ease;
-    font-weight:650; font-size:.95rem;
-  }
-  .nav a:hover{
-    color:var(--text);
-    background: rgba(255,255,255,.05);
-    border-color: rgba(255,255,255,.10);
-  }
-  .nav a[aria-current="page"]{
-    color:var(--text);
-    background: rgba(124,92,255,.14);
-    border-color: rgba(124,92,255,.35);
-  }
-  .hero{
-    padding: 2.2rem 0 1.2rem;
-  }
-  .hero-grid{
-    display:grid; gap:1.2rem;
-    grid-template-columns: 1fr;
-    align-items:center;
-  }
-  .hero-card{
-    border:1px solid rgba(255,255,255,.10);
-    background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
-    border-radius: var(--radius);
-    padding:1.25rem;
-    box-shadow: var(--shadow2);
-    overflow:hidden; position:relative;
-  }
-  .hero-card:before{
-    content:""; position:absolute; inset:-2px;
-    background:
-      radial-gradient(800px 380px at 10% 10%, rgba(124,92,255,.22), transparent 55%),
-      radial-gradient(600px 320px at 90% 20%, rgba(34,211,238,.18), transparent 60%);
-    pointer-events:none;
-  }
-  .hero-content{position:relative; z-index:1}
-  h1{
-    margin:.15rem 0 .6rem;
-    font-size: clamp(1.5rem, 4vw, 2.2rem);
-    line-height:1.25;
-    letter-spacing:-.2px;
-  }
-  .lead{
-    margin:.2rem 0 1.1rem;
-    color: var(--muted);
-    font-size:1.02rem;
-    line-height:1.7;
-  }
-  .hero-actions{display:flex; flex-wrap:wrap; gap:.7rem; align-items:center}
-  .pill-row{display:flex; gap:.6rem; flex-wrap:wrap; margin-top:1rem}
-  .pill{
-    padding:.45rem .6rem;
-    border-radius:999px;
-    border:1px solid rgba(255,255,255,.12);
-    background: rgba(255,255,255,.05);
-    color: rgba(255,255,255,.75);
-    font-weight:650;
-    font-size:.92rem;
-    display:flex; gap:.45rem; align-items:center;
-  }
-  main{padding:1rem 0 3rem}
-  .layout{
-    display:grid; gap:1.2rem;
-    grid-template-columns: 1fr;
-    align-items:start;
-  }
-  .sticky-side{
-    position:relative;
-    top:88px;
-  }
-  .card{
-    border:1px solid rgba(255,255,255,.10);
-    background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
-    border-radius: var(--radius);
-    padding:1rem;
-    box-shadow: var(--shadow2);
-  }
-  .steps{
-    display:flex; gap:.6rem; flex-wrap:wrap;
-    padding-bottom:.85rem;
-    border-bottom:1px solid rgba(255,255,255,.08);
-    margin-bottom:.85rem;
-  }
-  .step-badge{
-    display:flex; align-items:center; gap:.55rem;
-    padding:.55rem .65rem;
-    border-radius: 999px;
-    border:1px solid rgba(255,255,255,.10);
-    background: rgba(255,255,255,.04);
-    color: rgba(255,255,255,.70);
-    font-weight:700;
-    font-size:.95rem;
-    transition: transform .15s ease, border-color .15s ease, background .15s ease, color .15s ease;
-  }
-  .dot{
-    width:10px; height:10px; border-radius:999px; background: rgba(255,255,255,.22);
-    box-shadow: inset 0 0 0 2px rgba(0,0,0,.15);
-  }
-  .step-badge.active{
-    border-color: rgba(124,92,255,.45);
-    background: rgba(124,92,255,.14);
-    color: var(--text);
-  }
-  .step-badge.active .dot{
-    background: linear-gradient(135deg, rgba(124,92,255,1), rgba(34,211,238,.9));
-  }
-  .step-badge.done{
-    border-color: rgba(46,229,157,.35);
-    background: rgba(46,229,157,.10);
-  }
-  .step-badge.done .dot{ background: rgba(46,229,157,.85) }
-  .q{
-    display:grid; gap:.8rem;
-    padding:.4rem 0 .2rem;
-  }
-  .q h2{
-    margin:.1rem 0 0;
-    font-size:1.15rem;
-    line-height:1.4;
-    letter-spacing:-.15px;
-  }
-  .helper{
-    color:var(--muted);
-    line-height:1.7;
-    font-size:1rem;
-    margin:0;
-  }
-  .options{
-    display:grid;
-    gap:.65rem;
-    margin:.35rem 0 .7rem;
-  }
-  .opt{
-    position:relative;
-    border:1px solid rgba(255,255,255,.12);
-    background: rgba(255,255,255,.04);
-    padding:.85rem .9rem;
-    border-radius: 16px;
-    cursor:pointer;
-    transition: transform .15s ease, border-color .15s ease, background .15s ease, box-shadow .15s ease;
-    display:flex; gap:.75rem; align-items:flex-start;
-    user-select:none;
-  }
-  .opt:hover{transform: translateY(-1px); border-color: rgba(255,255,255,.20); background: rgba(255,255,255,.06)}
-  .opt:focus{outline:none; box-shadow: var(--focus)}
-  .opt .radio{
-    width:18px; height:18px; border-radius:999px;
-    border:2px solid rgba(255,255,255,.25);
-    margin-top:2px;
-    display:grid; place-items:center;
-    flex:0 0 auto;
-  }
-  .opt .radio:after{
-    content:""; width:10px; height:10px; border-radius:999px;
-    background: linear-gradient(135deg, rgba(124,92,255,1), rgba(34,211,238,.9));
-    transform: scale(0);
-    transition: transform .15s ease;
-  }
-  .opt.selected{
-    border-color: rgba(124,92,255,.45);
-    background: rgba(124,92,255,.13);
-  }
-  .opt.selected .radio{border-color: rgba(124,92,255,.65)}
-  .opt.selected .radio:after{transform: scale(1)}
-  .opt .txt{display:grid; gap:.25rem}
-  .opt b{font-size:.98rem}
-  .opt span{color:var(--muted); font-size:.93rem; line-height:1.5}
-  .textarea{
-    width:100%;
-    min-height:120px;
-    resize:vertical;
-    border-radius: 16px;
-    border:1px solid rgba(255,255,255,.12);
-    background: rgba(255,255,255,.04);
-    padding:.9rem .95rem;
-    color: var(--text);
-    outline:none;
-    line-height:1.6;
-    transition: box-shadow .15s ease, border-color .15s ease, background .15s ease;
-  }
-  .textarea:focus{box-shadow: var(--focus); border-color: rgba(124,92,255,.45); background: rgba(255,255,255,.06)}
-  .input-row{display:grid; gap:.6rem}
-  .char-hint{color:var(--muted); font-size:.92rem; display:flex; justify-content:space-between; gap:1rem}
-  .actions{
-    display:flex; gap:.7rem; flex-wrap:wrap; justify-content:space-between; align-items:center;
-    margin-top: .85rem;
-    padding-top: .8rem;
-    border-top:1px solid rgba(255,255,255,.08);
-  }
-  .actions .left, .actions .right{display:flex; gap:.7rem; flex-wrap:wrap}
-  .step-screen{
-    position:relative;
-    overflow:hidden;
-  }
-  .step-screen .panel{
-    animation: fadeUp .25s ease both;
-  }
-  @keyframes fadeUp{
-    from{opacity:.4; transform: translateY(6px)}
-    to{opacity:1; transform: translateY(0)}
-  }
-  .result{
-    display:grid; gap:1rem;
-    padding-top:.25rem;
-  }
-  .score{
-    display:flex; gap:1rem; flex-wrap:wrap; align-items:center;
-    padding:.9rem;
-    border-radius: var(--radius2);
-    border:1px solid rgba(255,255,255,.10);
-    background: rgba(255,255,255,.04);
-  }
-  .score-circle{
-    width:86px; height:86px; border-radius:999px;
-    display:grid; place-items:center;
-    background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.22), transparent 55%),
-      linear-gradient(135deg, rgba(124,92,255,.85), rgba(34,211,238,.55));
-    border:1px solid rgba(255,255,255,.18);
-    box-shadow: 0 18px 45px rgba(124,92,255,.22);
-  }
-  .score-circle strong{font-size:1.4rem; letter-spacing:-.3px}
-  .score-circle span{display:block; color:rgba(255,255,255,.8); font-weight:700; font-size:.9rem; margin-top:-.2rem}
-  .result h3{margin:.1rem 0 .3rem; font-size:1.15rem}
-  .result p{margin:0; color:var(--muted); line-height:1.75}
-  .rec-grid{
-    display:grid;
-    grid-template-columns: 1fr;
-    gap:.85rem;
-  }
-  .rec-card{
-    border-radius: var(--radius2);
-    border:1px solid rgba(255,255,255,.10);
-    background: rgba(255,255,255,.04);
-    padding:.9rem;
-  }
-  .rec-card h4{margin:.1rem 0 .55rem; font-size:1.02rem}
-  .li{
-    display:flex; gap:.7rem; justify-content:space-between; align-items:flex-start;
-    padding:.55rem .55rem;
-    border-radius: 14px;
-    background: rgba(255,255,255,.03);
-    border:1px solid rgba(255,255,255,.08);
-    margin-bottom:.55rem;
-  }
-  .li:last-child{margin-bottom:0}
-  .li b{font-size:.95rem}
-  .li span{color:var(--muted); font-size:.92rem; line-height:1.5; text-align:left}
-  .section{
-    padding: 1.4rem 0;
-  }
-  .section h2{
-    margin:.2rem 0 .7rem;
-    font-size:1.35rem;
-    letter-spacing:-.2px;
-  }
-  .grid3{
-    display:grid; gap:1rem;
-    grid-template-columns: 1fr;
-  }
-  .feature{
-    padding:1rem;
-    border-radius: var(--radius);
-    border:1px solid rgba(255,255,255,.10);
-    background: rgba(255,255,255,.04);
-    box-shadow: 0 12px 30px rgba(0,0,0,.22);
-    transition: transform .18s ease, border-color .18s ease, background .18s ease;
-  }
-  .feature:hover{transform: translateY(-2px); border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.06)}
-  .feature .top{
-    display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:.55rem;
-  }
-  .icon{
-    width:44px; height:44px; border-radius:14px;
-    border:1px solid rgba(255,255,255,.14);
-    background: linear-gradient(135deg, rgba(124,92,255,.30), rgba(34,211,238,.18));
-    display:grid; place-items:center;
-  }
-  .feature h3{margin:.2rem 0 .35rem; font-size:1.05rem}
-  .feature p{margin:0; color:var(--muted); line-height:1.75}
-  .img-card{
-    border-radius: var(--radius);
-    overflow:hidden;
-    border:1px solid rgba(255,255,255,.10);
-    background: rgba(255,255,255,.03);
-    box-shadow: 0 14px 36px rgba(0,0,0,.25);
-  }
-  .img-card img{width:100%; height:240px; object-fit:cover; display:block}
-  .img-card .caption{padding:1rem}
-  .img-card .caption p{margin:.35rem 0 0; color:var(--muted); line-height:1.7}
-  .cta{
-    padding:1.6rem 0 2.1rem;
-  }
-  .cta-card{
-    border-radius: 26px;
-    border:1px solid rgba(255,255,255,.12);
-    background:
-      radial-gradient(900px 420px at 15% 20%, rgba(124,92,255,.30), transparent 55%),
-      radial-gradient(700px 360px at 85% 10%, rgba(34,211,238,.22), transparent 55%),
-      linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
-    box-shadow: var(--shadow);
-    padding:1.2rem;
-  }
-  .cta-inner{
-    display:grid; gap:1rem;
-    grid-template-columns: 1fr;
-    align-items:center;
-  }
-  .cta-inner h2{margin:.1rem 0 .6rem; font-size:1.6rem; letter-spacing:-.25px}
-  .cta-inner p{margin:0; color:var(--muted); line-height:1.75}
-  .contact-grid{
-    display:grid; gap:1rem; grid-template-columns:1fr; align-items:start;
-  }
-  .form{
-    display:grid; gap:.75rem;
-  }
-  .field{
-    display:grid; gap:.35rem;
-  }
-  label{font-weight:700; color:rgba(255,255,255,.86)}
-  .text, .email{
-    width:100%;
-    border-radius: 16px;
-    border:1px solid rgba(255,255,255,.12);
-    background: rgba(255,255,255,.04);
-    padding:.85rem .95rem;
-    color: var(--text);
-    outline:none;
-    transition: box-shadow .15s ease, border-color .15s ease, background .15s ease;
-  }
-  .text:focus, .email:focus{box-shadow: var(--focus); border-color: rgba(124,92,255,.45); background: rgba(255,255,255,.06)}
-  .small{font-size:.93rem; color:var(--muted); line-height:1.6}
-  footer{
-    padding:2rem 0 3rem;
-    color: rgba(255,255,255,.68);
-  }
-  .foot{
-    display:flex; gap:1rem; flex-wrap:wrap; justify-content:space-between; align-items:center;
-    border-top:1px solid rgba(255,255,255,.08);
-    padding-top:1.2rem;
-  }
-  .foot .links{display:flex; gap:.7rem; flex-wrap:wrap}
-  .foot a{
-    text-decoration:none;
-    color: rgba(255,255,255,.68);
-    padding:.45rem .55rem; border-radius:12px;
-    border:1px solid transparent;
-    transition: background .15s ease, border-color .15s ease, color .15s ease;
-  }
-  .foot a:hover{
-    color: rgba(255,255,255,.88);
-    background: rgba(255,255,255,.05);
-    border-color: rgba(255,255,255,.10);
-  }
-  .toast{
-    position: fixed;
-    left: 50%;
-    bottom: 18px;
-    transform: translateX(-50%);
-    z-index: 200;
-    display:flex; gap:.7rem; align-items:flex-start;
-    padding:.9rem 1rem;
-    min-width: min(560px, 92vw);
-    max-width: min(720px, 92vw);
-    border-radius: 18px;
-    border:1px solid rgba(255,255,255,.14);
-    background: rgba(10,14,25,.72);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 18px 60px rgba(0,0,0,.45);
-    animation: toastIn .22s ease both;
-  }
-  @keyframes toastIn{from{opacity:0; transform: translateX(-50%) translateY(10px)} to{opacity:1; transform: translateX(-50%) translateY(0)}}
-  .toast .badge{
-    width:34px; height:34px; border-radius: 14px; display:grid; place-items:center;
-    border:1px solid rgba(255,255,255,.14);
-    background: rgba(255,255,255,.06);
-    flex:0 0 auto;
-  }
-  .toast h5{margin:.05rem 0 .1rem; font-size: .98rem}
-  .toast p{margin:0; color: rgba(255,255,255,.72); line-height:1.55; font-size:.95rem}
-  .toast .close{
-    margin-left:auto;
-    appearance:none; border:1px solid rgba(255,255,255,.14);
-    background: rgba(255,255,255,.04);
-    color: rgba(255,255,255,.85);
-    border-radius: 14px;
-    padding:.45rem .6rem;
-    cursor:pointer;
-  }
-  .toast .close:focus{outline:none; box-shadow: var(--focus)}
-  @media (min-width: 920px){
-    .hero-grid{grid-template-columns: 1.15fr .85fr}
-    .layout{grid-template-columns: 1.25fr .75fr}
-    .grid3{grid-template-columns: repeat(3, 1fr)}
-    .rec-grid{grid-template-columns: 1fr 1fr}
-    .cta-inner{grid-template-columns: 1.2fr .8fr}
-    .contact-grid{grid-template-columns: 1fr 1fr}
-  }
-</style>
-</head>
-<body>
-<header>
-  <div class="container header-inner">
-    <div class="brand" aria-label="Deutsch B1–C2 Placement Test">
-      <div class="logo" aria-hidden="true">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-          <path d="M7 16V8.4C7 7.1 8.1 6 9.4 6H16c1.1 0 2 .9 2 2v6c0 1.1-.9 2-2 2H9.4C8.1 16 7 14.9 7 13.6" stroke="white" stroke-width="2" stroke-linecap="round"/>
-          <path d="M10 12h7" stroke="white" stroke-width="2" stroke-linecap="round"/>
-          <path d="M10 9.5h4" stroke="white" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <span>Deutsch Placement Test</span>
-    </div>
-    <nav class="nav" aria-label="التنقل">
-      <a href="#top" data-route="top">الرئيسية</a>
-      <a href="#step-1" data-route="step-1">الاختبار</a>
-      <a href="#how" data-route="how">كيف يعمل</a>
-      <a href="#contact" data-route="contact">تواصل</a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero" id="top">
-  <div class="container hero-grid">
-    <div class="hero-card">
-      <div class="hero-content">
-        <h1>ابدأ اختبار تحديد مستواك في الألمانية (B1 إلى C2) — داخل نفس الصفحة SPA</h1>
-        <p class="lead">زر <b>ابدأ الاختبار</b> يعمل الآن بشكل مضمون: التنقل بين الخطوات عبر <b>هاش</b>، والأزرار (التالي/السابق/إرسال) تغيّر العرض فورًا بدون تحميل الصفحة.</p>
-        <div class="hero-actions">
-          <button class="btn primary" id="startBtn" type="button" aria-label="ابدأ الاختبار">
-            <span aria-hidden="true">🚀</span> ابدأ الاختبار
-          </button>
-          <a class="btn ghost" href="#how" aria-label="اقرأ كيف يعمل الاختبار">
-            <span aria-hidden="true">🧭</span> كيف يعمل
-          </a>
-        </div>
-        <div class="pill-row" aria-label="مزايا">
-          <div class="pill"><span aria-hidden="true">⏱️</span><span>حوالي 8 دقائق</span></div>
-          <div class="pill"><span aria-hidden="true">🧩</span><span>أسئلة متنوعة</span></div>
-          <div class="pill"><span aria-hidden="true">📊</span><span>توصية مستوى دقيقة</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="hero-card">
-      <div class="hero-content">
-        <h2 style="margin:.15rem 0 .6rem;font-size:1.1rem">ملخص سريع</h2>
-        <div class="q" style="gap:.7rem">
-          <div class="opt" style="cursor:default">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>الخطوات</b>
-              <span>4 أجزاء + صفحة النتائج</span>
-            </div>
-          </div>
-          <div class="opt" style="cursor:default">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>المخرجات</b>
-              <span>تحديد مستوى قريب (B1/B2/C1/C2) مع نصائح عملية</span>
-            </div>
-          </div>
-          <div class="opt" style="cursor:default">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>التنقل</b>
-              <span>Next/Back/Submit يعملون بالفعل داخل الصفحة</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<main>
-  <div class="container layout">
-    <section class="card step-screen" aria-label="منطقة الاختبار">
-      <div class="steps" aria-label="تقدم الاختبار">
-        <div class="step-badge" id="sb-1" data-step="1"><span class="dot" aria-hidden="true"></span>1 <span style="color:rgba(255,255,255,.65);font-weight:800">📌</span></div>
-        <div class="step-badge" id="sb-2" data-step="2"><span class="dot" aria-hidden="true"></span>2 <span style="color:rgba(255,255,255,.65);font-weight:800">📝</span></div>
-        <div class="step-badge" id="sb-3" data-step="3"><span class="dot" aria-hidden="true"></span>3 <span style="color:rgba(255,255,255,.65);font-weight:800">🗣️</span></div>
-        <div class="step-badge" id="sb-4" data-step="4"><span class="dot" aria-hidden="true"></span>4 <span style="color:rgba(255,255,255,.65);font-weight:800">✍️</span></div>
-        <div class="step-badge" id="sb-5" data-step="5"><span class="dot" aria-hidden="true"></span>النتائج <span style="color:rgba(255,255,255,.65);font-weight:800">🏁</span></div>
-      </div>
-
-      <div id="step-1" class="panel q">
-        <h2>الخطوة 1: اختر الصياغة الصحيحة (جمل/حالات)</h2>
-        <p class="helper">اختر الإجابة الأقرب للصحيح من ناحية القواعد والمعنى.</p>
-        <div class="options" role="radiogroup" aria-label="سؤال 1">
-          <div class="opt" role="radio" tabindex="0" data-q="q1" data-v="a" data-qid="1" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>a) Ich <span style="color:rgba(255,255,255,.9)">komme</span> morgen zu dir.</b>
-              <span>ترتيب صحيح وصياغة مستقبل مناسبة</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q1" data-v="b" data-qid="1" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>b) Ich <span style="color:rgba(255,255,255,.9)">komme</span> morgen zu dir gegangen.</b>
-              <span>صياغة غير منطقية نحويًا</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q1" data-v="c" data-qid="1" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>c) Ich <span style="color:rgba(255,255,255,.9)">gehe</span> morgen zu dir.</b>
-              <span>فعل غير مناسب للسياق هنا</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q1" data-v="d" data-qid="1" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>d) Ich <span style="color:rgba(255,255,255,.9)">bin</span> morgen zu dir kommen.</b>
-              <span>تركيب غير صحيح</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="actions">
-          <div class="left">
-            <button class="btn ghost btn-back" type="button" aria-disabled="true" disabled>
-              <span aria-hidden="true">⬅️</span> السابق
-            </button>
-          </div>
-          <div class="right">
-            <button class="btn primary btn-next" type="button">
-              التالي <span aria-hidden="true">➡️</span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div id="step-2" class="panel q hidden">
-        <h2>الخطوة 2: الاختيار الصحيح (ضمائر/دلالات)</h2>
-        <p class="helper">انتبه للأداة المناسبة والمعنى.</p>
-        <div class="options" role="radiogroup" aria-label="سؤال 2">
-          <div class="opt" role="radio" tabindex="0" data-q="q2" data-v="a" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>a) Ich freue mich <b>auf</b> den Kurs.</b>
-              <span>شائع ومناسب مع الفعل/المعنى</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q2" data-v="b" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>b) Ich freue mich <b>mit</b> den Kurs.</b>
-              <span>تركيب خاطئ</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q2" data-v="c" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>c) Ich freue mich <b>über</b> den Kurs.</b>
-              <span>قد تستخدم “über” في سياق آخر لكنه أقل دقة هنا</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q2" data-v="d" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>d) Ich freue mich <b>an</b> den Kurs.</b>
-              <span>خاطئ نحويًا</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="actions">
-          <div class="left">
-            <button class="btn ghost btn-back" type="button"><span aria-hidden="true">⬅️</span> السابق</button>
-          </div>
-          <div class="right">
-            <button class="btn primary btn-next" type="button">التالي <span aria-hidden="true">➡️</span></button>
-          </div>
-        </div>
-      </div>
-
-      <div id="step-3" class="panel q hidden">
-        <h2>الخطوة 3: فهم سياق/تركيب (جمل مع “weil/obwohl/aber”)</h2>
-        <p class="helper">اختر الجملة الأكثر اتساقًا من ناحية الربط والمنطق.</p>
-        <div class="options" role="radiogroup" aria-label="سؤال 3">
-          <div class="opt" role="radio" tabindex="0" data-q="q3" data-v="a" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>a) Ich gehe heute nicht aus, <b>weil</b> ich krank bin.</b>
-              <span>سببيّة واضحة</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q3" data-v="b" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>b) Ich gehe heute nicht aus, <b>obwohl</b> ich krank bin.</b>
-              <span>ربط غير مناسب: “obwohl” تحتاج مفارقة</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q3" data-v="c" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>c) Ich gehe heute nicht aus, <b>aber</b> ich krank bin.</b>
-              <span>غير منطقي؛ “aber” يلمح لمفارقة</span>
-            </div>
-          </div>
-          <div class="opt" role="radio" tabindex="0" data-q="q3" data-v="d" aria-checked="false">
-            <div class="radio" aria-hidden="true"></div>
-            <div class="txt">
-              <b>d) Ich gehe heute nicht aus, <b>damit</b> ich krank bin.</b>
-              <span>غلط في الدلالة</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="actions">
-          <div class="left">
-            <button class="btn ghost btn-back" type="button"><span aria-hidden="true">⬅️</span> السابق</button>
-          </div>
-          <div class="right">
-            <button class="btn primary btn-next" type="button">التالي <span aria-hidden="true">➡️</span></button>
-          </div>
-        </div>
-      </div>
-
-      <div id="step-4" class="panel q hidden">
-        <h2>الخطوة 4: كتابة قصيرة — رأي مع تبرير</h2>
-        <p class="helper">اكتب 5–8 جمل عن: <b>Sollten Schulen mehr Zeit für Sport und kreative Projekte einplanen?</b></p>
-        <div class="input-row">
-          <textarea class="textarea" id="writing" placeholder="اكتب بالألمانية…" aria-label="نص الكتابة"></textarea>
-          <div class="char-hint">
-            <span id="charLeft">حوالي 120 حرف (تقريبًا)</span>
-            <span class="small">سنقيّم: الترابط + المفردات + صحة أساسية</span>
-          </div>
-        </div>
-
-        <div class="actions">
-          <div class="left">
-            <button class="btn ghost btn-back" type="button"><span aria-hidden="true">⬅️</span> السابق</button>
-          </div>
-          <div class="right">
-            <button class="btn primary" id="submitBtn" type="button"><span aria-hidden="true">✅</span> إرسال وإظهار النتائج</button>
-          </div>
-        </div>
-      </div>
-
-      <div id="step-5" class="panel hidden">
-        <div class="result">
-          <div class="score">
-            <div class="score-circle" aria-label="نتيجة الاختبار">
-              <div>
-                <strong id="scoreValue">—</strong>
-                <span>نتيجة</span>
-              </div>
-            </div>
-            <div style="flex:1; min-width: 220px">
-              <h3 id="scoreSubtitle" style="margin:.1rem 0 .35rem">—</h3>
-              <p id="scoreRec">—</p>
-            </div>
-          </div>
-
-          <div class="rec-grid">
-            <div class="rec-card">
-              <h4>توصيتي لك الآن</h4>
-              <div id="recommendedText" style="color:rgba(255,255,255,.74);line-height:1.7"></div>
-            </div>
-            <div class="rec-card">
-              <h4>خطوات عملية (سريعة)</h4>
-              <div id="recList"></div>
-            </div>
-          </div>
-
-          <div class="rec-card" style="padding:1rem">
-            <h4 style="margin-bottom:.25rem">ملخص إجاباتك</h4>
-            <div class="small" style="display:grid; gap:.35rem; margin-top:.35rem">
-              <div id="sumQ1">—</div>
-              <div id="sumQ2">—</div>
-              <div id="sumQ3">—</div>
-              <div id="sumW">—</div>
-            </div>
-          </div>
-
-          <div class="actions" style="margin-top:.15rem">
-            <div class="left">
-              <button class="btn danger" id="restartBtn" type="button"><span aria-hidden="true">↩️</span> إعادة الاختبار</button>
-            </div>
-            <div class="right">
-              <a class="btn ghost" href="#contact" aria-label="تواصل للحصول على خطة تعلم">
-                <span aria-hidden="true">💬</span> احصل على خطة تعلم
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <aside class="sticky-side card" aria-label="لوحة التقدم">
-      <h2 style="margin:.1rem 0 .7rem; font-size:1.1rem">لوحة المتابعة</h2>
-      <div class="q" style="gap:.75rem">
-        <div class="opt" style="cursor:default">
-          <div class="radio" aria-hidden="true"></div>
-          <div class="txt">
-            <b>حالة الاختبار</b>
-            <span id="statusText">لم يبدأ بعد</span>
-          </div>
-        </div>
-        <div class="opt" style="cursor:default">
-          <div class="radio" aria-hidden="true"></div>
-          <div class="txt">
-            <b>التنقل داخل الصفحة</b>
-            <span>هاش + إعادة رسم للخطوة المناسبة</span>
-          </div>
-        </div>
-        <div class="opt" style="cursor:default">
-          <div class="radio" aria-hidden="true"></div>
-          <div class="txt">
-            <b>ماذا لو تعطل شيء؟</b>
-            <span>نظهر رسالة Toast عند أي فشل في التهيئة</span>
-          </div>
-        </div>
-        <div class="small">نصيحة: جرّب زر <b>ابدأ الاختبار</b> ثم التالي/السابق للتأكد.</div>
-      </div>
-    </aside>
-  </div>
-
-  <section class="section" id="how">
-    <div class="container">
-      <h2>كيف يعمل هذا الاختبار؟</h2>
-      <div class="grid3">
-        <article class="feature">
-          <div class="top">
-            <div class="icon" aria-hidden="true">
-              <span style="font-size:18px">⚡</span>
-            </div>
-            <div class="pill" style="margin:0"><span aria-hidden="true">SPA</span><span>بدون تحميل</span></div>
-          </div>
-          <h3>تنقل سريع داخل نفس الصفحة</h3>
-          <p>الانتقال للخطوات يتم عبر <b>#step-x</b> مع تحديث واجهة الخطوة المطلوبة فورًا.</p>
-        </article>
-        <article class="feature">
-          <div class="top">
-            <div class="icon" aria-hidden="true">
-              <span style="font-size:18px">🧠</span>
-            </div>
-            <div class="pill" style="margin:0"><span aria-hidden="true">اختيار</span><span>وتحليل</span></div>
-          </div>
-          <h3>قياس قواعد + دلالة</h3>
-          <p>أسئلة متعددة الخيارات تختبر الصياغة والربط، ثم كتابة قصيرة لقياس الترابط.</p>
-        </article>
-        <article class="feature">
-          <div class="top">
-            <div class="icon" aria-hidden="true">
-              <span style="font-size:18px">📌</span>
-            </div>
-            <div class="pill" style="margin:0"><span aria-hidden="true">نتيجة</span><span>وتوصية</span></div>
-          </div>
-          <h3>نتيجة قابلة للاستخدام</h3>
-          <p>ستحصل على توصية مستوى مع خطوات عملية لتحسين أسرع حسب فجواتك.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="img-card">
-        <img src="https://picsum.photos/seed/15jnpyb0/1200/800" alt="تصميم واجهة حديثة لاختبار اللغة">
-        <div class="caption">
-          <h2 style="margin:.1rem 0 .4rem">مصمم ليكون واضحًا ومريحًا على الجوال</h2>
-          <p>حجم الأزرار مناسب، والخطوات تظهر بسلاسة، مع مؤشرات تقدم تساعدك تعرف مكانك في الاختبار.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section cta">
-    <div class="container cta-card">
-      <div class="cta-inner">
-        <div>
-          <h2>جاهز تعرف مستواك في الألمانية؟</h2>
-          <p>ابدأ الآن، ثم أجب حتى النهاية لتحصل على توصية مباشرة: أي مستوى تقرب له، وأفضل نوع تدريب تبدأ به.</p>
-        </div>
-        <div class="hero-actions" style="justify-content:flex-start">
-          <button class="btn primary" type="button" id="ctaStart"><span aria-hidden="true">🎯</span> ابدأ الاختبار</button>
-          <a class="btn ghost" href="#contact"><span aria-hidden="true">📩</span> اسأل عن خطة تعلم</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="contact">
-    <div class="container">
-      <h2>تواصل للحصول على خطة تعلم مخصصة</h2>
-      <div class="contact-grid">
-        <div class="card">
-          <div class="q" style="gap:.65rem">
-            <p class="helper" style="margin:0">ارسل لنا نتيجة الاختبار (أو مستواك التقريبي)، وسنقترح برنامجًا يناسب هدفك: امتحان، عمل، أو محادثة.</p>
-            <div class="options" style="margin:.2rem 0 0">
-              <div class="opt" style="cursor:default">
-                <div class="radio" aria-hidden="true"></div>
-                <div class="txt">
-                  <b>✅ للامتحانات</b>
-                  <span>تركيز على الصيغ + الكتابة + الاستماع (حسب مستواك)</span>
-                </div>
-              </div>
-              <div class="opt" style="cursor:default">
-                <div class="radio" aria-hidden="true"></div>
-                <div class="txt">
-                  <b>💼 للعمل والدراسة</b>
-                  <span>تعابير واقعية + تدريب على جُمل رسمية وشبه رسمية</span>
-                </div>
-              </div>
-              <div class="opt" style="cursor:default">
-                <div class="radio" aria-hidden="true"></div>
-                <div class="txt">
-                  <b>🗣️ للمحادثة</b>
-                  <span>تحسين الطلاقة + مفردات حسب المواضيع التي تحتاجها</span>
-                </div>
-              </div>
-            </div>
-            <div class="small">ملاحظة: لن يتم إرسال شيء فعليًا في هذا النموذج التجريبي.</div>
-          </div>
-        </div>
-
-        <div class="card">
-          <form class="form" id="contactForm">
-            <div class="field">
-              <label for="name">الاسم</label>
-              <input class="text" id="name" name="name" type="text" autocomplete="name" required placeholder="اكتب اسمك">
-            </div>
-            <div class="field">
-              <label for="email">البريد الإلكتروني</label>
-              <input class="email" id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
-            </div>
-            <div class="field">
-              <label for="message">الرسالة</label>
-              <textarea class="textarea" id="message" name="message" placeholder="مثال: نتائج الاختبار كانت B2 تقريبًا، وأريد خطة خلال 6 أسابيع…"></textarea>
-            </div>
-            <button class="btn primary" type="submit"><span aria-hidden="true">📨</span> إرسال رسالة</button>
-            <div class="small" id="contactNote" aria-live="polite"></div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="container">
-    <div class="foot">
-      <div style="display:flex; gap:.7rem; align-items:center; flex-wrap:wrap">
-        <span style="font-weight:800;color:rgba(255,255,255,.78)">Deutsch Placement Test</span>
-        <span class="small">© <span id="year"></span> — تصميم حديث وتجربة SPA.</span>
-      </div>
-      <div class="links" aria-label="روابط">
-        <a href="#step-1">الاختبار</a>
-        <a href="#how">كيف يعمل</a>
-        <a href="#contact">تواصل</a>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<div class="toast hidden" id="toast" role="status" aria-live="polite" aria-atomic="true">
-  <div class="badge" id="toastBadge" aria-hidden="true">⚠️</div>
-  <div style="min-width:0">
-    <h5 id="toastTitle">حدث خطأ</h5>
-    <p id="toastMsg">—</p>
-  </div>
-  <button class="close" type="button" id="toastClose" aria-label="إغلاق">إغلاق</button>
-</div>
-
-<script>
-  "use strict";
-  const $ = (s, r=document)=>r.querySelector(s);
-  const $$ = (s, r=document)=>Array.from(r.querySelectorAll(s));
-
-  const toast = $("#toast");
-  const toastBadge = $("#toastBadge");
-  const toastTitle = $("#toastTitle");
-  const toastMsg = $("#toastMsg");
-  const toastClose = $("#toastClose");
-
-  let toastTimer = null;
-
-  function showToast(title, msg, badge="⚠️"){
-    try{
-      toastBadge.textContent = badge;
-      toastTitle.textContent = title;
-      toastMsg.textContent = msg;
-      toast.classList.remove("hidden");
-      if(toastTimer) clearTimeout(toastTimer);
-      toastTimer = setTimeout(()=>toast.classList.add("hidden"), 5200);
-    }catch(e){
-      console.error(e);
-    }
-  }
-
-  toastClose.addEventListener("click", ()=> toast.classList.add("hidden"));
-
-  const startBtn = $("#startBtn");
-  const ctaStart = $("#ctaStart");
-  const submitBtn = $("#submitBtn");
-  const restartBtn = $("#restartBtn");
-  const writing = $("#writing");
-
-  const steps = [1,2,3,4,5];
-  let activeStepEl = 1;
-
-  const statusText = $("#statusText");
-  const scoreValue = $("#scoreValue");
-  const scoreSubtitle = $("#scoreSubtitle");
-  const scoreRec = $("#scoreRec");
-  const recommendedText = $("#recommendedText");
-  const recList = $("#recList");
-  const resultScreen = $("#step-5");
-  const charLeft = $("#charLeft");
-  const sumQ1 = $("#sumQ1");
-  const sumQ2 = $("#sumQ2");
-  const sumQ3 = $("#sumQ3  const navCurrent = $("#navCurrent");
-  const navDots = $$(".dot");
-
-  const stepContainer = $("#testContainer");
-  const stepEls = {
-    1: $("#step-1"),
-    2: $("#step-2"),
-    3: $("#step-3"),
-    4: $("#step-4"),
-    5: $("#step-5")
-  };
-
-  const allStepEls = [stepEls[1], stepEls[2], stepEls[3], stepEls[4], resultScreen];
-
-  function normalizeHash(){
-    const h = (location.hash || "").replace("#","").trim();
-    const m = h.match(/^step-(\d+)$/i);
-    if(m) return Math.max(1, Math.min(5, parseInt(m[1],10)));
-    return 1;
-  }
-
-  function setActiveDot(n){
-    navDots.forEach(d=>{
-      d.classList.toggle("active", d.getAttribute("data-step") === String(n));
-      d.setAttribute("aria-current", d.classList.contains("active") ? "step" : "false");
-    });
-    if(navCurrent) navCurrent.textContent = `الخطوة ${n} من 5`;
-  }
-
-  function showOnlyStep(n){
-    activeStepEl = n;
-    allStepEls.forEach(el=>{
-      if(!el) return;
-      el.classList.toggle("active", el.id === `step-${n}` || (n===5 && el.id==="step-5"));
-    });
-    setActiveDot(n);
-    try{
-      const focusEl = $("#q1Input") || $("#input-1") || $("#answers-2") || $("#writingText") || $("input, textarea, button, select", stepContainer) || null;
-      if(focusEl && typeof focusEl.focus === "function") focusEl.focus({preventScroll:true});
-    }catch{}
-    history.replaceState(null,"",`#step-${n}`);
-  }
-
-  function calcScoreFromRadio(name){
-    const checked = $(`input[name="${name}"]:checked`);
-    if(!checked) return 0;
-    const v = checked.value;
-    const num = Number(v);
-    return Number.isFinite(num) ? num : 0;
-  }
-
-  function getCheckedRadioText(name){
-    const checked = $(`input[name="${name}"]:checked`);
-    return checked ? checked.value : null;
-  }
-
-  function getSelectedMulti(name){
-    const items = $$(`input[name="${name}"]:checked`);
-    return items.map(i=>i.value);
-  }
-
-  function computeResult(){
-    const s1 = calcScoreFromRadio("q1");
-    const s2 = calcScoreFromRadio("q2");
-    const s3 = calcScoreFromRadio("q3");
-    const s4 = calcScoreFromRadio("q4");
-    const s5 = calcScoreFromRadio("q5");
-
-    const selected = getSelectedMulti("q6multi");
-    const bonus = selected.length ? Math.min(10, selected.reduce((acc, v)=>acc + (Number(v) || 0), 0)) : 0;
-
-    const raw = s1 + s2 + s3 + s4 + s5 + bonus;
-    const max = 100;
-    const pct = Math.max(0, Math.min(max, Math.round(raw)));
-
-    let level = "A2";
-    let rec = "ابدأ بخطة تأسيسية تجمع بين القواعد الأساسية والممارسة اليومية، مع هدف واضح خلال 4–6 أسابيع.";
-    if(pct >= 85){ level="C1"; rec="مستواك قريب جدًا من C1. ركّز على تعبيرات دقيقة، أساليب كتابة أكاديمية/مهنية، وتدريب متكرر على سيناريوهات واقعية.";}
-    else if(pct >= 70){ level="B2"; rec="مستواك مناسب لـ B2. ركّز على الجمل المركبة، أدوات الربط، تدريب الكتابة، ومهام استماع/قراءة محسّنة.";}
-    else if(pct >= 50){ level="B1"; rec="مستواك B1. تحتاج تعزيز الطلاقة وبناء مفردات موجهة، مع تمارين يومية قصيرة ومتدرجة.";}
-    else if(pct >= 35){ level="A2"; rec="مستواك A2. ركّز على التصريفات الأساسية، ترتيب الجملة، وبناء عبارات جاهزة للحياة اليومية.";}
-    else{ level="A1"; rec="مستواك ابتدائي. سنبدأ من أساسيات واضحة ونبني تدريجيًا نحو جُمل مفهومة وسيناريوهات بسيطة.";}
-
-    return {pct, level, rec, raw};
-  }
-
-  function validateStep(n){
-    if(n===1){
-      const ok1 = !!$(`input[name="q1"]:checked`);
-      const ok2 = !!$(`input[name="q2"]:checked`);
-      if(!ok1 || !ok2) return "أجب عن السؤالين الأولين قبل المتابعة.";
-    }
-    if(n===2){
-      const ok = !!$(`input[name="q3"]:checked`);
-      if(!ok) return "اختر الإجابة الصحيحة في الخطوة 2.";
-      const any = getSelectedMulti("q6multi");
-      if(!any.length) return "اختر جميع العبارات المناسبة في السؤال المتعدد.";
-    }
-    if(n===3){
-      const ok = !!$(`input[name="q4"]:checked`);
-      if(!ok) return "أجب سؤال الخطوة 3 (q4) أولًا.";
-    }
-    if(n===4){
-      const txt = ($("#writingText")?.value ?? "").trim();
-      if(txt.length < 20) return "اكتب فقرة قصيرة (20 حرفًا على الأقل) لتحصل على نتيجة دقيقة.";
-    }
-    return null;
-  }
-
-  function safeNext(){
-    try{
-      const err = validateStep(activeStepEl);
-      if(err){
-        showToast("تحتاج إكمال السؤال", err, "📝");
-        return;
-      }
-      if(activeStepEl < 5){
-        showOnlyStep(activeStepEl + 1);
-      }
-    }catch(e){
-      showToast("تعذّر الانتقال", e?.message ? String(e.message) : "حدث خطأ أثناء الانتقال.", "❗");
-    }
-  }
-
-  function safeBack(){
-    try{
-      if(activeStepEl > 1) showOnlyStep(activeStepEl - 1);
-      else showOnlyStep(1);
-    }catch(e){
-      showToast("تعذّر الرجوع", e?.message ? String(e.message) : "حدث خطأ أثناء الرجوع.", "❗");
-    }
-  }
-
-  function safeSubmit(){
-    try{
-      const err = validateStep(4);
-      if(err){
-        showToast("تحتاج إكمال الكتابة", err, "✍️");
-        return;
-      }
-      const {pct, level, rec} = computeResult();
-      const recommendedTextEl = recommendedText;
-      const recListItems = recList ? recList.querySelectorAll("li") : [];
-      recommendedTextEl && (recommendedTextEl.textContent = rec);
-
-      if(recListItems && recListItems.length){
-        const items = [
-          `النتيجة التقريبية: ${pct}%`,
-          `التوصية: المستوى الأقرب = ${level}`,
-          `نقطة التركيز: تمارين يومية قصيرة + تصحيح أخطاء الكتابة`
-        ];
-        recListItems.forEach((li,i)=>{ if(items[i]) li.textContent = items[i]; });
-      }
-
-      if(scoreValue) scoreValue.textContent = `${pct}%`;
-      if(scoreSubtitle) scoreSubtitle.textContent = `المستوى الأقرب: ${level}`;
-      if(scoreRec) scoreRec.textContent = rec;
-      if(resultScreen) resultScreen.classList.add("pulse");
-
-      showOnlyStep(5);
-    }catch(e){
-      showToast("تعذّر حساب النتيجة", e?.message ? String(e.message) : "حدث خطأ أثناء حساب النتيجة.", "❗");
-    }
-  }
-
-  function safeReset(){
-    try{
-      const radios = $$('input[type="radio"], input[type="checkbox"]', stepContainer);
-      radios.forEach(i=>{ i.checked = false; });
-      const ta = $("#writingText");
-      if(ta) ta.value = "";
-      const taLen = $("#charLeft");
-      if(taLen) taLen.textContent = ta ? String(Math.max(0, 250 - ta.value.length)) : "250";
-      showOnlyStep(1);
-    }catch(e){
-      showToast("تعذّر إعادة البدء", e?.message ? String(e.message) : "حدث خطأ أثناء إعادة البدء.", "❗");
-    }
-  }
-
-  function bindWritingCounter(){
-    const ta = $("#writingText");
-    if(!ta) return;
-    const max = Number(ta.getAttribute("maxlength") || "250") || 250;
-    const update = ()=>{
-      const left = Math.max(0, max - (ta.value || "").length);
-      if(charLeft) charLeft.textContent = String(left);
-    };
-    update();
-    ta.addEventListener("input", ()=>{
-      try{ update(); }catch{}
-    }, {passive:true});
-  }
-
-  function bindButtons(){
-    if(ctaStart){
-      ctaStart.addEventListener("click", (e)=>{
-        e.preventDefault();
-        try{
-          showOnlyStep(1);
-        }catch(err){
-          showToast("تعذّر بدء الاختبار", err?.message ? String(err.message) : "حدث خطأ عند بدء الاختبار.", "❗");
-        }
-      });
-    }
-
-    if(startBtn){
-      startBtn.addEventListener("click", (e)=>{
-        e.preventDefault();
-        try{ showOnlyStep(1); }catch(err){ showToast("تعذّر بدء الاختبار", err?.message ? String(err.message) : "حدث خطأ عند بدء الاختبار.", "❗"); }
-      });
-    }
-
-    const nextBtns = $$(".btn-next");
-    nextBtns.forEach(btn=>{
-      btn.addEventListener("click", (e)=>{ e.preventDefault(); safeNext(); });
-    });
-
-    const backBtns = $$(".btn-back");
-    backBtns.forEach(btn=>{
-      btn.addEventListener("click", (e)=>{ e.preventDefault(); safeBack(); });
-    });
-
-    if(submitBtn){
-      submitBtn.addEventListener("click", (e)=>{
-        e.preventDefault();
-        safeSubmit();
-      });
-    }
-
-    if(restartBtn){
-      restartBtn.addEventListener("click", (e)=>{ e.preventDefault(); safeReset(); });
-    }
-  }
-
-  function bindHashNavigation(){
-    window.addEventListener("hashchange", ()=>{
-      try{
-        const n = normalizeHash();
-        if(n>=1 && n<=5) showOnlyStep(n);
-      }catch(e){
-        showToast("فشل التنقل", e?.message ? String(e.message) : "حدث خطأ أثناء قراءة الرابط.", "❗");
-      }
-    });
-  }
-
-  function init(){
-    try{
-      const initial = normalizeHash();
-      showOnlyStep(initial);
-      bindButtons();
-      bindWritingCounter();
-      bindHashNavigation();
-
-      if(!startBtn && !ctaStart){
-        showToast("ملاحظة", "زر البدء غير موجود في الصفحة، تحقق من الـ DOM.", "⚠️");
-      }
-
-      const step1HasListeners = (ctaStart || startBtn) && activeStepEl===1;
-      if(!step1HasListeners){
-        if(location.hash && location.hash.includes("step-")){
-          showToast("تمت إعادة التوجيه", `تم فتح الخطوة: ${location.hash.replace("#step-","")}`, "✅");
-        }
-      }
-
-      $$(".sr-anchor", document).forEach(a=>{
-        a.addEventListener("click", (e)=>{
-          e.preventDefault();
-          try{
-            const target = a.getAttribute("href") || "";
-            location.hash = target;
-          }catch{}
-        });
-      });
-    }catch(e){
-      showToast("فشل تهيئة SPA", e?.message ? String(e.message) : "حدث خطأ غير معروف أثناء تهيئة الاختبار.", "❗");
-    }
-  }
-
-  document.addEventListener("DOMContentLoaded", ()=>{
-    try{
-      init();
-    }catch(e){
-      showToast("فشل التهيئة", e?.message ? String(e.message) : "حدث خطأ أثناء تحميل الصفحة.", "❗");
-    }
-  });
-
-  const contactForm = $("#contactForm");
-  if(contactForm){
-    contactForm.addEventListener("submit", (e)=>{
-      e.preventDefault();
-      try{
-        const name = ($("#name")?.value || "").trim();
-        const email = ($("#email")?.value || "").trim();
-        const msg = ($("#message")?.value || "").trim();
-        const note = $("#contactNote");
-        if(note) note.textContent = "";
-        if(!name || !email || !msg){
-          if(note) note.textContent = "يرجى تعبئة الاسم والبريد والرسالة.";
-          showToast("تحقق من البيانات", "املأ الحقول المطلوبة ثم أعد المحاولة.", "🧾");
+        if (i === data.length - 1) {
+          showResult();
+          i = data.length;
           return;
         }
-        if(note) note.textContent = "شكرًا لك! تم تسجيل رسالتك (نسخة تجريبية بدون إرسال فعلي).";
-        showToast("تم استلام الطلب", "شكرًا! سنتواصل معك قريبًا (عرض تجريبي).", "✅");
-        contactForm.reset();
-      }catch(err){
-        showToast("تعذّر الإرسال", err?.message ? String(err.message) : "حدث خطأ غير متوقع أثناء إرسال النموذج.", "❗");
+        i += 1;
+        renderQuestion();
       }
-    });
-  }
 
-  const year = $("#year");
-  if(year) year.textContent = String(new Date().getFullYear());
-
-  const submitInline = $("#submitInline");
-  if(submitInline){
-    submitInline.addEventListener("click", (e)=>{ e.preventDefault(); safeSubmit(); });
-  }
-
-  const navJump = $$(".nav-jump");
-  navJump.forEach(btn=>{
-    btn.addEventListener("click", (e)=>{
-      e.preventDefault();
-      try{
-        const step = Number(btn.getAttribute("data-step") || "1");
-        if(step>=1 && step<=5){
-          showOnlyStep(step);
-        }
-      }catch(err){
-        showToast("تعذّر الانتقال", err?.message ? String(err.message) : "حدث خطأ أثناء التنقل.", "❗");
+      function skipStep() {
+        answers[i] = answers[i] === null ? -1 : answers[i];
+        nextStep();
       }
-    });
-  });
 
-  document.addEventListener("click", (e)=>{
-    const t = e.target;
-    if(!t) return;
-    const closeToast = t.closest?.("#toast .close");
-    if(closeToast){
-      toast.classList.add("hidden");
-    }
-  }, {passive:true});
-</script></script>
+      nextBtn.addEventListener("click", () => {
+        if (resultArea && !resultArea.classList.contains("hidden")) return;
+        nextStep();
+      });
+
+      skipBtn.addEventListener("click", () => {
+        if (resultArea && !resultArea.classList.contains("hidden")) return;
+        skipStep();
+      });
+
+      retryBtn.addEventListener("click", () => {
+        resetTest();
+        scrollToTest();
+      });
+
+      if (startBtnHero) {
+        startBtnHero.addEventListener("click", () => {
+          const exists = typeof i === "number";
+          if (!exists) return;
+          resetTest();
+          scrollToTest();
+        });
+      }
+
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const fd = new FormData(contactForm);
+        const name = (fd.get("name") || "").toString().trim();
+        const email = (fd.get("email") || "").toString().trim();
+        const goal = (fd.get("goal") || "").toString();
+        const level = (fd.get("level") || "").toString();
+        const msg = (fd.get("message") || "").toString().trim();
+
+        const ok = name.length >= 2 && email.includes("@") && msg.length >= 8;
+        formNote.textContent = ok ? "تم استلام طلبك! سنعود لك قريبًا برسالة تتضمن الخطوة التالية." : "يرجى التأكد من البيانات قبل الإرسال.";
+        formNote.style.color = ok ? "var(--ok)" : "var(--danger)";
+      });
+
+      $("year").textContent = String(new Date().getFullYear());
+
+      renderQuestion();
+    })();
+  </script>
 </body>
 </html>
